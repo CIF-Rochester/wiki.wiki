@@ -13,4 +13,21 @@ The outgoing Logistics Director should:
 ## Sec-Tres
 The incoming Secretary-Treasurer should be informed of the procedure for updating the website with announcements and minutes. **MAKE LINK TO WEB MANAGEMENT**
 
-The outgoing Sec-Tres should turn over the cash box, key, and all budget related items. All records from past semesters should be filed down in the filing cabinet in the lab.
+The outgoing Sec-Tres should turn over the cash box, key, and all budget-related items. All records from past semesters should be filed down in the filing cabinet in the lab.
+## Tech Directors
+Both outgoing Tech Directors are responsible for:
+* Adding the incoming Tech Directors to the following groups in Active Directory
+    * admins
+    * Administrators
+    * Domain Admins
+    * tech staff
+* Adding all Board members to the 'board' Active Directory Group
+* Adding the incoming Sec-Tres to the 'sectres' Active Directory Group
+* Both incoming Tech Directors should be given ownership of the [CIF GitHub Organization](github.com/CIF-Rochester).
+* Both incoming Tech Directors should be given access to all private CIF repositories, and one Tech Director should be given ownership
+* Contacting IT (through the Help Desk) to change the ownership of all CIF u.rochester emails to the incoming Board members
+* Turning in their Lab and Cage keys to Res-Life
+
+The incoming Tech Directors are responsible for:
+* Talking with their other incoming Tech Director to share responsibilities
+* Picking up their keys from Res-Life
