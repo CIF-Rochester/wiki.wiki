@@ -5,3 +5,4 @@ Before posting, please read the [Posting Guidelines](https://github.com/CIF-Roch
 Lab:
 
 Executive Board:
+* [Executive Board Transitions](https://github.com/CIF-Rochester/wiki/wiki/Transitioning-Between-Executive-Boards)
