@@ -3,6 +3,7 @@ Welcome to the CIF Wiki. Here you can find documentation about the CIF lab, Exec
 Before posting, please read the [Posting Guidelines](https://github.com/CIF-Rochester/wiki/wiki/Posting-Guidelines).
 
 Lab:
+* [About the Lab](https://github.com/CIF-Rochester/wiki/wiki/Lab)
 * Servers
 * Lab Computers
 * Other Equipment
