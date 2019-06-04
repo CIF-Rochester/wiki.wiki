@@ -1,0 +1,50 @@
+Should you need to contact a member of the current Executive Board, you can reach them at the below emails:
+* General Board: CIF_board@u.rochester.edu
+* Chair: CIF_chair@u.rochester.edu
+* Logistics Director: CIF_logistics@u.rochester.edu
+* Sec-Tres: CIF_treasurer@u.rochester.edu
+* Senior Tech Director: CIF_seniortechdirector@u.rochester.edu
+* Junior Tech Director: CIF_juniortechdirector@u.rochester.edu
+
+## Current Executive Board Members:
+**Chair:** Tommy Hanson ('20)
+
+**Logistics:** Dan Cohen ('21)
+
+**Sec-Tres:** Jessica Wang ('21)
+
+**Tech Services:** Austin Varela ('20)
+
+**Tech Maintenace:** Joshua Coppola ('21)
+
+## Past E-Boards:
+### 2018
+**Chair:** Isabel Anderson ('20)
+
+**Logistics:** Tommy Hanson ('20)
+
+**Sec-Tres:** Andrew Soborowski ('19)
+
+**Tech Services:** Joshua Cohen ('19)
+
+**Tech Maintenace:** Linda Vasavong ('20)
+### 2017
+**Chair:** Marc Halbriter ('18)
+
+**Logistics:** (Spring) John Sterritt ('20) / (Fall) Isabel Anderson ('20)
+
+**Sec-Tres:** Matt Dershowitz ('18)
+
+**Tech Services:** Joshua Cohen ('19)
+
+**Tech Maintenace:** Ben Akerman ('18)
+### 2016
+**Chair:** Sara Shore ('18)
+
+**Logistics:** Marc Halbriter ('18)
+
+**Sec-Tres:** Matt Dershowitz ('18)
+
+**Tech Services:** Dan Stegink ('18)
+
+**Tech Maintenace:** Steven Broida ('18)
