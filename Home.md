@@ -6,7 +6,7 @@ Lab:
 * Servers
 * Lab Computers
 * Other Equipment
-* Reference
+* [Reference](https://github.com/CIF-Rochester/wiki/wiki/Reference)
 * Legacy Hardware
 
 Executive Board:
