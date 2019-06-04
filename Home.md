@@ -1,5 +1,5 @@
 Welcome to the CIF Wiki. Here you can find documentation about the CIF lab, Executive Board, and Consitution.
-If you would like to know more about CIF or its history, please visit the [CIF Website](https://cif.rochester.edu)
+If you would like to know more about CIF or its history, please visit the [CIF Website](https://www.cif.rochester.edu)
 
 Before posting, please read the [Posting Guidelines](https://github.com/CIF-Rochester/wiki/wiki/Posting-Guidelines).
 
