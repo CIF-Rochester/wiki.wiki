@@ -15,7 +15,7 @@ Should you need to contact a member of the current Executive Board, you can reac
 
 **Tech Services:** Austin Varela ('20)
 
-**Tech Maintenace:** Joshua Coppola ('21)
+**Tech Maintenance:** Joshua Coppola ('21)
 
 ## Past E-Boards:
 ### 2018
@@ -27,9 +27,9 @@ Should you need to contact a member of the current Executive Board, you can reac
 
 **Tech Services:** Joshua Cohen ('19)
 
-**Tech Maintenace:** Linda Vasavong ('20)
+**Tech Maintenance:** Linda Vasavong ('20)
 ### 2017
-**Chair:** Marc Halbriter ('18)
+**Chair:** Marc Halbritter ('18)
 
 **Logistics:** (Spring) John Sterritt ('20) / (Fall) Isabel Anderson ('20)
 
@@ -37,14 +37,14 @@ Should you need to contact a member of the current Executive Board, you can reac
 
 **Tech Services:** Joshua Cohen ('19)
 
-**Tech Maintenace:** Ben Akerman ('18)
+**Tech Maintenance:** Ben Ackerman ('18)
 ### 2016
 **Chair:** Sara Shore ('18)
 
-**Logistics:** Marc Halbriter ('18)
+**Logistics:** Marc Halbritter ('18)
 
 **Sec-Tres:** Matt Dershowitz ('18)
 
 **Tech Services:** Dan Stegink ('18)
 
-**Tech Maintenace:** Steven Broida ('18)
+**Tech Maintenance:** Steven Broida ('18)
