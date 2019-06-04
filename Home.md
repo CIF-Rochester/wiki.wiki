@@ -3,6 +3,11 @@ Welcome to the CIF Wiki. Here you can find documentation about the CIF lab, Exec
 Before posting, please read the [Posting Guidelines](https://github.com/CIF-Rochester/wiki/wiki/Posting-Guidelines).
 
 Lab:
+* Servers
+* Lab Computers
+* Other Equipment
+* Reference
+* Legacy Hardware
 
 Executive Board:
 * [Executive Board Transitions](https://github.com/CIF-Rochester/wiki/wiki/Transitioning-Between-Executive-Boards)
