@@ -15,4 +15,4 @@ It is not uncommon to find useful equipment in these locations around campus.  C
 * Periodically, some assorted old electronics and cables show up in Hopeman, either near the top of the front stairs (on the old scale) or along the sides of the hallways in the basement.  Good finds aren't as common here, but it's still worth checking periodically.
 
 **B&L**
-* On the fourth floor of B&L at the end of the hallway closest to Harkness and Gavett, there is often a pile of electronics in front of one of the labs. Can be decent, and seems to be more consitant than Hopeman.
+* On the fourth floor of B&L at the end of the hallway closest to Harkness and Gavett, there is often a pile of electronics in front of one of the labs. It can be decent and seems to be more consistent than Hopeman.
