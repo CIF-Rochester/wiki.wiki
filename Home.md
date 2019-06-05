@@ -5,11 +5,10 @@ Before posting, please read the [Posting Guidelines](https://github.com/CIF-Roch
 
 Lab:
 * [About the Lab](https://github.com/CIF-Rochester/wiki/wiki/Lab)
-* Servers
-* Lab Computers
-* Other Equipment
+* [Cage Hardware](https://github.com/CIF-Rochester/wiki/wiki/Cage)
+* [Lab Hardware]
 * [Reference](https://github.com/CIF-Rochester/wiki/wiki/Reference)
-* Legacy Hardware
+* [Legacy Hardware]
 
 Executive Board:
 * [Executive Board Transitions](https://github.com/CIF-Rochester/wiki/wiki/Transitioning-Between-Executive-Boards)
