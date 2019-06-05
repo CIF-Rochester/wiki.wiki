@@ -1,1 +1,1 @@
-[[Home]](https://github.com/CIF-Rochester/wiki/wiki) [[CIF Website]](https://cif.rochester.edu) [[Contact Us]](https://github.com/CIF-Rochester/wiki/wiki/Contact-Information-&-Prior-E-Boards)
+[[Home]](https://github.com/CIF-Rochester/wiki/wiki) : [[CIF Website]](https://cif.rochester.edu) : [[Contact Us]](https://github.com/CIF-Rochester/wiki/wiki/Contact-Information-&-Prior-E-Boards)
