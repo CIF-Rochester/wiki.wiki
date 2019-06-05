@@ -8,9 +8,9 @@ The Sys-Admin works directly with the Tech Directors, and has more or less the s
 ## Flyboy
 The Flyboy is in charge of getting flyers put up. Once flyers have been printed, it is their job to get people to help distribute the flyers.
 ## Hall Council Representative
-The Hall Council Rep is fairly straightforward: attend all Hall Council Meetings to represent CIF and it's interests.
+The Hall Council Rep is fairly straightforward: attend all Hall Council Meetings to represent CIF and its interests.
 The Hall Council Rep must be able to regularly attend the Hall Council meetings.
 ## Paparazzi
-The Paparazzi takes photos of CIF events, and sends the photos to the Executive Board. The Paparazzi should be an active member, and take plentiful photos.
+The Paparazzi takes photos of CIF events and sends the photos to the Executive Board. The Paparazzi should be an active member and take plentiful photos.
 ## King of Games
 The King of Games takes all of the games that CIF has from Game Suite and moves them to the Core prior to Game Nights. Once Game Night ends, it is the responsibility of the King of Games to return the games to Game Suite. The King of Games should maintain an inventory of games, and this inventory should be checked against after each Game Night. For ease of transitions, the outgoing King of Games should pass on their inventory to the incoming King of Games.
