@@ -48,3 +48,23 @@ Should you need to contact a member of the current Executive Board, you can reac
 **Tech Services:** Dan Stegink ('18)
 
 **Tech Maintenance:** Steven Broida ('18)
+### 2015
+**Chair:** Caitlin Udas ('16)
+
+**Logistics:** Sara Shore ('18)
+
+**Sec-Tres:** Alan Shramuk ('16)
+
+**Tech Services:** Frank Tamburrino ('16)
+
+**Tech Maintenance:** Nate Hart ('16)
+### 2014
+**Chair:** Caitlin Udas ('16)
+
+**Logistics:** Kyle Jensen ('15)
+
+**Sec-Tres:** Alan Shramuk ('16)
+
+**Tech Services:** Frank Tamburrino ('16)
+
+**Tech Maintenance:** Nate Hart ('16)
