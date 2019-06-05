@@ -5,4 +5,7 @@ When you enter the lab, you first head through a hallway that is mostly used for
 If you have any issues or have ideas for improving the lab, please either talk to the E-Board or [contact](https://github.com/CIF-Rochester/wiki/wiki/Contact-Information-&-Prior-E-Boards) us.
 
 ## Devices:
+### Lab Computers
+[[Coming Soon]]
+### Printers
 * [HP P4014](https://github.com/CIF-Rochester/wiki/wiki/HP-P4014)
