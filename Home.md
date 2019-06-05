@@ -4,9 +4,8 @@ If you would like to know more about CIF or its history, please visit the [CIF W
 Before posting, please read the [Posting Guidelines](https://github.com/CIF-Rochester/wiki/wiki/Posting-Guidelines).
 
 Lab:
-* [About the Lab](https://github.com/CIF-Rochester/wiki/wiki/Lab)
+* [About the Lab & Hardware](https://github.com/CIF-Rochester/wiki/wiki/Lab)
 * [Cage Hardware](https://github.com/CIF-Rochester/wiki/wiki/Cage)
-* [Lab Hardware]
 * [Reference](https://github.com/CIF-Rochester/wiki/wiki/Reference)
 * [Legacy Hardware]
 
