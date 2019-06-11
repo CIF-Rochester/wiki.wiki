@@ -4,3 +4,4 @@ All reference documentation not specific to one machine can be found here.
 * [Kerberizing Linux](https://github.com/CIF-Rochester/wiki/wiki/Kerberizing-Linux)
 * [Naming Scheme](https://github.com/CIF-Rochester/wiki/wiki/Naming-Scheme)
 * [Updating SSL Certificates](https://github.com/CIF-Rochester/wiki/wiki/Updating-SSL-Certificates)
+* [Using the FOG Image Server](https://github.com/CIF-Rochester/wiki/wiki/Using-the-FOG-Image-Server)
