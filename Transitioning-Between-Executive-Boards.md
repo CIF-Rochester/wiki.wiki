@@ -1,4 +1,4 @@
-On this page all duties that must be performed when the Executive Board transitions should be recorded. Everything on here must be completed in order for the transition of power to be complete and successful.
+On this page all duties that must be performed when the Executive Board transitions should be recorded. Everything here must be completed in order for the transition of power to be complete and successful.
 ## All Incoming Board Members
 All Board Members should be aware of this wiki and should be aware of all documentation that pertains to their position.
 
@@ -11,7 +11,7 @@ The outgoing Logistics Director should:
 * All incoming Board members should be added to the board mailing list and outgoing members removed
 * The mailing list should be purged of anyone who is no longer a member
 ## Sec-Tres
-The incoming Secretary-Treasurer should be informed of the procedure for updating the website with announcements and minutes. **MAKE LINK TO WEB MANAGEMENT**
+The incoming Secretary-Treasurer should be informed of the procedure for updating the website with announcements and minutes. [Here](https://github.com/CIF-Rochester/wiki/wiki/Website-Management) is the guide to update the website.
 
 The outgoing Sec-Tres should turn over the cash box, key, and all budget-related items. All records from past semesters should be filed down in the filing cabinet in the lab.
 ## Tech Directors
