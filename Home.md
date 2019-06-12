@@ -7,7 +7,7 @@ Lab:
 * [Lab Hardware & About the Lab](https://github.com/CIF-Rochester/wiki/wiki/Lab)
 * [Cage Hardware](https://github.com/CIF-Rochester/wiki/wiki/Cage)
 * [Reference](https://github.com/CIF-Rochester/wiki/wiki/Reference)
-* [Legacy Hardware](https://github.com/CIF-Rochester/wiki/wiki/Legacy)
+* [Legacy Information](https://github.com/CIF-Rochester/wiki/wiki/Legacy)
 
 Executive Board:
 * [Executive Board Transitions](https://github.com/CIF-Rochester/wiki/wiki/Transitioning-Between-Executive-Boards)
