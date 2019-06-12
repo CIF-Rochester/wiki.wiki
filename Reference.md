@@ -1,5 +1,6 @@
 All reference documentation not specific to one machine can be found here.
 * [Bargain Basement](https://github.com/CIF-Rochester/wiki/wiki/Bargain-Basement-(E-Waste))
+* [Bonding Interfaces](https://github.com/CIF-Rochester/wiki/wiki/Bonding-Interfaces)
 * [Enabling HTTPS](https://github.com/CIF-Rochester/wiki/wiki/Enabling-HTTPS)
 * [Kerberizing Linux](https://github.com/CIF-Rochester/wiki/wiki/Kerberizing-Linux)
 * [Naming Scheme](https://github.com/CIF-Rochester/wiki/wiki/Naming-Scheme)
