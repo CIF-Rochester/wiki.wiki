@@ -10,7 +10,7 @@
 * Memory = 384MB (?)
 * Storage = 10GB HDD
 
-Grimreaper is a server dedicated to running the card reader daemon and interfacing with the card reader firmware.
+Grimreaper is a server dedicated to running the card reader daemon and interfacing with the card reader firmware. It is located above the door to the lab.
 
 ## Firmware
 Grimreaper is connected directly to a microcontroller, which interfaces with the card reader and door strike wires. In our case, the microcontroller is an Arduino Uno R3 with a custom shield. The shield has wires soldered to it which connect to the card reader and door strike wires via wire caps. The Arduino is then connected to Grimreaper via a USB cable. Communication with this firmware is done over a serial port, usually one of the <tt>/dev/ttyACM</tt> devices.
