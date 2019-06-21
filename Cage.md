@@ -6,3 +6,4 @@ The Cage is where all of our servers and much of our networking and A/V systems 
 * [CIFAFS](https://github.com/CIF-Rochester/wiki/wiki/CIFAFS)
 * [Grimreaper](https://github.com/CIF-Rochester/wiki/wiki/Grimreaper)
 * [Labmaster](https://github.com/CIF-Rochester/wiki/wiki/Labmaster)
+* [Labmistress](https://github.com/CIF-Rochester/wiki/wiki/Labmistress)
