@@ -6,7 +6,7 @@
 * OS = Debian 7
 * Model = Intel NUC
 
-It is a DHCP peer with [[wintermute]] and will have DNS mirrored from [[labmistress]].
+It is a DHCP peer with [[wintermute]], has DNS mirrored from [[labmistress]], and acts as our mail server.
 
 ## Roles DHCP
 [[Wintermute]] and Neuromancer are the CIF network DHCP servers, configured for DHCP failover.
@@ -64,3 +64,6 @@ Install isc-dhcp-server through apt-get. Then copy over /etc/dhcpd.conf from the
 Neuromancer is set up as a slave DNS replicating from [[labmistress]].
 ### Configuration
 Configure the same as [[wintermute]].
+
+## Mail Server
+Not much is known about the exact setup, but it is assumed to be very similar to [[Data]], its precursor that was a VM on Sunstorm.
