@@ -12,4 +12,5 @@ If you have any issues or have ideas for improving the lab, please either talk t
 * [HP LaserJet 4000N](https://github.com/CIF-Rochester/wiki/wiki/HP-LaserJet-4000N)
 * [Xerox Phaser 6510](https://github.com/CIF-Rochester/wiki/wiki/Xerox-Phaser-6510)
 ### Misc
+* [A/C Unit](https://github.com/CIF-Rochester/wiki/wiki/AC-Unit)
 * [A/V System](https://github.com/CIF-Rochester/wiki/wiki/AV-System)
