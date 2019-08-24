@@ -8,7 +8,7 @@
 * Processor = 2 Intel Xeon 1.6Ghz Quad Core
 * Storage = 320GB HDD, 2 160GB SATA HDD with RAID setup)
 * Redundant Power = Yes
-* IP = static, ***.***.2**.127
+* IP = static, `***.***.2**.127`
 
 Sunstorm is running Debian as a Dom0 for a Xen hypervisor.
 
