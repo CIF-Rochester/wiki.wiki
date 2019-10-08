@@ -31,3 +31,20 @@ Both outgoing Tech Directors are responsible for:
 The incoming Tech Directors are responsible for:
 * Talking with their other incoming Tech Director to share responsibilities
 * Picking up their keys from Res-Life
+
+### Note
+To add incoming Tech Directors to the various groups in Labmistress, do the following:
+* Log into Labmistress
+* Go to Administrative Tools
+* Go to Active Directory Users and Computers
+* Go to People
+* Open up each Tech Director's page
+* Go the the "Member of" tab
+* Click "Add"
+* Type in each of the group names and press Enter
+* Click Apply and exit the window
+
+To change email aliases:
+* Log onto Neuromancer
+* Edit /etc/aliases with the netIDs of the new board members
+* run the command "newaliases"
