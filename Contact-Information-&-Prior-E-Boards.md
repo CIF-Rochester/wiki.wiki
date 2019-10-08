@@ -11,11 +11,11 @@ Should you need to contact a member of the current Executive Board, you can reac
 
 **Logistics:** Dan Cohen ('21)
 
-**Sec-Tres:** Jessica Wang ('21)
+**Sec-Tres:** Lucas Wang ('21)
 
 **Tech Services:** Austin Varela ('20)
 
-**Tech Maintenance:** Joshua Coppola ('21)
+**Tech Maintenance:** (Spring) Joshua Coppola ('21) / (Fall) TBA
 
 ## Past E-Boards:
 ### 2018
