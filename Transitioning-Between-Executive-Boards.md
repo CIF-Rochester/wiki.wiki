@@ -27,10 +27,12 @@ Both outgoing Tech Directors are responsible for:
 * Both incoming Tech Directors should be given access to all private CIF repositories, and one Tech Director should be given ownership
 * Contacting IT (through the Help Desk) to change the ownership of all CIF u.rochester emails to the incoming Board members
 * Turning in their Lab and Cage keys to Res-Life
+* Adding new members to the board Trello
 
 The incoming Tech Directors are responsible for:
 * Talking with their other incoming Tech Director to share responsibilities
 * Picking up their keys from Res-Life
+* Updating the wiki to reflect the current board membership
 
 ### Note
 To add incoming Tech Directors to the various groups in Labmistress, do the following:
