@@ -15,7 +15,7 @@ Should you need to contact a member of the current Executive Board, you can reac
 
 **Tech Services:** Austin Varela ('20)
 
-**Tech Maintenance:** (Spring) Joshua Coppola ('21) / (Fall) TBA
+**Tech Maintenance:** (Spring) Joshua Coppola ('21) / (Fall) Cole Miller ('20)
 
 ## Past E-Boards:
 ### 2018
