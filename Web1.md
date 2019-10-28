@@ -1,3 +1,18 @@
+# Info
+* IP = 128.151.220.2
+* Purpose = Primary web server
+* Kerberized logins = No
+* AFS client = Yes
+* Hardware
+* Model = HP ProLiant DL360 G7
+* Architecture = x86_64
+* Processor = 2.4GHz Intel Xeon E5620
+* Memory = 6GB Redundant
+* Storage = 4x 72GB 10K SAS HDDs in RAID 5
+* Disc Drives = DVD-ROM
+* Redundant Power = Yes
+* OS = Debian 8.7.1
+
 Web1 is CIF's production Web server currently hosting our website at
 <https://cif.rochester.edu>. It is running Debian 8.7.1. Development
 work was supposed to be done on [[Webplusplus]],
@@ -102,7 +117,9 @@ For software selection:
 
 You'll probably want to go ahead and:
 
-`sudo -s`
+```
+sudo -s
+```
 
 so that you'll become root and stay there, since you'll need that for
 most of these operations.
