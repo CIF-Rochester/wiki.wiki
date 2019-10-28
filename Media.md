@@ -140,87 +140,87 @@ sheet](http://mod-rewrite-cheatsheet.com) might be useful here.
 
     DocumentRoot /var/www/cif-media
     <Directory />
-	    Options FollowSymLinks
-	    AllowOverride None
+        Options FollowSymLinks
+        AllowOverride None
     </Directory>
     <Directory /var/www/cif-media>
-	    Options Indexes FollowSymLinks
-	    AllowOverride None
-	    Order allow,deny
-	    allow from all
+        Options Indexes FollowSymLinks
+        AllowOverride None
+        Order allow,deny
+        allow from all
 
-	    # Allow unauthenticated users to view pages
-	    # This will make WebAuth values available on all pages for logged in users
-	    AuthType WebAuth
-	    require valid-user
-	    WebAuthOptional on
+        # Allow unauthenticated users to view pages
+        # This will make WebAuth values available on all pages for logged in users
+        AuthType WebAuth
+        require valid-user
+        WebAuthOptional on
 
-	    # LDAP attributes to obtain
-	    WebAuthLdapAttribute displayName
-	    WebAuthLdapAttribute givenName
-	    WebAuthLdapAttribute mail
-	    WebAuthLdapAttribute uid
-	    WebAuthLdapAttribute memberOf
+        # LDAP attributes to obtain
+        WebAuthLdapAttribute displayName
+        WebAuthLdapAttribute givenName
+        WebAuthLdapAttribute mail
+        WebAuthLdapAttribute uid
+        WebAuthLdapAttribute memberOf
 
-	    WebAuthPostReturnURL https://media.cif.rochester.edu
+        WebAuthPostReturnURL https://media.cif.rochester.edu
 
-	    WebAuthUseCreds on
-	    WebAuthCred krb5 krbtgt/cif.rochester.edu@CIF.ROCHESTER.EDU
-	    WebAuthCred krb5 afs/cif.rochester.edu@CIF.ROCHESTER.EDU
-	    WebAuthCred krb5 ldap/labmistress.cif.rochester.edu@CIF.ROCHESTER.EDU
-	    
-	    RewriteEngine on
-	    RewriteBase /
+        WebAuthUseCreds on
+        WebAuthCred krb5 krbtgt/cif.rochester.edu@CIF.ROCHESTER.EDU
+        WebAuthCred krb5 afs/cif.rochester.edu@CIF.ROCHESTER.EDU
+        WebAuthCred krb5 ldap/labmistress.cif.rochester.edu@CIF.ROCHESTER.EDU
+        
+        RewriteEngine on
+        RewriteBase /
 
-	    # Allow /view/## to be synonymous with /view?id=##
-	    RewriteRule ^view/(\d+) view.php?id=$1 [L]
+        # Allow /view/## to be synonymous with /view?id=##
+        RewriteRule ^view/(\d+) view.php?id=$1 [L]
 
-	    # Allow /revisions/## to be synonymous with /revisions?id=##
-	    RewriteRule ^revisions/(\d+) revisions.php?id=$1 [L]
+        # Allow /revisions/## to be synonymous with /revisions?id=##
+        RewriteRule ^revisions/(\d+) revisions.php?id=$1 [L]
 
-	    # Allow /download/## to be synonymous with /download?id=##
-	    RewriteRule ^download/(\d+) download.php?id=$1 [L]
+        # Allow /download/## to be synonymous with /download?id=##
+        RewriteRule ^download/(\d+) download.php?id=$1 [L]
 
-	    # Allow /search/query to be synonymous with /search?for=query
-	    RewriteRule ^search/([^/]+) search.php?for=$1 [L]
+        # Allow /search/query to be synonymous with /search?for=query
+        RewriteRule ^search/([^/]+) search.php?for=$1 [L]
 
-	    # Redirect /search?for=query to /search/query
-	    # Rewrite using %{THE_REQUEST} instead of %{QUERY_STRING} to prevent recursion
-	    RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /search\?for=([^\&\ ]+)
-	    RewriteRule ^search search/%1? [L,R=301]
+        # Redirect /search?for=query to /search/query
+        # Rewrite using %{THE_REQUEST} instead of %{QUERY_STRING} to prevent recursion
+        RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /search\?for=([^\&\ ]+)
+        RewriteRule ^search search/%1? [L,R=301]
 
-	    # Allow /tagged/tagname to be synonymous with /tagged?tag=tagname
-	    RewriteRule ^tagged/([^/]+) tagged.php?tag=$1 [L]
+        # Allow /tagged/tagname to be synonymous with /tagged?tag=tagname
+        RewriteRule ^tagged/([^/]+) tagged.php?tag=$1 [L]
 
-	    # Allow /####/Month to be synonymous with /archive?year=####&month=Month
-	    RewriteRule ^(\d{4})/([^/]+) archive.php?year=$1&month=$2 [L]
+        # Allow /####/Month to be synonymous with /archive?year=####&month=Month
+        RewriteRule ^(\d{4})/([^/]+) archive.php?year=$1&month=$2 [L]
 
-	    # Allow /revise/## to be synonymous with /revise?id=##
-	    RewriteRule ^members/revise/(\d+) members/revise.php?id=$1 [L]
+        # Allow /revise/## to be synonymous with /revise?id=##
+        RewriteRule ^members/revise/(\d+) members/revise.php?id=$1 [L]
 
-	    # Remove the trailing slash unless this is a directory
-	    # Don't redirect POST requests to preserve POST data
-	    RewriteCond %{REQUEST_METHOD} !POST
-	    RewriteCond %{REQUEST_FILENAME} !-d
-	    RewriteRule ^(.*)/$ $1 [R=301,L]
+        # Remove the trailing slash unless this is a directory
+        # Don't redirect POST requests to preserve POST data
+        RewriteCond %{REQUEST_METHOD} !POST
+        RewriteCond %{REQUEST_FILENAME} !-d
+        RewriteRule ^(.*)/$ $1 [R=301,L]
 
-	    # Rewrite PHP files to an extensionless URL
-	    RewriteCond %{REQUEST_FILENAME} !-d
-	    RewriteCond %{REQUEST_FILENAME}\.php -f
-	    RewriteRule ^(.*)$ $1.php [L]
+        # Rewrite PHP files to an extensionless URL
+        RewriteCond %{REQUEST_FILENAME} !-d
+        RewriteCond %{REQUEST_FILENAME}\.php -f
+        RewriteRule ^(.*)$ $1.php [L]
 
-	    # Redirect external PHP requests to the extensionless url
-	    # Don't redirect POST requests to preserve POST data
-	    RewriteCond %{REQUEST_METHOD} !POST
-	    RewriteCond %{THE_REQUEST} ^[A-Z]+\ /([^/]+/)*[^.#?\ ]+\.php([#?][^\ ]*)?\ HTTP/
-	    RewriteRule ^(([^/]+/)*[^.]+)\.php $1 [R=301,L]
+        # Redirect external PHP requests to the extensionless url
+        # Don't redirect POST requests to preserve POST data
+        RewriteCond %{REQUEST_METHOD} !POST
+        RewriteCond %{THE_REQUEST} ^[A-Z]+\ /([^/]+/)*[^.#?\ ]+\.php([#?][^\ ]*)?\ HTTP/
+        RewriteRule ^(([^/]+/)*[^.]+)\.php $1 [R=301,L]
     </Directory>
 
     <Directory /var/www/cif-media/members>
-	    # Restrict access to this directory
-	    WebAuthOptional off
-	    require privgroup CN=admins,OU=LinuxGroups,OU=People,DC=cif,DC=rochester,DC=edu
-	    require privgroup CN=board,OU=LinuxGroups,OU=People,DC=cif,DC=rochester,DC=edu
+        # Restrict access to this directory
+        WebAuthOptional off
+        require privgroup CN=admins,OU=LinuxGroups,OU=People,DC=cif,DC=rochester,DC=edu
+        require privgroup CN=board,OU=LinuxGroups,OU=People,DC=cif,DC=rochester,DC=edu
     </Directory>
 
     # Enable gzip
