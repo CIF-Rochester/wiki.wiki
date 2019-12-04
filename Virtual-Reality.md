@@ -26,4 +26,3 @@ The process for members using the VR system is standardized:
 7. Once the user has finished using the headset, the tech director should check for any damage and ensure the system is still logged into the shared CIF Oculus account. 
 8. The tech director should then have the user write the time of completion on the sign-out sheet and return the user's University ID Card.
 9. The tech director may then want to begin charging the headset before locking it in the cage again.
-3. 
