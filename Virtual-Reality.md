@@ -11,7 +11,7 @@ CIF owns a virtual reality headset for public usage. The headset is specifically
 
 # Maintenance of the VR System
 To ensure that members can quickly get started with VR once they request to use it, it is important to perform the following tasks routinely:
-1. Check if the headset's charge. If it is at less than ~80% charge consider recharging it.
+1. Check if the headset's charged. If it is at less than ~80% charge consider recharging it.
 2. Check for updates. If there is an OS upgrade or game patch, consider running the update in the background while the system is not in use.
 3. Check for the availability of materials. Make sure that there is room in the sign-out sheet, there are extra VR Usage Waivers, there are temporary covers still available, etc.
 
