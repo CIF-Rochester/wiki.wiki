@@ -30,4 +30,12 @@ The process for members using the VR system is standardized:
 # Headset Info
 ## Controllers
 * The controllers are NOT rechargeable. They are each powered by a single AA battery. The side opposite the trigger has a panel you can remove by pressing down sliding the panel down.
-* 
+* The right-hand controller is the one with the oculus symbol button and the left-hand controller is the one with the list button. (The triggers should face each other when both controllers are held by their correct hands)
+
+## Configuration Management
+* The headset can be configured through the use of the iOS/Android mobile app
+
+## Lenses
+* Do not use any liquid cleaners on the lenses
+* Do not expose the lenses to direct sunlight
+* Spacing between lenses can be modified with the slider on the bottom of the device
