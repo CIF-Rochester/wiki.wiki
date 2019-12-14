@@ -39,3 +39,9 @@ The process for members using the VR system is standardized:
 * Do not use any liquid cleaners on the lenses
 * Do not expose the lenses to direct sunlight
 * Spacing between lenses can be modified with the slider on the bottom of the device
+* The box contains an optional eyeglasses spacer
+
+## Guardian system
+* The user should re-calibrate the guardian system
+* Stationary - The user is not expected to move around
+* Roomscale - The user can calibrate the guardian system to the play area
