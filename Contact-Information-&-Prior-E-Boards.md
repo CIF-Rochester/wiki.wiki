@@ -7,6 +7,18 @@ Should you need to contact a member of the current Executive Board, you can reac
 * Junior Tech Director: CIF_juniortechdirector@u.rochester.edu
 
 ## Current Executive Board Members:
+**Chair:** Lloyd Page ('21)
+
+**Logistics:** Casey A'Hearn ('22)
+
+**Sec-Tres:** Liam Hainsworth ('22)
+
+**Tech Services:** Joshua Coppola ('21)
+
+**Tech Maintenance:** Jack Llun ('22)
+
+## Past E-Boards:
+### 2019
 **Chair:** Tommy Hanson ('20)
 
 **Logistics:** Dan Cohen ('21)
@@ -16,8 +28,6 @@ Should you need to contact a member of the current Executive Board, you can reac
 **Tech Services:** Austin Varela ('20)
 
 **Tech Maintenance:** (Spring) Joshua Coppola ('21) / (Fall) Cole Miller ('20)
-
-## Past E-Boards:
 ### 2018
 **Chair:** Isabel Anderson ('20)
 
