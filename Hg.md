@@ -1,0 +1,1 @@
+hg was our old source code repository. It has since been moved into GitHub repositories. 
