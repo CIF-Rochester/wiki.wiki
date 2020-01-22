@@ -14,6 +14,8 @@ All of the information here pertains to servers or services that are no longer i
 * [Skynet](https://github.com/CIF-Rochester/wiki/wiki/Skynet)
 * [Web2](https://github.com/CIF-Rochester/wiki/wiki/Web2)
 * [Webplusplus](https://github.com/CIF-Rochester/wiki/wiki/Webplusplus)
+* [Wwwtest](https://github.com/CIF-Rochester/wiki/wiki/Wwwtest)
+* [Xana](https://github.com/CIF-Rochester/wiki/wiki/Xana)
 ## Reference:
 * [Booting into Open Firmware](https://github.com/CIF-Rochester/wiki/wiki/Booting-into-Open-Firmware)
 * [Headless Booting a PowerPC Xserve](https://github.com/CIF-Rochester/wiki/wiki/Headless-Booting-a-PowerPC-Xserve)
