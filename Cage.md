@@ -2,6 +2,15 @@ The Cage is where all of our servers and much of our networking and A/V systems 
 
 ## Devices
 ### Servers
+* [[ackerman]]
+* [[blackmesa]]
+* [[citadel]]
+* [[dantooine]]
+* [[ebonhawk]]
+* [[hal]]
+* [[normandy]]
+
+Note: All servers below this line were deprecated in Spring 2020 
 * [[Atlas]]
 * [[CIFAFS]]
 * [[Grimreaper]]
@@ -15,9 +24,17 @@ The Cage is where all of our servers and much of our networking and A/V systems 
 * [[Web1]]
 * [[Exdeath]]
 ### VMs
+#### Hosted on [[normandy]]
+* [[crucible]]
+* [[pandora]]
+* [[web1]] (temporary location)
+#### Hosted on [[ebonhawk]]
+* [[taris]]
+
+Note: all VMs below this line were replaced Spring 2020
 #### Hosted on Sunstorm
 * [[Magi]]
 * [[Wintermute]]
-### Networking
+### Networking (Out of date)
 * [[Frank]]
 * [[Lab Switch]]
