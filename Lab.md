@@ -9,6 +9,7 @@ If you have any issues or have ideas for improving the lab, please either talk t
 [[Coming Soon]]
 ### Printers
 * [HP P4014](https://github.com/CIF-Rochester/wiki/wiki/HP-P4014)
+* [HP P4015](https://github.com/CIF-Rochester/wiki/wiki/HP-P4015)
 * [HP LaserJet 4000N](https://github.com/CIF-Rochester/wiki/wiki/HP-LaserJet-4000N)
 * [Xerox Phaser 6510](https://github.com/CIF-Rochester/wiki/wiki/Xerox-Phaser-6510)
 ### Misc
