@@ -1,4 +1,4 @@
-The A/V System in the [[Lab]] is designed to provide a way to play music, show movies, give presentations, etc. without needing to bring down and set up additional equipment every time. It is centrally controlled from a touch screen, much like the systems in the lecture halls on campus, so all the equipment can be controlled from one place, and equipment inside [[The Cage]] can be controlled without having physical access to it.
+The A/V System in the [[Lab]] is designed to provide a way to play music, show movies, give presentations, etc. without needing to bring down and set up additional equipment every time. It is centrally controlled from a touch screen, much like the systems in the lecture halls on campus, so all the equipment can be controlled from one place, and equipment inside the [[Cage]] can be controlled without having physical access to it.
 
 # Components
 ## Sony STR-K7000
