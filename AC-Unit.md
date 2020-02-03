@@ -1,4 +1,6 @@
-In the back left corner of the lab, there is a window-mounted air conditioning unit mounted to the wall near the top. This is our means of keeping the lab cool despite all of the hardware as Anderson Tower does not have any form of air conditioning. This A/C unit must be kept powered on at all times, as if it is not on for more than a few hours, the entire lab will begin to heat up. Depending on the time of year, having no A/C will lead to machines overheating in as little as 48 hours. For this reason, it is always best to check that the A/C is on and functioning anytime you are in the lab. 
+In the back left corner of the lab, there is a window-mounted air conditioning unit mounted to the wall near the top. This is our means of keeping the lab cool despite all of the hardware as Anderson Tower does not have any form of air conditioning. This A/C unit must be kept powered on at all times, as if it is not on for more than a few hours, the entire lab will begin to heat up. Depending on the time of year, having no A/C will lead to machines overheating in as little as 48 hours. For this reason, it is always best to check that the A/C is on and functioning any time you are in the lab.
+
+One thing to note: the A/C does have a remote controller. As of Spring 2020, this is kept behind the P4014 printer in the back right of the lab.
 
 ### History
 As far as we know, there has been some form of A/C unit in its spot on the wall for almost as long as the lab has existed. 
