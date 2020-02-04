@@ -2,7 +2,7 @@ Gentoo was CIF's private mirror for the Gentoo portage tree. All Gentoo machines
 
 It appears to be offline as of December 2016 (no response from pinging its IP, and as far as we know, we no longer have any Gentoo machines).
 
-Gentoo was hosted as a Gentoo-based jail on [[Sunstorm]], and has a static IP of 128.151.220.23
+Gentoo was hosted as a Gentoo-based jail on [[Sunstorm]], and has a static IP of `###.###.220.23`
 
 ## Setup
 The set up for the server is relatively simple: just get the package
