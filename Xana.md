@@ -13,7 +13,7 @@ First, we install the required tools:
 
 
 <pre>  option domain-name "cif.rochester.edu";
-  option domain-name-servers 128.151.220.31, 128.151.220.30;
+  option domain-name-servers ###.###.220.31, ###.###.220.30;
 
   subnet 192.168.1.0 netmask 255.255.255.0 {
       authoritative;
@@ -69,12 +69,12 @@ Now we need to setup the machine to forward the lab VLAN to the internet. We can
  
  #Don't forward from the outside to the inside.
  #but allow servers to talk (--Isaac)
- iptables -A FORWARD -i eth1 -o eth0 ! -s 128.151.220.0/25 -j REJECT
+ iptables -A FORWARD -i eth1 -o eth0 ! -s ###.###.220.0/25 -j REJECT
  #iptables -A FORWARD -i eth1 -o eth1 -j REJECT
  
  #And, we want to redirect SMB traffic destined for web to labmistress so that GPs might work:
- iptables -t nat -A PREROUTING -i eth0 -p tcp -d 128.151.220.120 --dport 445 -j DNAT --to 128.151.220.31
- iptables -t nat -A PREROUTING -i eth0 -p tcp -d 128.151.220.2 --dport 445 -j DNAT --to 128.151.220.31
+ iptables -t nat -A PREROUTING -i eth0 -p tcp -d ###.###.220.120 --dport 445 -j DNAT --to ###.###.220.31
+ iptables -t nat -A PREROUTING -i eth0 -p tcp -d ###.###.220.2 --dport 445 -j DNAT --to ###.###.220.31
  
  #Enable routing.
  echo 1 > /proc/sys/net/ipv4/ip_forward
@@ -115,7 +115,7 @@ Next, we need to install and configure samba to allow our Windows machines to ac
 
 
 <pre>  Listen localhost:631
-  Listen 128.151.220.31
+  Listen ###.###.220.31
 
 </pre>Next, add the following configs to the file after the "#Restrict access to the server..." line:
 
@@ -125,8 +125,8 @@ Next, we need to install and configure samba to allow our Windows machines to ac
    Deny from all
    Allow 127.0.0.1
    Allow 192.168.1.* 
-   Allow 128.151.220.30
-   Allow 128.151.220.31
+   Allow ###.###.220.30
+   Allow ###.###.220.31
   </Location>
 
 </pre>This will allow only computers on the Lab network to print to the printer through CUPS.
@@ -191,7 +191,7 @@ To download the server:
 
 
 <pre>  option domain-name "cif.rochester.edu";
-  option domain-name-servers 128.151.220.31, 128.151.220.30;
+  option domain-name-servers ###.151.220.31, ###.151.220.30;
   option subnet-mask 255.255.255.0;
   option routers 192.168.1.1;
   subnet 192.168.1.0 netmask 255.255.255.0 {
