@@ -1,12 +1,12 @@
 ## Information
-* IP = 128.151.220.33
+* IP = `###.###.220.33`
 * Purpose = Fail-over for DHCP, Mail, and DNS
 * Kerberized logins = No
 * AFS client = No
 * OS = Debian 7
 * Model = Intel NUC
 
-It is a DHCP peer with [[wintermute]], has DNS mirrored from [[labmistress]], and acts as our mail server.
+It is a DHCP peer with [[wintermute]], has DNS mirrored from [[labmistress]], and acts as our mail server. It was deprecated and replaced with [[dantooine]] and [[taris]] for DNS, and [[ben]] for DHCP in January 2020.
 
 ## Roles DHCP
 [[Wintermute]] and Neuromancer are the CIF network DHCP servers, configured for DHCP failover.
