@@ -1,11 +1,11 @@
 ## Information
-* IP = 128.151.220.58
+* IP = `###.###.220.58`
 * Purpose = Minecraft server
 * Predecessor = [[cubes]]
 
 
 
-Hedrons is a Debian-based system used to run a Minecraft server for CIF. Hedrons has static IP 128.151.220.58.
+Hedrons is a Debian-based system used to run a Minecraft server for CIF.
 
 ## Setup
 Once you've set up the standard Debian installation, there are a few necessary packages you'll need to install from the repositiories:
