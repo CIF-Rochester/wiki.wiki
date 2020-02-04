@@ -1,16 +1,20 @@
 # Info
-* IP = 128.151.220.2
+* IP = `###.###.167.68`
 * Purpose = Primary web server
 * Kerberized logins = No
 * AFS client = Yes
-* Hardware
-* Model = HP ProLiant DL360 G7
-* Architecture = x86_64
-* Processor = 2.4GHz Intel Xeon E5620
-* Memory = 6GB Redundant
-* Storage = 4x 72GB 10K SAS HDDs in RAID 5
-* Disc Drives = DVD-ROM
-* Redundant Power = Yes
+* Hardware (historic)
+    * Model = HP ProLiant DL360 G7
+    * Architecture = x86_64
+    * Processor = 2.4GHz Intel Xeon E5620
+    * Memory = 6GB Redundant
+    * Storage = 4x 72GB 10K SAS HDDs in RAID 5
+    * Disc Drives = DVD-ROM
+    * Redundant Power = Yes
+* Hardware (current)
+    * VM (QEMU/KVM) on [[normandy]]
+    * 4 cores
+    * 4 GB RAM
 * OS = Debian 8.7.1
 
 Web1 is CIF's production Web server currently hosting our website at
@@ -20,6 +24,8 @@ but that server seems to have been taken offline.
 
 Historically, Web1 hosted [[dlions]] and
 [[wwwtest]] but no longer does.
+
+In January of 2020, Web1 was migrated to our new VM servers. 
 
 WordPress
 ---------
