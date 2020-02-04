@@ -1,6 +1,6 @@
 Hexagontable was a previous server used to provide shell logon to members with CIF accounts. It has been replaced by [[Heptagontable]].
 
-It connected to our [[cifafs|AFS server]] and used our [[labmaster|LDAP server]] to authenticate users. This server was set up by [[User:Tdegenko]] on the UR Cisco Switch, and it had a static IP address of 128.151.220.10 and public hostname of hexagontable.cif.rochester.edu. It also had several other hostnames that point to it, including ptable.cif.rochester.edu, squaretable.cif.rochester.edu, and pentagontable.cif.rochester.edu (due to this server's special naming scheme).
+It connected to our [[cifafs|AFS server]] and used our [[labmaster|LDAP server]] to authenticate users. This server was set up by [[User:Tdegenko]] on the UR Cisco Switch, and it had a static IP address of `###.###.220.10` and public hostname of hexagontable.cif.rochester.edu. It also had several other hostnames that point to it, including ptable.cif.rochester.edu, squaretable.cif.rochester.edu, and pentagontable.cif.rochester.edu (due to this server's special naming scheme).
 
 ## Current Issues
 * Seems to take a while to login
@@ -32,9 +32,9 @@ select install
 </pre>with:
 
 <pre>  iface eth0 inet static
-    address 128.151.220.10
+    address ###.###.220.10
     netmask 255.255.255.0
-    gateway 128.151.220.250
+    gateway ###.###.220.250
 </pre>run:
 
 <pre>  apt-get install krb5-config libpam-heimdal heimdal-clients
@@ -113,7 +113,7 @@ install nss:
 </pre>in /etc/nslcd.conf set ldap server to:
 
 
-<pre>  uri ldap://128.151.220.30
+<pre>  uri ldap://###.###.220.30
 
 </pre>set search base to:
 
