@@ -50,7 +50,8 @@ so answer "no" for now. When you reach the "Router>" prompt, type
  hostname Frank
  config-register 0x2102
  exit
-</pre>Replace <password> with the password you want to use to protect the privileged mode of the console. Note that it WILL be displayed in plaintext as you do that, so make sure no plebs are looking over your shoulder. The other commands set the router's hostname to Frank and reset the configuration register back to its normal setting (and then exit config mode). Now, go ahead and type
+</pre>
+Replace <password> with the password you want to use to protect the privileged mode of the console. Note that it WILL be displayed in plaintext as you do that, so make sure no plebs are looking over your shoulder. The other commands set the router's hostname to Frank and reset the configuration register back to its normal setting (and then exit config mode). Now, go ahead and type
 
 <pre> reload
 </pre>to store all of this and reboot. Go get a snack while the router takes its time to do that.
@@ -79,13 +80,13 @@ Now, we have to configure the interfaces. Let's start with the lab side (in this
 line enters interface config mode, and the final "exit" backs out of that back to global config mode (where you started from). Now, let's configure the UR side:
 
 <pre> interface fa0/0
- ip address 128.151.220.4 255.255.255.0
+ ip address ###.###.220.4 255.255.255.0
  ip nat outside
  exit
 </pre>Now that both sides are configured, we'll enter a few other general IP settings. Still at the global config prompt:
 
-<pre> ip default-gateway 128.151.220.250
- ip name-server 128.151.220.31 128.151.220.30
+<pre> ip default-gateway ###.###.220.250
+ ip name-server ###.###.220.31 ###.###.220.30
 </pre>This sets the default gateway on the UR side and the default DNS servers ([[Labmistress]] and [[Labmaster]]).
 
 
@@ -96,7 +97,7 @@ Still at the global config prompt, enter DHCP config mode by running:
 
 <pre> network 192.168.1.0 255.255.255.0
  default-router 192.168.1.1
- dns-server 128.151.220.31 128.151.220.30
+ dns-server ###.###.220.31 ###.###.220.30
  domain-name cif.rochester.edu
  lease 1
 </pre>This puts DHCP into the 192.168.1.* range, tells it to send the router's IP out as the default gateway, sets [[Labmistress]] and [[Labmaster]], tells it to send out "cif.rochester.edu" as the domain name, and configures a lease time of 1 day (you could set it longer if you want). It should bump you back out to global config after the last command, but you should be able to jump out using "exit" if it doesn't.
@@ -111,7 +112,7 @@ Eventually, we may want to configure additional options for such things as PXE b
 
 ## Configuring the Default Route
 Since we haven't enabled any protocols with which the router can learn the network topology, we need to tell it where to send traffic destined for outside our portion of the UR network. From global config, run:
-<pre> ip route 0.0.0.0 0.0.0.0 128.151.220.250
+<pre> ip route 0.0.0.0 0.0.0.0 ###.###.220.250
 </pre>to tell the router to send all traffic that doesn't match another rule to our gateway on the UR network.
 
 
