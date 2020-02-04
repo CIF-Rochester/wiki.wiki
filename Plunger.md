@@ -1,6 +1,5 @@
 ## Information
-* IP = 192.168.1.8
-128.151.220.18
+* IP = `192.168.1.8` and `###.###.220.18`
 * Purpose = Backup Server
 * Kerberized logins = No
 * AFS client = No
@@ -12,8 +11,7 @@
 * Storage = 2x 36.4GB Ultra160 SCSI HDDs in RAID 1, 4x 73GB Ultra320 SCSI HDDs in RAID 5
 * Redundant Power = Yes
 
-Plunger is the thing that gets you out of sticky situations. It's the server that manages the process of backing up the rest of CIF's servers (well, many of them at least). It has approximately 220GB worth of space to store backups, and is also connected to an LTO-2 tape
-drive for copying those backups to be taken offsite (i.e. up to floor, out of the [[Lab]]).
+Plunger is the thing that gets you out of sticky situations. It's the server that manages the process of backing up the rest of CIF's servers (well, many of them at least). It has approximately 220GB worth of space to store backups, and is also connected to an LTO-2 tape drive for copying those backups to be taken offsite (i.e. up to floor, out of the [[Lab]]). Plunger was taken off-line in Fall 2019.
 
 ## Setup
 ### Tape Drive
