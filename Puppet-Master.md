@@ -1,6 +1,6 @@
 ## Information
 * caption = The Puppet Master (Project 2501) from Ghost in the Shell.
-* IP = 128.151.220.251
+* IP = `###.###.220.251`
 * Purpose = Tech director-only file repo
 * Kerberized logins = Yes
 * AFS client = Yes
@@ -48,10 +48,10 @@ Run <code>xm console PuppetMaster</code> on Sunstorm to enter the VM console for
 * The installer claimed it could not find a default route for connecting to the internet
   * Select "no" when asked about continuing without a default route
   * Select "Configure the network manually"
-  * IP Address: <tt>128.151.220.251</tt>
+  * IP Address: <tt>###.###.220.251</tt>
   * Netmask: <tt>255.255.255.0</tt>
-  * Gateway: <tt>128.151.220.250</tt>
-  * Nameserver: <tt>128.151.220.32 128.151.220.31 8.8.8.8</tt> (only the first three will be put in <tt>/etc/resolv.conf</tt>)
+  * Gateway: <tt>###.###.220.250</tt>
+  * Nameserver: <tt>###.###.220.32 ###.###.220.31 8.8.8.8</tt> (only the first three will be put in <tt>/etc/resolv.conf</tt>)
 * Hostname: <tt>puppetmaster</tt>
 * Domain Name: <tt>cif.rochester.edu</tt>
 * Partition Disks
