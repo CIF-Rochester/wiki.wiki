@@ -1,5 +1,5 @@
 ## Information
-* IP = 128.151.220.188
+* IP = `###.###.220.188`
 * Purpose = Multimedia System
 * Kerberized logins = Yes
 * AFS client = Yes
