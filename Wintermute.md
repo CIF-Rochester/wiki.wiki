@@ -17,12 +17,12 @@ section was added so that it and [[neuromancer]]
 would serve IP's for the upper half our subnet.
 
 ```
-subnet 128.151.220.0 netmask 255.255.255.0 {
+subnet ###.###.220.0 netmask 255.255.255.0 {
     option subnet-mask 225.225.225.0;
-    option routers 128.151.220.250;
+    option routers ###.###.220.250;
     pool {
         failover peer "failover-peer";
-        range 128.151.220.128 128.151.220.249;
+        range ###.###.220.128 ###.###.220.249;
     }
 }
 ```
@@ -31,7 +31,7 @@ Additionaly the lines:
 
 ```
 option domain-name "cif.rochester.edu";
-option domain-name-servers 128.151.220.32,128.151.220.33;
+option domain-name-servers ###.###.220.32,###.###.220.33;
 ```
 
 were added.
@@ -53,22 +53,22 @@ zone "cif.rochester.edu" IN {
     type slave;
     file "/var/cache/bind/cif.rochester.edu.zone";
     // allow-update { none; };
-    //allow-transfer { 129.151.220.31/32; };
-    masters { 128.151.220.31; };
+    //allow-transfer { ###.###.220.31/32; };
+    masters { ###.###.220.31; };
 };
 zone "lists.cif.rochester.edu" IN {
     type slave;
     file "/var/cache/bind/lists.cif.rochester.edu.zone";
     // allow-update { none; };
-    //allow-transfer { 129.151.220.31/32; };
-    masters { 128.151.220.31; };
+    //allow-transfer { ###.###.220.31/32; };
+    masters { ###.###.220.31; };
 };
-zone "220.151.128.in-addr.arpa" IN {
+zone "###.151.128.in-addr.arpa" IN {
     type slave;
-    file "/var/cache/bind/220.151.128.rev";
+    file "/var/cache/bind/###.151.128.rev";
     // allow-update { none; };
     //allow-transfer { 192.168.0.1/32; };
-    masters { 128.151.220.31; };
+    masters { ###.###.220.31; };
 };
 ```
 
@@ -92,7 +92,7 @@ Then open `/etc/bind/named.conf.local` and add the lines:
 
 ```
 view "local" in {
-    match-clients {128.151.220.0/24; };
+    match-clients {###.###.220.0/24; };
     recursion yes;
     additional-from-auth yes;
     additional-from-cache yes;
