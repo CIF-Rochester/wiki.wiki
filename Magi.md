@@ -1,5 +1,5 @@
 # Info
-* IP = 128.151.220.3
+* IP = `###.###.220.3`
 * Purpose = Miscellaneous web server; memcached, WebKDC
 * Kerberized logins = Yes
 * AFS client = No
@@ -35,10 +35,10 @@ here should be intuitive.
     -   Select "no" when asked about continuing without a default
         route
     -   Select "Configure the network manually"
-    -   IP Address: `128.151.220.3`
+    -   IP Address: `###.###.220.3`
     -   Netmask: `255.255.255.0`
-    -   Gateway: `128.151.220.250`
-    -   Nameserver: `128.151.220.30 128.151.220.31 8.8.8.8` (only the
+    -   Gateway: `###.###.220.250`
+    -   Nameserver: `###.###.220.30 ###.###.220.31 8.8.8.8` (only the
         first three will be put in `/etc/resolv.conf`)
 -   Hostname: `magi`
 -   Domain Name: `cif.rochester.edu`
@@ -457,7 +457,7 @@ apt-get install memcached
 Edit `/etc/memcached.conf` and change `-l 127.0.0.1` to
 
 ```
--l 128.151.220.3
+-l ###.###.220.3
 ```
 
 Restart memcached with
@@ -491,7 +491,7 @@ chmod +x /etc/network/if-pre-up.d/memcache_firewall
 ```
 
 Test that it\'s working by attempting to connect with
-`telnet 128.151.220.3 11211` from an unapproved machine, such as a
+`telnet ###.###.220.3 11211` from an unapproved machine, such as a
 personal computer or lab machine. You should only be able to connect
 from approved machines, such as [[Web1]].
 
