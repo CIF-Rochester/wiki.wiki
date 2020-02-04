@@ -1,5 +1,5 @@
-# Info
-* IP = 128.151.220.20
+# Information
+* IP = `###.###.220.20`
 * Purpose = Microsoft App-V Server
 * AFS client = No
 * OS = Windows Server 2016 Standard
@@ -12,7 +12,7 @@
 ***
 Atlas is our Microsoft Application Virtualization (App-V) server for the [[Lab]]. It runs Windows Server 2016 Standard with App-V 5.1 from Microsoft Desktop Optimization Pack (MDOP) 2015.
 
-Before this, Atlas was set up as a VM server, supposedly in a way that would be less processor-intensive than [[Sunstorm]]. It never really got used for anything (as far as we know), and it eventually was sidelined by a HDD failure (that its RAID somehow couldn't handle). For more info on its previous life, see [[Atlas (Former VM Server)]].
+Before this, Atlas was set up as a VM server, supposedly in a way that would be less processor-intensive than [[Sunstorm]]. It never really got used for anything (as far as we know), and it eventually was sidelined by a HDD failure (that its RAID somehow couldn't handle). For more info on its previous life, see [[Atlas (Former VM Server)]]. Atlas was deprecated in January 2020.
 
 # Setup
 **NOTE:** Our licenses for Windows Server 2016, SQL Server 2014, and MDOP were obtained (for free, under academic licensing) through the CS department's Microsoft Imagine Premium store. **If you do not have the license key for Windows Server and the installation discs for SQL Server and MDOP, you will need to do the following:**
