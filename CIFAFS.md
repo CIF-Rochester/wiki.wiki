@@ -1,5 +1,5 @@
 # Overview
-CIFAFS (also known as blackhole) is our AFS server. It resides at 128.151.220.11
+CIFAFS (also known as blackhole) is our AFS server. It resides at `###.###.220.11`.
 
 The AFS adminsistrator is afsadmin/admin@CIF.ROCHESTER.EDU
 
@@ -55,7 +55,8 @@ EncryptauthenticatedtrafficwithAFSfileserver?No
 Dynamicallygeneratethecontentsof/afs?Yes
 
 Usefakestattoavoidhangswhenlisting/afs?Yes
-</pre>#### Client Cache
+</pre>
+#### Client Cache
 Create a cache for the client in a disk image rather than on it's own partition:
 
 <pre>cd /var/cache
