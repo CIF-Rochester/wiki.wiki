@@ -21,9 +21,9 @@ On the primary DHCP server add a failover stanza as follows to /etc/dhcp/dhcpd.c
 
 <pre>  failover peer "failover-peer" {
     primary;
-    address 128.151.220.32;
+    address ###.###.220.32;
     port 519;
-    peer address 128.151.220.33;
+    peer address ###.###.220.33;
     peer port 520;
     max-response-delay 60;
     max-unacked-updates 10;
@@ -50,9 +50,9 @@ Install isc-dhcp-server through apt-get. Then copy over /etc/dhcpd.conf from the
 
 <pre>  failover peer "failover-peer" {
     secondary;
-    address 128.151.220.33;
+    address ###.###.220.33;
     port 520;
-    peer address 128.151.220.32;
+    peer address ###.###.220.32;
     peer port 519;
     max-response-delay 60;
     max-unacked-updates 10;
