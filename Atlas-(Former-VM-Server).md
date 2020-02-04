@@ -22,10 +22,10 @@ explicitly stated here should be intuitive.
     -   Select "no" when asked about continuing without a default
         route
     -   Select "Configure the network manually"
-    -   IP Address: `128.151.220.20`
+    -   IP Address: `###.###.220.20`
     -   Netmask: `255.255.255.0`
-    -   Gateway: `128.151.220.250`
-    -   Nameserver: `128.151.220.32 128.151.220.31 8.8.8.8` (only the
+    -   Gateway: `###.###.220.250`
+    -   Nameserver: `###.###.220.32 ###.###.220.31 8.8.8.8` (only the
         first three will be put in `/etc/resolv.conf`)
 -   Hostname: `atlas`
 -   Domain Name: `cif.rochester.edu`
@@ -38,8 +38,7 @@ explicitly stated here should be intuitive.
 -   Install the GRUB boot loader on a hard disk
     -   Install GRUB to the master boot record
 
-You may also want to try [[Kerberizing
-Linux]] on this machine.
+You may also want to try [[Kerberizing-Linux]] on this machine.
 
 ### Xen Domain 0 Setup
 
@@ -62,13 +61,13 @@ Edit `/etc/network/interfaces` and add the following:
 auto xenbr0
 iface xenbr0 inet static
   bridge_ports eth1
-  address 128.151.220.20
+  address ###.###.220.20
   netmask 255.255.255.0
-  network 128.151.220.0
-  broadcast 128.151.220.255
-  gateway 128.151.220.250
+  network ###.###.220.0
+  broadcast ###.###.220.255
+  gateway ###.###.220.250
   # dns-* options are implemented by the resolvconf package, if installed
-  dns-nameservers 128.151.220.31 128.151.220.32 8.8.8.8
+  dns-nameservers ###.###.220.31 ###.###.220.32 8.8.8.8
   dns-search cif.rochester.edu
 ```
 
