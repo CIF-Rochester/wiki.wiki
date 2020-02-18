@@ -1,8 +1,6 @@
-Frank is the router in the [[Cage]] that connects the [[Lab]] network to the UR network and the outside world. It provides NAT and DHCP
-services, replacing [[Xana]] for these functions.
+Frank is the router in the [[Cage]] that connects the [[Lab]] network to the UR network and the outside world. It provides NAT and DHCP services, replacing [[Xana]] for these functions. Frank was replaced by [[Ben]] in Fall 2019.
 
-Currently, Frank is a Cisco 2621 router. Based on the configuration that was found on it, it appears to have been donated to CIF by the
-Rochester office of Gillespie Associates. It will hopefully be upgraded to a newer model at some point, but should be sufficient for now. The name "Frank" was coined from the label found on the back of the router when it was pulled off the shelf in the Cage. The origins of this label are unknown, but it seemed like a decent enough name, and Ben Ackerman '18 didn't feel like being creative at that moment,
+Currently, Frank is a Cisco 2621 router. Based on the configuration that was found on it, it appears to have been donated to CIF by the Rochester office of Gillespie Associates. It will hopefully be upgraded to a newer model at some point, but should be sufficient for now. The name "Frank" was coined from the label found on the back of the router when it was pulled off the shelf in the Cage. The origins of this label are unknown, but it seemed like a decent enough name, and Ben Ackerman '18 didn't feel like being creative at that moment,
 so it stuck.
 
 # Current Configuration
