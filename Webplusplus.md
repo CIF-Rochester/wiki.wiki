@@ -1,5 +1,5 @@
 ## Information
-* IP = 128.151.220.186
+* IP = `###.###.220.186`
 * Purpose = Development web server
 * Kerberized logins = Yes
 * AFS client = Yes
@@ -45,7 +45,7 @@ Swapping Webplusplus to be our production server should be done sparingly and on
 * Give Webplusplus an IP address in the lower half for the time being so that it is visible off campus. Edit <tt>/etc/network/interfaces</tt> to have Webplusplus pull its new IP address. Finally, update the DNS records in [[Labmaster]] to make <tt>www</tt> alias to Webplusplus and to change the non-[[web1]] entry with [[web1]]'s IP address (the entry with <tt>cif.rochester.edu</tt> as its FQDN) to point to Webplusplus.
 * Restart the machine to restart the network interface with <code>reboot</code>.
 
-To switch Webplusplus back to development, revert the changes made in the above steps. Webplusplus's original IP address was <tt>128.151.220.186</tt>
+To switch Webplusplus back to development, revert the changes made in the above steps. Webplusplus's original IP address was <tt>###.###.220.186</tt>
 
 After swapping to or from production, some things in WordPress may need to be updated.
 * If the events calendar is not updating correctly, go to Settings &rarr; Google Calendar Events and click Refresh on the CIF Events feed. This will reset the events cache.
