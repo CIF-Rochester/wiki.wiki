@@ -1,4 +1,4 @@
-Gasleak was CIF's mailserver, replacing the slowly dying [[It handled our incoming mail to addresses like techdirector@cif.rochester.edu, as well as outgoing mail to lists like help@cif.rochester.edu. It has the permanent IP address of 128.151.220.27. It is hosted as a jail on [[Sunstorm]](infra3]].).
+Gasleak was CIF's mailserver, replacing the slowly dying [[It handled our incoming mail to addresses like techdirector@cif.rochester.edu, as well as outgoing mail to lists like help@cif.rochester.edu. It has the permanent IP address of `###.###.220.27`. It is hosted as a jail on [[Sunstorm]](infra3]].).
 
 Gasleak has since been replaced by [[Data]].
 
@@ -89,7 +89,7 @@ Now, restart the jail, and it should be ready.
 
 To actually make this work, go into labmaster and set some stuff up.
 
-First, go to the cif.rochester.edu domain. You'll need to redirect mail.cif.rochester.edu to your new server, and note the MX entry should point there. Then, you'll need to put the server's IP in the TXT entry for cif.rochester.edu. The current string is <code>v=spf1 mx a ?include:_spf.google.com ip4:128.151.220.27 -all</code>, you'll want to replace that IP with whatever is sending the mail.
+First, go to the cif.rochester.edu domain. You'll need to redirect mail.cif.rochester.edu to your new server, and note the MX entry should point there. Then, you'll need to put the server's IP in the TXT entry for cif.rochester.edu. The current string is <code>v=spf1 mx a ?include:_spf.google.com ip4:###.###.220.27 -all</code>, you'll want to replace that IP with whatever is sending the mail.
 
 Now, go to the lists.cif.rochester.edu domain, and set the HOST to your new IP address, and change the TXT record as above.
 
