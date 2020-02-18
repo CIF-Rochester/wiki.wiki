@@ -1,5 +1,5 @@
 ## Information
-* IP = 128.151.220.10
+* IP = `###.###.220.10`
 * Purpose = Public Linux server, web hosting, database storage
 * OS = Ubuntu 15.04
 * Model = IBM eserver xSeries 346
