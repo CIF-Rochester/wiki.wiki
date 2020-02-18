@@ -2,7 +2,7 @@
 
 Web2 was a temporary server designed to replace [[web1]] running http://cif.rochester.edu/. It is a gentoo-based jail on [[sunstorm]] Due to technical difficulties, this couldn't be done, but it will likely be brought back when the website is updated. 
 
-Web2 has static ip 128.151.220.3
+Web2 has static IP of `###.###.220.3`
 
 Right now, web2 is running [[rhelp]], accessible at https://rhelp.cif.rochester.edu
 
