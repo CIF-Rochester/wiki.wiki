@@ -25,7 +25,6 @@ All of the information here pertains to servers or services that are no longer i
 * [Ragnarok](https://github.com/CIF-Rochester/wiki/wiki/Ragnarok)
 * [Skynet](https://github.com/CIF-Rochester/wiki/wiki/Skynet)
 * [[Sunstorm]]
-* [[Web1]]
 * [Web2](https://github.com/CIF-Rochester/wiki/wiki/Web2)
 * [Webplusplus](https://github.com/CIF-Rochester/wiki/wiki/Webplusplus)
 * [[Wintermute]]
