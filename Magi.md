@@ -469,7 +469,7 @@ service memcached restart
 #### Securing Memcached
 
 Memcached comes with no security features and can be connected to over
-the internet by default. Anyone can run `telnet 128.151.220.3 11211` and
+the internet by default. Anyone can run `telnet ###.###.220.3 11211` and
 read cached data. To prevent this, add IP table rules denying access to
 everyone but a select few IP address ([[Web1]],
 [[Webplusplus]], etc).
@@ -478,8 +478,8 @@ Create `/etc/network/if-pre-up.d/memcache_firewall` with the following
 contents. Add more acceptable IP addresses as necessary.
 
 ```
-iptables -A INPUT -p tcp --dport 11211 -s 128.151.220.2 -j ACCEPT
-iptables -A INPUT -p tcp --dport 11211 -s 128.151.220.186 -j ACCEPT
+iptables -A INPUT -p tcp --dport 11211 -s ###.###.220.2 -j ACCEPT
+iptables -A INPUT -p tcp --dport 11211 -s ###.###.220.186 -j ACCEPT
 iptables -A INPUT -p tcp --dport 11211 -j DROP
 ```
 
