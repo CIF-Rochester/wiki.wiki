@@ -1,5 +1,5 @@
 * AFS client = Yes
-* IP = 128.151.220.16
+* IP = `###.###.220.16`
 * Kerberized logins = Yes
 * OS = Debian 7.5
 * Predecessor = Gremlin
