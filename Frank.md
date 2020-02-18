@@ -7,7 +7,7 @@ so it stuck.
 
 # Current Configuration
 The router is currently set up with a very simple NAT+DHCP configuration using two 100Mbps Ethernet interfaces. The other interfaces in
-our unit, which include an additional Ethernet interface (likely only 10Mbps), a Token Ring interface (combined with the extra Ethernet), and a T1 interface, are not used. FastEthernet0/0 is the "outside" interface, connecting to the UR network. Its IP address is 128.151.220.4. FastEthernet0/1 is the "inside" interface, connecting to the lab switch. The IP on that side is 192.168.1.1.
+our unit, which include an additional Ethernet interface (likely only 10Mbps), a Token Ring interface (combined with the extra Ethernet), and a T1 interface, are not used. FastEthernet0/0 is the "outside" interface, connecting to the UR network. Its IP address is `###.###.220.4`. FastEthernet0/1 is the "inside" interface, connecting to the lab switch. The IP on that side is `192.168.1.1`.
 
 # Setup
 If you have never used Cisco IOS before, you may wish to read up on it a bit before doing this. Its command line is very different than
