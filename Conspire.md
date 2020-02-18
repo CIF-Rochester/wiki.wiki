@@ -39,7 +39,7 @@ vim /usr/local/etc/murmur.ini
 And make the following adjustments:
 
 ```
-host=128.151.220.56  
+host=###.###.220.56  
 serverpassword=7#Q^9+_d9c75.9f
 logdays=31
 registerName=Conspire
