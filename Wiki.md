@@ -1,7 +1,6 @@
-**We're in the process of migrating the wiki from Wiki-the-server to GitHub, after which
-Wiki will be decommissioned and this page will become obsolete.**
+**This page is obsolete as the wiki server has been replaced.**
 
-Wiki is the server that hosts the wiki you're looking at right now!
+Wiki is the server that formerly hosted the wiki you're looking at right now!
 This server was set up in September 2013. The users on the server are
 root and techd, which share a password, the same as the password for the
 root mysql user. For this password, access the [[Password
@@ -10,7 +9,7 @@ to be part of the [[Virtualization
 Project]] because if something goes
 wrong, we want this wiki to be available for diagnostics no matter what!
 The server is set up on the UR Cisco Switch, and has a static IP of
-128.151.220.42 (Because it has the answer to everything!).
+`###.###.220.42` (Because it has the answer to everything!).
 [[labmaster]] assigns it the public name
 wiki.cif.rochester.edu at this IP address.
 
