@@ -322,7 +322,7 @@ contents:
 
 ```
 # Leave commented unless we have a cert which covers panel.cif.rochester.edu 
-#<VirtualHost 128.151.220.5:443 [2001:470:1f07:fc3:c1f:8097:dc05:1]:443>
+#<VirtualHost ###.###.220.5:443 [2001:470:1f07:fc3:c1f:8097:dc05:1]:443>
     <Location /panel>
 	    AuthType WebAuth
 	    require valid-user
@@ -928,7 +928,7 @@ define('WP_MEMORY_LIMIT', '64M');
 define('WP_CACHE_KEY_SALT', 'web1_');
 $memcached_servers = array(
     'default' => array(
-        '128.151.220.3:11211',
+        '###.###.220.3:11211',
     )
 );
 ```
@@ -1034,7 +1034,7 @@ the file. This is necessary for Panel to interface with the AFS server.
 
 ```
 >cif.rochester.edu
-128.151.220.11                  #blackhole.cif.rochester.edu
+###.###.220.11                  #blackhole.cif.rochester.edu
 ```
 
 #### Media
