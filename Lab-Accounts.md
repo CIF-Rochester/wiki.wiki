@@ -1,4 +1,4 @@
-Anytime that someone wants to have an account on CIF's computers or they want card access to the Lab, they will need an IPA account on Citadel.
+Anytime that someone wants to have an account on CIF's computers or they want card access to the Lab, they will need an IPA account on [[Citadel]].
 
 ## Creating an Account
 
