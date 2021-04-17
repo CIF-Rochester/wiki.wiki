@@ -1,10 +1,13 @@
 All reference documentation not specific to one machine can be found here.
 * [Bargain Basement](https://github.com/CIF-Rochester/wiki/wiki/Bargain-Basement-(E-Waste))
-* [Bonding Interfaces](https://github.com/CIF-Rochester/wiki/wiki/Bonding-Interfaces)
-* [Enabling HTTPS](https://github.com/CIF-Rochester/wiki/wiki/Enabling-HTTPS)
-* [Kerberizing Linux](https://github.com/CIF-Rochester/wiki/wiki/Kerberizing-Linux)
-* [Naming Scheme](https://github.com/CIF-Rochester/wiki/wiki/Naming-Scheme)
-* [Updating SSL Certificates](https://github.com/CIF-Rochester/wiki/wiki/Updating-SSL-Certificates)
-* [Using the FOG Image Server](https://github.com/CIF-Rochester/wiki/wiki/Using-the-FOG-Image-Server)
-* [Using WebAuth](https://github.com/CIF-Rochester/wiki/wiki/Using-WebAuth)
-* [Website Management](https://github.com/CIF-Rochester/wiki/wiki/Website-Management)
+* [[Lab Accounts]]
+* [[Website Management]]
+
+Legacy (Some still have a bit of useful information):
+* [[Bonding Interfaces]]
+* [[Enabling HTTPS]]
+* [[Kerberizing Linux]]
+* [[Naming Scheme]]
+* [[Updating SSL Certificates]]
+* [[Using the FOG Image Server]]
+* [[Using WebAuth]]
