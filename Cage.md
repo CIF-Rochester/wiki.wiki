@@ -1,4 +1,4 @@
-The Cage is where all of our servers and much of our networking and A/V systems are located. Only the Tech Directors have access to the cage. The Cage is also used for storing delicate or valuable hardware for the lab. 
+The Cage is where all of our servers and much of our networking and [A/V systems](/AV-System) are located. Only the Tech Directors have access to the cage. The Cage is also used for storing delicate or valuable hardware for the lab. 
 
 ## Devices
 ### Servers
@@ -7,11 +7,10 @@ The Cage is where all of our servers and much of our networking and A/V systems 
 * [[blackmesa]]
     * storage server
 * [[citadel]]
-    * IPA server - provides account authentication for network
+    * primary IPA server - provides account authentication for network
+    * primary internal DNS server
 * [[dantooine]]
-    * DNS server
-* [[ebonhawk]]
-    * VM server for DMZ
+    * primary public DNS server
 * [[hal]]
     * cardreader computer, lives above the door to the lab
 * [[normandy]]
@@ -20,35 +19,18 @@ The Cage is where all of our servers and much of our networking and A/V systems 
 ### VMs
 #### Hosted on [[normandy]]
 * [[crucible]]
-* [[pandora]]
-    * wiki server
-* [[web1]] (temporary location)
+    * fallback IPA server
+    * fallback internal DNS server
+* [[omega]]
     * main CIF website
-#### Hosted on [[ebonhawk]]
 * [[taris]]
-    * fallback DNS server
+    * fallback public DNS server
+* [[urdak]]
+    * discord bot
+* [[malachorv]]
+    * game server
 
 ### Networking
 * [[ben]]
 * [[lab switch]]
 * [[main switch]]
-
-Note: All servers below this line were deprecated in Spring 2020 
-* [[Atlas]]
-* [[CIFAFS]]
-* [[Grimreaper]]
-* [[Labmaster]]
-* [[Labmistress]]
-* [[Lucifer]]
-* [[Media]]
-* [[Neuromancer]]
-* [[Plunger]]
-* [[Sunstorm]]
-* [[Web1]]
-* [[Exdeath]]
-* [[Frank]]
-
-Note: all VMs below this line were replaced Spring 2020
-#### Hosted on Sunstorm
-* [[Magi]]
-* [[Wintermute]]
