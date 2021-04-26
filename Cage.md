@@ -1,4 +1,4 @@
-The Cage is where all of our servers and much of our networking and [A/V systems](/AV-System) are located. Only the Tech Directors have access to the cage. The Cage is also used for storing delicate or valuable hardware for the lab. 
+The Cage is where all of our servers and much of our networking and [A/V systems](/CIF-Rochester/wiki/wiki/AV-System) are located. Only the Tech Directors have access to the cage. The Cage is also used for storing delicate or valuable hardware for the lab. 
 
 ## Devices
 ### Servers
