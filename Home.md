@@ -3,10 +3,6 @@ If you would like to know more about CIF or its history, please visit the [CIF W
 
 Before posting, please read the [Posting Guidelines](https://github.com/CIF-Rochester/wiki/wiki/Posting-Guidelines).
 
-A general warning: most of the tech-related pages have been imported from their
-previous home on our MediaWiki server, and have seen irregular maintenance at
-best. They may not always reflect the current situation in the lab.
-
 Lab:
 * [Lab Hardware & About the Lab](https://github.com/CIF-Rochester/wiki/wiki/Lab)
 * [Cage Hardware](https://github.com/CIF-Rochester/wiki/wiki/Cage)
