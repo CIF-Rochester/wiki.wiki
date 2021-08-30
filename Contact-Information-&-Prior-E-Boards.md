@@ -7,15 +7,15 @@ Should you need to contact a member of the current Executive Board, you can reac
 * Junior Tech Director: CIF_juniortechdirector@u.rochester.edu
 
 ## Current Executive Board Members:
-**Chair:** Emersyn Harris ('23)
+**Chair:** (Spring) Emersyn Harris ('23) / (Fall) Casey A'Hearn ('22) & Joshua Coppola ('22)
 
 **Logistics:** Ryan ODell ('23)
 
-**Sec-Tres:** Isabel Anderson ('21)
+**Sec-Tres:** (Spring) Isabel Anderson ('21) / (Fall) Keegan Matthews ('23)
 
-**Tech Services:** Jason Katzner ('21)
+**Tech Services:** (Spring) Jason Katzner ('21) / (Fall) Lloyd Page ('22)
 
-**Tech Maintenance:** Tianyi Ma ('21)
+**Tech Maintenance:** (Spring) Tianyi Ma ('21) / (Fall) Craig McIlwrath ('24)
 
 ## Past E-Boards:
 ### 2020
