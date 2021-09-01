@@ -3,6 +3,8 @@ To manage the website, the webmaster will need an account in WordPress. They can
 
 The webmaster can then log into WordPress from https://cif.rochester.edu/wp-login.php
 
+When a member's account is no longer necessary, set their role to `None` rather than deleting it. This allows all posts they made to stay in their name while also disabling the account.
+
 ## Posting Meeting Minutes
 The CIF website contains an archive of meeting minutes. In the WordPress admin area, go to Board (or Floor) Minutes &rarr; Add New to post new minutes.
 * In the sidebar, set the "Published on" date to the date that the minutes are for.
