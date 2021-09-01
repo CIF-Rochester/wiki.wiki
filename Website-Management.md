@@ -15,3 +15,11 @@ The webmaster is required to post short announcements for upcoming events on the
 * Say when the event is and at what time
 * Give an idea of what will happen at the event
 * Mention where the event is happening
+
+## Adding a redirect
+If you want to setup a redirect (for example, `cif.rochester.edu/wiki`) then:
+* Go to Tools &rarr; Redirection
+* Select `Add New`
+* Under `Source URL`, put what will appear after the slash. In the above example, that is `wiki`.
+* Under `URL Options` select `Ignore case` unless you have something special in mind.
+* In `Target URL` enter the destination address and click `Add Redirect`.
