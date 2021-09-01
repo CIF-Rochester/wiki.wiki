@@ -24,7 +24,7 @@ Go to the `User Groups` tab. Add the person to the applicable user groups using 
 
 ## User Groups
 There are 9 user groups. Below is a table containing their names and uses.
-Group Name | Description
+| Group Name | Description |
 ---|---
 admins | Full admin access to all systems, required to add new users to IPA server.
 users | Basic user privileges, everyone is a part of this user group.
@@ -37,7 +37,7 @@ trust admins | Similar to `cif_trusted_users`
 cif_services | For service accounts (Fake users/ computer accounts)
 
 The recommended groups that each type of person should be in are:
-Status | User Groups
+| Status | User Groups |
 ---|---
 Board | admins, cif_board, cif_full_members, trust admins, users
 Sysadmin | cif_full_members, cif_trusted_users, trust admins, users (sometimes admins)
