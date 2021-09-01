@@ -7,7 +7,7 @@ Before creating an account, you will need the person's first and last name, netI
 To create the account, navigate to `citadel.cif.rochester.edu` in your browser of choice. Depending on the browser (Firefox & possibly others do not have this issue), you may be prompted with a pop up asking for a username and password. Escape the popup, and the site proper will load. Enter your login credentials (netID + whatever password you set).
 
 Navigate to users, and press `add` (upper right). Fill in the following information:
-Field | Information
+| Field | Information |
 ---|---
 User login | netID
 First name | First name
