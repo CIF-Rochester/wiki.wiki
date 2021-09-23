@@ -13,7 +13,7 @@ VLAN | Range | Use
 
 ## Upstream DNS
 
-DNS servers for the university can be found at `###.###.7.6`, `###.###.2.1`, `###.###.224.6`, and `###.###.16.189`. Be advised that this list is quite old and non-exhaustive. Our DNS should be used for most applications, and can be found at `128.151.167.66` and `128.151.167.67`.
+DNS servers for the university can be found at `###.###.7.6`, `###.###.2.1`, `###.###.224.6`, and `###.###.16.189`. Be advised that this list is quite old and non-exhaustive. Our DNS should be used for most applications, and can be found at `###.###.167.66` and `###.###.167.67`.
 
 ## Network Infrastructure
 
