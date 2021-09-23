@@ -1,0 +1,107 @@
+The only thing running on MalachorV is the Minecraft server.
+
+# Minecraft Server
+
+The server is managed using a local [Multicraft](https://multicraft.org) server.
+You can access the management portal at https://malachorv.cif.rochester.edu:7070
+(only accessible using 220 VLAN).
+
+## Transition Procedures
+
+Procedures for the old tech director to give access to new directors:
+
+1. Log into the Multicraft panel as a superuser
+2. Go to the 'Users' tab
+3. Create a new user for each new tech director, with superuser global role
+4. Have each new tech director change their password from the temporary ones
+   set in step 3.
+
+## Updating Minecraft Version
+
+There's an 'Update Minecraft' button in the 'Settings' panel, but doesn't seem
+to work properly for the newest versions of Minecraft. Here is a manual process
+to upgrade the server's Minecraft version:
+
+1. Download latest server jar from https://minecraft.net to `/home/minecraft/multicraft/jar`.
+
+2. Rename the downloaded `server.jar` to `server-<VERSION>.jar`.
+
+3. Duplicate another `.jar.conf` file (ex. `server-1.17.1.jar.conf`) and adjust
+   the name field in the new `conf` file to say something like `Minecraft <VERSION> Server`.
+
+4. Make sure the `.jar.conf` is named `server-<VERSION>.jar.conf`, to match the
+   new jar file.
+
+5. In the multicraft panel, change the "Server JAR" option to the new server.
+   The world should probably be refreshed too.
+
+## Getting superuser Access in the Multicraft Panel
+
+In case a previous tech director left without giving the new ones superuser accounts
+on multicraft, you can follow these steps to set up a new one.
+
+SSH into `malachorv.cif.rochester.edu`. `sudo -i` to become the root user. Now log into the panel database:
+
+```sh
+mysql --user=multicraft --password=[HIDDEN] multicraft_panel
+```
+
+*The password can be found with `cat /home/minecraft/multicraft/multicraft.conf | grep dbPassword`.*
+
+Now, generate the password hash. It uses a SHA-512 crypt, which can be done in python with:
+
+```sh
+pip install passlib
+python -c 'import passlib.hash; print(passlib.hash.sha512_crypt.encrypt(\"<PASSWORD>\", rounds=50000)'
+```
+
+Copy the output of that python command.
+
+Back to the database, run
+
+```sql
+INSERT INTO user (name, password, email, global_role) VALUES ("<USERNAME>", "<PASSWORD HASH>", "<EMAIL>", "superuser");
+```
+
+To give the new user permission to manage the server, find the user's id and the server's id:
+
+```sql
+SELECT (id) FROM user WHERE name = "<USERNAME>";
+SELECT (id) FROM server_config;
+```
+
+Now run
+
+```sql
+INSERT INTO user_server (user_id, server_id, role) VALUES (<USER_ID>, <SERVER_ID>, "owner");
+```
+
+And the new user should be set up now.
+
+## Technical Details
+
+This section may not be entirely accurate, but it attempts to describe how the
+server is set up to run.
+
+### Multicraft
+
+`malachorv` runs multicraft, which gives a web-based management panel for the
+server.
+
+A daemon should be running for it, but if it's stopped, you can run:
+
+```sh
+sudo -i
+/home/minecraft/multicraft/bin/multicraft start
+```
+
+to get it running again.
+
+The daemon listens on port 25465, but this appears to somehow be receiving from
+port 7070 (the port the panel is accessed on).
+
+### Minecraft server
+
+The server is configured to listen on port 25565 (default for Minecraft), but
+this somehow receives traffic from 443 (the port players are told to connect
+to).
