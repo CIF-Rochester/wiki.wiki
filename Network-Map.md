@@ -13,7 +13,7 @@ VLAN | Range | Use
 
 ## Upstream DNS
 
-DNS servers for the university can be found at `###.###.7.6`, `###.###.2.1`, `###.###.224.6`, and `###.###.16.189`. Be advised that this list is quite old and non-exhaustive. 
+DNS servers for the university can be found at `###.###.7.6`, `###.###.2.1`, `###.###.224.6`, and `###.###.16.189`. Be advised that this list is quite old and non-exhaustive. Our DNS should be used for most applications, and can be found at `128.151.167.66` and `128.151.167.67`.
 
 ## Network Infrastructure
 
@@ -45,3 +45,4 @@ IP | Device | Purpose
 67 | [[taris]] | DNS fallback
 68 | [[omega]] | website
 69 | [[malachorv]] | game server
+70 | [[normandy]] | 2nd link to Normandy, for DMZ VMs
