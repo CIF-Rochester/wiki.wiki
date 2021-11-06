@@ -35,12 +35,29 @@ to upgrade the server's Minecraft version:
 5. In the multicraft panel, change the "Server JAR" option to the new server.
    The world should probably be refreshed too.
 
+### Converting worlds from Paper/Bukkit to Vanilla
+
+Go into the server folder (probably `.../servers/server1`) and do:
+
+```sh
+cp -R [world]_nether/DIM-1 [world]/DIM1
+cp -R [world]_the_end/DIM1 [world]/DIM-1
+```
+
+Make sure to give the `minecraft` user permission to access the Nether and End files, otherwise
+the server will crash.
+
+### Using Fabric
+
+You need to put the correct vanilla server jar in the server folder named `server.jar`, and the
+`fabric-server-launch.jar` should be in the Multicraft jar folder.
+
 ## Getting superuser Access in the Multicraft Panel
 
 In case a previous tech director left without giving the new ones superuser accounts
 on multicraft, you can follow these steps to set up a new one.
 
-SSH into `malachorv.cif.rochester.edu`. `sudo -i` to become the root user. Now log into the panel database:
+SSH into the server. `sudo -i` to become the root user. Now log into the panel database:
 
 ```sh
 mysql --user=multicraft --password=[HIDDEN] multicraft_panel
