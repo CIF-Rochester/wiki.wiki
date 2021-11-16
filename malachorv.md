@@ -1,10 +1,24 @@
-The only thing running on MalachorV is the Minecraft server.
+Malachov is CIF's Minecraft server. It is hosted as a VM on [[Normandy]].
+
+# Hardware
+Component | Specs
+--- | ---
+CPU | N/A
+Cores/Threads | XX
+RAM | XX
+Storage | XX
+RAID | N/A
+IPs | `***.***.167.69`
+GPU | None
+OS | CentOS 8
 
 # Minecraft Server
 
 The server is managed using a local [Multicraft](https://multicraft.org) server.
 You can access the management portal at https://malachorv.cif.rochester.edu:7070
 (only accessible using 220 VLAN).
+
+End users can join the server at `minecraft.cif.rochester.edu:443` or `malachorv.cif.rochester.edu:443`.
 
 ## Transition Procedures
 
