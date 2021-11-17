@@ -4,9 +4,9 @@ Malachov is CIF's Minecraft server. It is hosted as a VM on [[Normandy]].
 Component | Specs
 --- | ---
 CPU | N/A
-Cores/Threads | XX
-RAM | XX
-Storage | XX
+Cores/Threads | 12/12
+RAM | 24 GB
+Storage | 120 GB
 RAID | N/A
 IPs | `***.***.167.69`
 GPU | None
