@@ -25,6 +25,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[Ragnarok]]
 * [[Skynet]]
 * [[Sunstorm]] (S 2020)
+* [[Web1]] (S 2020)
 * [[Web2]]
 * [[Webplusplus]]
 * [[Wintermute]] (S 2020)
