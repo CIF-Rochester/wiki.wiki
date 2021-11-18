@@ -11,6 +11,7 @@ RAID | N/A
 IPs | `***.***.220.30`
 GPU | None
 OS | CentOS 8
+PSU Count | N/A
 
 # Usage
 
