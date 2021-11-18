@@ -11,6 +11,7 @@ RAID | RAID 1
 IPs | eno1: `***.***.220.24`, enp7s0:`***.***.167.70`
 GPU | None
 OS | CentOS 8
+PSU Count | x1
 
 ## Managing VMs
 Our VMs run using QEMU and are managed using Virtual Machine Manager. There are two primary ways to access virt-manager.
