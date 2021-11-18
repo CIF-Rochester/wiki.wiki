@@ -2,35 +2,37 @@ The Cage is where all of our servers and much of our networking and [A/V systems
 
 ## Devices
 ### Servers
-* [[ackerman]]
+* [[Ackerman]]
     * provides a management portal for all servers
-* [[blackmesa]]
+* [[Blackmesa]]
     * storage server
-* [[citadel]]
+* [[Citadel]]
     * primary IPA server - provides account authentication for network
     * primary internal DNS server
-* [[dantooine]]
+* [[Dantooine]]
     * primary public DNS server
-* [[hal]]
+* [[Hal]]
     * cardreader computer, lives above the door to the lab
-* [[normandy]]
+* [[Normandy]]
     * main VM server
 
 ### VMs
-#### Hosted on [[normandy]]
-* [[crucible]]
+#### Hosted on [[Normandy]]
+* [[Crucible]]
     * fallback IPA server
     * fallback internal DNS server
-* [[omega]]
+* [[Omega]]
     * main CIF website
-* [[taris]]
+* [[Taris]]
     * fallback public DNS server
-* [[urdak]]
+* [[Urdak]]
     * discord bot
-* [[malachorv]]
+* [[Malachorv]]
     * game server
 
 ### Networking
-* [[ben]]
-* [[lab switch]]
-* [[main switch]]
+* [[Ben]]
+* [[Lab Switch]]
+* [[Main Switch]]
+
+A network map can be found [here](/CIF-Rochester/wiki/wiki/Network-Map).
