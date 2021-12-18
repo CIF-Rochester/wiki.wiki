@@ -5,8 +5,9 @@ CIF has 2 VLANs, one for the lab and floor and the other for a DMZ. The DMZ cont
 Below is a table with how our VLANs are used:
 VLAN | Range | Use
 --- | --- | ---
-220 | 1-50 | Servers
-220 | 51-247 | DHCP
+220 | 1-39 | Servers
+220 | 40-49 | VMs hosted by CIF for non-CIF purposes
+220 | 50-247 | DHCP
 220 | 248-255 | IT infrastructure
 167 | 65 | IT infrastructure
 167 | 66-95 | DMZ Servers
