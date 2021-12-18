@@ -18,3 +18,19 @@ Omega is an evolution of the previous iteration of our website, [[Web1]]. All th
 # Website Management
 
 Accessing the management portal and how to complete most common tasks can be found on the [[Website-Management]] page.
+
+## Updating PHP
+At this time (Dec 2021), CentOS 8 defaults to PHP 7.2. In order to run newer versions of PHP, the EPEL and Remi repositories must be added. This only needs to be done once. 
+
+To add the EPEL repo, run `dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm`.
+
+To add the Remi repo, run `dnf install https://rpms.remirepo.net/enterprise/remi-release-8.rpm`.
+
+Once both of these repos are present, run `dnf module list php` to see the available versions.
+
+For this example, PHP 7.4 will be used. 
+First, run `dnf module reset php`.
+Then, to enable 7.4, run `dnf module enable php:remi-7.4`.
+To install the new version of php, run `dnf install php php-cli php-common`.
+
+To check that the PHP version is working, use `php -v`
