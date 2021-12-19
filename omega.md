@@ -37,7 +37,7 @@ To check that the PHP version is working, use `php -v`
 
 ## Rolling Back PHP
 In the event that the website does not cooperate with a newer PHP version, use:
-`dnf module disable php:remi-7.2`, then:
+`dnf module reset php`, then:
 `dnf remove php php-cli php-common`.
 
-Next, follow the steps above to install a different version of PHP. Should the website need to be restarted, use `apachectl restart`.
+Next, enable the php repo version you intend to use. Then, run `dnf install php php-cli php-common php-mysql php-mbstring`. Should the website need to be restarted, use `apachectl restart`.
