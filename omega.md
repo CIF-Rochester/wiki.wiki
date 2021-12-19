@@ -28,9 +28,15 @@ To add the Remi repo, run `dnf install https://rpms.remirepo.net/enterprise/remi
 
 Once both of these repos are present, run `dnf module list php` to see the available versions.
 
-For this example, PHP 7.4 will be used. 
+For this example, PHP 7.2 will be used. 
 First, run `dnf module reset php`.
-Then, to enable 7.4, run `dnf module enable php:remi-7.4`.
-To install the new version of php, run `dnf install php php-cli php-common`.
+Then, to enable 7.2, run `dnf module enable php:remi-7.2`.
+To install the new version of php, run `dnf install php php-cli php-common php-mysql php-mbstring`.
 
 To check that the PHP version is working, use `php -v`
+
+## Rolling Back PHP
+In the event that the website does not cooperate with a newer PHP version, use:
+`dnf remove php php-cli php-common`.
+
+Next, follow the steps above to install a different version of PHP. Should the website need to be restarted, use `apache restart`.
