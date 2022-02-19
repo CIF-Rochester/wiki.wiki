@@ -20,6 +20,8 @@ Alumni
 6. If the person lives on floor, put their room number in the job slot
 6. If the person has a board position, append the name of the position to their room number in the job slot 
 
+If you are missing information, you can find more details on a student in the [UR Student Directory](https://onlinedirectory.ur.rochester.edu/StudentDirectory.aspx).
+
 ## To add a person to a label:
 1. Select the people you want to add
 2. Click manage labels (top middle left)
