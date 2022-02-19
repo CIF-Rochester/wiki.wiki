@@ -17,10 +17,6 @@ OS | CentOS 8
 ## Accounts
 Managing accounts for the IPA server can be found in the [[Lab Accounts|Lab-Accounts]] page.
 
-## Adding a DNS record
+## DNS Records
 
-Go to `citadel.cif.rochester.edu` and login to your lab account. Then, navigate to Network Services > DNS > DNS Zones. Click on `cif.rochester.edu`. Press the `Add` button, located on the right side of the screen. Fill out the `Record Name` field, `Record Type`, and any additional fields needed for the specific record type (for example, `IP Address` for an A record). Then press `Add`.
-
-Note: The DNS record will not be publicly accessible immediately, in the past it has taken about 30 minutes for the DNS record to be visible on the public DNS servers ([[dantooine]] and [[taris]]).
-
-For giving a hostname to a new server, perhaps `example.cif.rochester.edu` for `***.***.220.49`, follow the above steps to create a record named `example` with type `A` and IP address `###.###.220.49`.
+See [[DNS Management]].
