@@ -12,6 +12,7 @@ Lab:
 
 Executive Board:
 * [Executive Board Transitions](https://github.com/CIF-Rochester/wiki/wiki/Transitioning-Between-Executive-Boards)
+* [[Executive Board Responsibilities]]
 * [Appointed Positons & Responsibilities](https://github.com/CIF-Rochester/wiki/wiki/Appointed-Positions-&-Responsibilities)
 * [Constitution](https://github.com/CIF-Rochester/wiki/blob/master/CIF%20Constitution%20F2021.pdf)
 * [Contact Information & Prior E-Boards](https://github.com/CIF-Rochester/wiki/wiki/Contact-Information-&-Prior-E-Boards)
