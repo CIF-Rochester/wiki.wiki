@@ -33,4 +33,15 @@ The second, and more universal method is to use RDP to access Normandy as a remo
 
 ## Creating new VMs
 
-TODO
+Open Virtual Machine Manager. Press the button to create a new virtual machine.
+
+1. Choose `Local Install Media` and press `Forward`
+2. Choose an OS from the dropdown (if available) or click `Browse` and go to the `opt` directory to find OS images.
+3. If no OS is detected, uncheck "Automatically detect..." and type in an operating system in the search bar
+4. Select Memory and CPUs. It's recommended to have Memory = 2048 * CPU, e.g. 4096 MiB Memory and 2 CPUs is good for many situations
+5. Make sure to enable storage. 20 GiB is usually used for VMs that don't have any special storage requirements
+6. Give the VM a name
+7. For network, choose:
+  - `eno1` in Bridge mode to make the server accessible across UR Connected networks
+  - `enp7s0` in Bridge mode for DMZ access
+8. Click `Finish` and go into the VM to follow the [[OS installation]] process
