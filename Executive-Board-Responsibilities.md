@@ -1,9 +1,9 @@
 # Role specific responsibilities
 
-* [[President]]
-* [[Logistics]]
-* [[Secretary Treasurer]]
-* [[Tech Director]]
+* [[President Responsibilities]]
+* [[Logistics Responsibilities]]
+* [[Secretary Treasurer Responsibilities]]
+* [[Tech Director Responsibilities]]
 
 # Events
 
