@@ -6,7 +6,7 @@ Component | Specs
 --- | ---
 CPU | TODO
 Cores/Threads | TODO
-RAM | 1x4GB DDR4
+RAM | 1x4GB DDR3
 Storage | 1x500GB HDD
 IPs | enp7s0:`***.***.220.9`
 GPU | None
