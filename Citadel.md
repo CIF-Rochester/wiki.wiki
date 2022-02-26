@@ -20,3 +20,7 @@ Managing accounts for the IPA server can be found in the [[Lab Accounts|Lab-Acco
 ## DNS Records
 
 See [[DNS Management]].
+
+## Configuring new computers
+
+See [[Setting up an IPA Client]] for instructions on how to configure a computer with IPA.
