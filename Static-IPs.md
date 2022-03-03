@@ -48,7 +48,7 @@ Once this is complete, run `sudo netplan apply` in order for the changes to take
 
 Document the new device on the [[Network Map]] page.
 
-# Windows 10/11
+# Windows 10/11 and Windows Server (2016, 2019, 2022)
 Open Network & Internet settings (either via search, or right click on the network icon on the taskbar)
 
 Select `Change adapter options`, then right click the network adapter you want to set the static IP for. Click `properties`. Select the line that says `Internet Protocol Version 4 (TCP/IPv4)`. Click on `properties`. 
