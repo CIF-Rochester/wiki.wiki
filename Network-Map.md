@@ -6,7 +6,7 @@ Below is a table with how our VLANs are used:
 VLAN | Range | Use
 --- | --- | ---
 220 | 1-39 | Servers
-220 | 40-49 | VMs hosted by CIF for non-CIF purposes
+220 | 40-49 | VMs hosted by CIF for non-CIF purposes.
 220 | 50-247 | DHCP
 220 | 248-255 | IT infrastructure
 167 | 65 | IT infrastructure
@@ -29,10 +29,13 @@ IP | Device | Purpose
 3 | [[ackerman]] | management portal
 4 | [[ben]] | router & DHCP
 9 | [[hal]] | card reader
+10 | [[desktop1]] | Windows VM for university licensed software access
 24 | [[normandy]] | VM server
 30 | [[crucible]] | IPA fallback server
 31 | [[citadel]] | IPA primary server
 35 | [[urdak]] | discord bot
+40 | emersyn | VM for a web server for Emersyn
+41 | satisfactory | VM for a private game server
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
 250 | gateway | -
