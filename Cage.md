@@ -21,6 +21,9 @@ The Cage is where all of our servers and much of our networking and [A/V systems
 * [[Crucible]]
     * fallback IPA server
     * fallback internal DNS server
+* [[Desktop1]]
+    * Windows VM to access proprietary licensed software
+    * Fulfills the same function as the Remote Viewer tool from IT for school accounts, but without resetting data upon logout
 * [[Omega]]
     * main CIF website
 * [[Taris]]
