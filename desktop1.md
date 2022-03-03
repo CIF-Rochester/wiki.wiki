@@ -25,6 +25,8 @@ Next, login using the Administrator account and set a static IP. Information can
 
 ## Adding Users
 
+At this time, this VM is not configured to use the accounts on [[citadel]]. This is due to the use of Windows, but should be addressed when someone has time.
+
 This is one place where Windows Server deviates significantly from Windows 10 and 11.
 
 * Open `Computer Management`
@@ -33,6 +35,12 @@ This is one place where Windows Server deviates significantly from Windows 10 an
 * Set the username as netID, and fill in the full name.
 * Set a temporary password
 * Hit Ok
+* Under System Tools >> Local Users and Groups >> Users
+* If you intend to make the new account an Administrator, right click on that group and press `Add to Group`.
+* Press Add, then type the username in the bottom box
+* Hit Ok
+
+All Administrators can access RDP by default, but normal users cannot. In order to fix that, repeat the steps for adding an administrator for the Remote Desktop Users Group.
 
 ## Configure RDP Connections
 
