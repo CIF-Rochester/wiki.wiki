@@ -25,6 +25,8 @@ Search Domains | leave blank | leave blank
 
 Select `Save`. The static IP should now be set.
 
+Document the new device on the [[Network Map]] page.
+
 ## Ubuntu 20.04 Server - When the OS is already installed
 
 The config file can be found with:
@@ -44,6 +46,8 @@ network:
 
 Once this is complete, run `sudo netplan apply` in order for the changes to take effect.
 
+Document the new device on the [[Network Map]] page.
+
 # Windows 10/11
 Open Network & Internet settings (either via search, or right click on the network icon on the taskbar)
 
@@ -52,3 +56,5 @@ Select `Change adapter options`, then right click the network adapter you want t
 Select `Use the following IP address` and enter your IP, subnet (`***.***.220.0` or `***.***.167.0`), and gateway (see table at the top of the page). Next, select and fill in the DNS information. This step is optional if the computer is not to be used as a server. 
 
 Click `Ok`. The static IP should now be set.
+
+Document the new device on the [[Network Map]] page.
