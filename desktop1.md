@@ -25,15 +25,26 @@ Next, login using the Administrator account and set a static IP. Information can
 
 ## Adding Users
 
-This is one place where Windows Server deviates significantly from Windows 10 and 11. 
+This is one place where Windows Server deviates significantly from Windows 10 and 11.
 
-TODO
+* Open `Computer Management`
+* Go to System Tools >> Local Users and Groups >> Users
+* Right click and select `New User`
+* Set the username as netID, and fill in the full name.
+* Set a temporary password
+* Hit Ok
 
-## Enable Multiple RDP Connections
+## Configure RDP Connections
 
 The chief reason for using Windows Server on this computer is that Windows 10 and 11 do not support having multiple concurrent RDP connections. What this practically means is that only one person may use the VM at a time. Given the goal of providing access to software to students, that limits the functionality significantly. While Windows Server can fulfill these needs, it does not do so out of the box.
 
-TODO
+* Open `Remote Desktop Setting`. This can be done with the search bar.
+* check off `Enable Remote Desktop`
+* under `Advanced`, disable Network Level Authentication. This will allow non-Windows computers to connect.
+* Open `Edit Group Policy`. This can be done with the search bar.
+* Navigate to Computer Configuration >> Administrative Templates >> Windows Components >> Remote Desktop Services >> Remote Desktop Session Host >> Connections
+* Set `Limit Number of Connections` to enabled with value of 10.
+* Enable automatic reconnection and single remote desktop per user to enabled
 
 ## Installing and Licensing Software
 
