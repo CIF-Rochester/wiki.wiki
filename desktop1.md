@@ -56,4 +56,10 @@ The chief reason for using Windows Server on this computer is that Windows 10 an
 
 ## Installing and Licensing Software
 
-TODO
+### ArcGIS Pro
+
+ArcGIS Pro installation instructions and a download link can be found (here)[https://tech.rochester.edu/software/arcgis/]
+
+Once downloaded, run the installer.
+
+When ArcGIS is launched for the first time (on a user's account), it will ask for an account or for licensing credentials.
