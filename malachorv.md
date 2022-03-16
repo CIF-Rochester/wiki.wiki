@@ -20,6 +20,8 @@ You can access the management portal at https://malachorv.cif.rochester.edu:7070
 
 End users can join the server at `minecraft.cif.rochester.edu:443` or `malachorv.cif.rochester.edu:443`.
 
+A creative Minecraft server (with a copy of the survival world) is also available on the same domains, at port `25575`.
+
 ## Transition Procedures
 
 Procedures for the old tech director to give access to new directors:
@@ -68,7 +70,7 @@ You need to put the correct vanilla server jar in the server folder named `serve
 
 ## Network Configuration
 
-`firewalld` is used to allow connections to the server. Ports are opened for the management portal, and 443 is forwarded to 25565 for the Minecraft server.
+`firewalld` is used to allow connections to the server. Ports are opened for the management portal, `443` is forwarded to `25565` for the Minecraft server, and `25575` is opened for the creative server.
 
 To open a new port, run `firewall-cmd --zone=public --add-port=<port>/<tcp/udp>`
 
