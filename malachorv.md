@@ -66,6 +66,14 @@ the server will crash.
 You need to put the correct vanilla server jar in the server folder named `server.jar`, and the
 `fabric-server-launch.jar` should be in the Multicraft jar folder.
 
+## Network Configuration
+
+`firewalld` is used to allow connections to the server. Ports are opened for the management portal, and 443 is forwarded to 25565 for the Minecraft server.
+
+To open a new port, run `firewall-cmd --zone=public --add-port=<port>/<tcp/udp>`
+
+To forward a new port, run `firewall-cmd --zone=public --add-forward-port=port=<incoming port>:proto=<tcp/udp>:toport=<to port>`
+
 ## Getting superuser Access in the Multicraft Panel
 
 In case a previous tech director left without giving the new ones superuser accounts
@@ -128,11 +136,8 @@ sudo -i
 
 to get it running again.
 
-The daemon listens on port 25465, but this appears to somehow be receiving from
-port 7070 (the port the panel is accessed on).
+To daemon also servers the web management portal on port `7070`.
 
 ### Minecraft server
 
-The server is configured to listen on port 25565 (default for Minecraft), but
-this somehow receives traffic from 443 (the port players are told to connect
-to).
+The server is configured to listen on port 25565 (default for Minecraft), but 443 is forwarded to 25565 through `firewalld`.
