@@ -33,7 +33,25 @@ A GitHub deploy key for the [Cerberus Access Control](https://github.com/CIF-Roc
 6. Edit `~/CerberusAccessControl/cerberus.properties` if needed
 7. Run with `java -jar ~/CerberusAccessControl/build/libs/cerberus-1.3.jar -c ~/CerberusAccessControl/cerberus.properties`
 
-A cronjob is setup to start Cerberus on boot. You can edit it with `crontab -e`.
+A systemd unit, named `cerberus`, manages the Cerberus program. It's unit file is:
+
+```service
+[Unit]
+Description=Cerberus Card Reader Server
+
+Wants=network.target
+After=syslog.target network-online.target
+
+[Service]
+Type=simple
+ExecStart=/root/CerberusAccessControl/start.sh
+Restart=on-failure
+RestartSec=10
+KillMode=control-group
+
+[Install]
+WantedBy=multi-user.target
+```
 
 ## Cerberus Configuration
 
