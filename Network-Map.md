@@ -30,6 +30,7 @@ IP | Device | Purpose
 4 | [[ben]] | router & DHCP
 9 | [[hal]] | card reader
 10 | [[desktop1]] | Windows VM for university licensed software access
+11 | [[blackmesa]] | Backup/File server
 24 | [[normandy]] | VM server
 30 | [[crucible]] | IPA fallback server
 31 | [[citadel]] | IPA primary server
