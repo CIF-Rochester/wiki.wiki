@@ -33,7 +33,7 @@ A GitHub deploy key for the [Cerberus Access Control](https://github.com/CIF-Roc
 6. Edit `~/CerberusAccessControl/cerberus.properties` if needed
 7. Run with `java -jar ~/CerberusAccessControl/build/libs/cerberus-1.3.jar -c ~/CerberusAccessControl/cerberus.properties`
 
-A systemd unit, named `cerberus`, manages the Cerberus program. It's unit file is:
+A systemd unit, named `cerberus`, manages the Cerberus program. Its unit file, located at `/etc/systemd/system/cerberus.service` is:
 
 ```service
 [Unit]
