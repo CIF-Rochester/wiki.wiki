@@ -1,16 +1,16 @@
-Desktop1 is a preliminary attempt at providing a suite of licensed or windows specific software to students on campus. It is a Windows Server 2022 VM configured to accept up to 10 concurrent remote connections.
+Desktop1 is a preliminary attempt at providing a suite of licensed or windows specific software to students on campus. It is a Windows Server 2022 computer configured to accept up to 10 concurrent remote connections.
 
 # Hardware
 
 Component | Specs
 --- | ---
 CPU | N/A
-Cores/Threads | 8/8
+Cores/Threads | 4/8
 RAM | 16 GB
-Storage | 200 GB
-RAID | N/A
+Storage | 2x 500 GB HDD, 1x 120 GB SSD
+RAID | Software RAID 1
 IPs | `***.***.220.10`
-GPU | None
+GPU | Nvidia GIX 1060
 OS | Windows Server 2022
 
 # Setup
@@ -22,6 +22,12 @@ The installation process for Windows Sever is fairly straightforward, being even
 Once the OS has finished installing (this will take ~15 minutes of waiting), a prompt will appear to set a password to the Administrator account. Use the cif_admin password as described on the [[password management]] page.
 
 Next, login using the Administrator account and set a static IP. Information can be found on the [[static IPs]] page.
+
+Configure the non-boot drives (if present). Under Disk Management, select Action > create mirror. Select the two disks, and set the size to the maximum. Check `quick format` if you do not want this process to take forever.
+
+Under Settings > Storage >  Change where new file are saved, set all of them to the bulk storage drives.
+
+If a GPU is used, install the necessary drivers from Nvidia or AMD. For Nvidia Drivers, Select the Studio Drivers, and do not install GeForce Experience. 
 
 ## Adding Users
 
@@ -35,8 +41,7 @@ This is one place where Windows Server deviates significantly from Windows 10 an
 * Set the username as netID, and fill in the full name.
 * Set a temporary password
 * Hit Ok
-* Under System Tools >> Local Users and Groups >> Users
-* If you intend to make the new account an Administrator, right click on that group and press `Add to Group`.
+* If you intend to make the new account an Administrator, under groups, right click on that group and press `Add to Group`.
 * Press Add, then type the username in the bottom box
 * Hit Ok
 
@@ -58,8 +63,12 @@ The chief reason for using Windows Server on this computer is that Windows 10 an
 
 ### ArcGIS Pro
 
-ArcGIS Pro installation instructions and a download link can be found (here)[https://tech.rochester.edu/software/arcgis/]
+ArcGIS Pro installation instructions and a download link can be found at [[https://tech.rochester.edu/software/arcgis/]].
 
 Once downloaded, run the installer.
 
 When ArcGIS is launched for the first time (on a user's account), it will ask for an account or for licensing credentials.
+
+Select `Configure Licensing` at the bottom of the menu. The License type is `Concurrent Users`. 
+
+Enter `ecm-lic-wp1.ur.rochester.edu` under License Manager and press OK. After a few minutes, it will finish.
