@@ -33,4 +33,4 @@ Redmine 4.2.4 is in the home directory of the `redmine` user.
 
 The `admin` user uses the service account password.
 
-Unicorn is used to serve the page. The configuration lives in `/home/redmine/redmine-4.2.4/config/unicorn.conf.rb`. Start/stop scripts for the service are in `/home/redmine/script/redmine.[start|stop].sh`.
+Unicorn is used to serve the page. The configuration lives in `/home/redmine/redmine-4.2.4/config/unicorn.conf.rb`. A start script is located in `/home/redmine/script/redmine.start.sh`. A systemd unit `redmine` should be used for managing the service (this unit is also responsible for causing redmine to run on system start up).
