@@ -32,3 +32,9 @@ TrueNAS is installed onto `vd01` (`da0`, in the OS). The other drives are all ad
 ## Authentication
 
 TrueNAS does not use the same configuration as in [[Setting up an IPA Client]]. IPA is currently not set up, so use the CIF Admin account under root for logging into the web portal (http://blackmesa.cif.rochester.edu) and adjusting settings.
+
+## Backups
+
+To start doing backups for a new server called `<servername>`, follow these steps:
+
+1. In Black Mesa's panel, go to `Services > Rsync > Rsync Modules` and click the `Add` button. Use the following image as a reference for how to configure the module:
