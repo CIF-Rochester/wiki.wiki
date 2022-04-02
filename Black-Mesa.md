@@ -37,4 +37,8 @@ TrueNAS does not use the same configuration as in [[Setting up an IPA Client]]. 
 
 To start doing backups for a new server called `<servername>`, follow these steps:
 
-1. In Black Mesa's panel, go to `Services > Rsync > Rsync Modules` and click the `Add` button. Use the following image as a reference for how to configure the module:
+1. In Black Mesa's panel, go to `Services > Rsync > Rsync Modules` and click the `Add` button. Use the following image as a reference for how to configure the module. Note that the fields shown in the red boxes should have `hal` replaced with `<servername>` or use the IP for the server.
+
+[[images/black_mesa_rsync_settings.png|No alt text]]
+
+2.
