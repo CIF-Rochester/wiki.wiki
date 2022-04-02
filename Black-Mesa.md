@@ -37,8 +37,24 @@ TrueNAS does not use the same configuration as in [[Setting up an IPA Client]]. 
 
 To start doing backups for a new server called `<servername>`, follow these steps:
 
-1. In Black Mesa's panel, go to `Services > Rsync > Rsync Modules` and click the `Add` button. Use the following image as a reference for how to configure the module. Note that the fields shown in the red boxes should have `hal` replaced with `<servername>` or use the IP for the server.
+1. Create a new dataset for the server backups: Go to `Storage > Pools`, click the three dots next to the `backups` dataset and select `Add Dataset`. Name the dataset `<servername>` and leave all the other settings.
+
+2. In Black Mesa's panel, go to `Services > Rsync > Rsync Modules` and click the `Add` button. Use the following image as a reference for how to configure the module. Note that the fields shown in the red boxes should have `hal` replaced with `<servername>` or use the IP for the server.
 
 [[images/black_mesa_rsync_settings.png|No alt text]]
 
-2.
+3. Add the following to the crontab file (using `crontab -e` as root) on the server to back up. If more folders specific to the server need to be backed up, add them after `/opt` in the command.
+
+```crontab
+0 3 * * 5 rsync -av --exclude='/var/log' /etc /home /root /var /usr/local/bin /usr/local/sbin /srv /opt rsync://blackmesa.cif.rochester.edu/backup_<servername>
+```
+
+### Backup Snapshots
+
+Black Mesa has a periodic snapshot task for the `backups` dataset, which will create a snapshot for each backup dataset inside of it.
+
+Following the configuration from the previous section, each server will rsync its files every Friday at 4 a.m., then TrueNAS will take a snapshot of each server's backup between 2-5 a.m. each Saturday. Snapshots are held for 15 weeks.
+
+### Restoring Backups
+
+TODO
