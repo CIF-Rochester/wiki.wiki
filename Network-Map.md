@@ -52,3 +52,4 @@ IP | Device | Purpose
 68 | [[omega]] | website
 69 | [[malachorv]] | game server
 70 | [[normandy]] | 2nd link to Normandy, for DMZ VMs
+71 | star-maps | CSC261 Project for Josh/Craig/Emersyn
