@@ -3,5 +3,7 @@ All reference documentation not specific to one machine can be found here.
 * [[Lab Accounts]]
 * [[Network Map]]
 * [[Static IPs]]
+* [[DNS Management]]
+* [[Setting up an IPA Client]]
 * [[Website Management]]
 * [Mailing List Management](Managing-the-Mailing-List)
