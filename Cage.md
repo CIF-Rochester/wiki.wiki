@@ -4,7 +4,7 @@ The Cage is where all of our servers and much of our networking and [A/V systems
 ### Servers
 * [[Ackerman]]
     * provides a management portal for all servers
-* [[Blackmesa]]
+* [[Black Mesa]]
     * storage server
 * [[Citadel]]
     * primary IPA server - provides account authentication for network
