@@ -4,7 +4,7 @@ This guide describes how to install and configure an IPA client on a server for 
 
 ## Ubuntu Server 20.04
 
-Run `apt-get install freeipa-client` and wait for it to finish. If a large prompt is shown asking for a default kerberos realm, leave it blank and press `<Enter>` on the OK button.
+Run `sudo apt-get install freeipa-client` and wait for it to finish. If a large prompt is shown asking for a default kerberos realm, leave it blank and press `<Enter>` on the OK button.
 
 # Configuring the IPA Client
 
@@ -15,10 +15,10 @@ Run `apt-get install freeipa-client` and wait for it to finish. If a large promp
 3. Run the client installer:
 
 ```sh
-ipa-client-install --hostname=`hostname -f` --mkhomedir --server=citadel.cif.rochester.edu --domain=cif.rochester.edu --realm=CIF.ROCHESTER.EDU
+sudo ipa-client-install --hostname=`hostname -f` --mkhomedir --server=citadel.cif.rochester.edu --domain=cif.rochester.edu --realm=CIF.ROCHESTER.EDU
 ```
 
-When it asks about autodiscovery not working in this configuration, type `yes`. When it asks about configuring chrony with NTP or pool address, type `no`?
+When it asks about autodiscovery not working in this configuration, type `yes`. When it asks about configuring chrony with NTP or pool address, type `no`.
 
 4. When prompted for "User authorized to enroll computers," sign in with your lab account (you must be an admin)
 
