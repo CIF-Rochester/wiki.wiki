@@ -28,8 +28,7 @@ A GitHub deploy key for the [Cerberus Access Control](https://github.com/CIF-Roc
 1. Log in to Hal, `sudo -i` as root
 2. `cd ~/CerberusAccessControl`
 3. `git pull origin master`
-4. `export PATH=/opt/gradle/latest/bin:${PATH}` (A bit of a hack, the gradle wrapper isn't properly included with Cerberus currently, installed on Hal is version 6.5)
-5. `gradle build`
+5. `./gradlew build`
 6. Edit `~/CerberusAccessControl/cerberus.properties` if needed
 7. Run with `java -jar ~/CerberusAccessControl/build/libs/cerberus-1.3.jar -c ~/CerberusAccessControl/cerberus.properties`
 
