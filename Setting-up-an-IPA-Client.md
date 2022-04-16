@@ -8,9 +8,11 @@ Run `apt-get install freeipa-client` and wait for it to finish. If a large promp
 
 # Configuring the IPA Client
 
-1. Configure the hostname of the device with `hostnamectl set-hostname <server>.cif.rochester.edu`
+1. Add a host in [[Citadel]] for the server: Go to Identity > Hosts then click Add. Set the host name to the name of the server, set DNS Zone to `*.cif.rochester.edu`, and leave everything else blank.
 
-2. Run the client installer:
+2. Configure the hostname of the device with `hostnamectl set-hostname <server>.cif.rochester.edu`
+
+3. Run the client installer:
 
 ```sh
 ipa-client-install --hostname=`hostname -f` --mkhomedir --server=citadel.cif.rochester.edu --domain=cif.rochester.edu --realm=CIF.ROCHESTER.EDU
@@ -18,11 +20,11 @@ ipa-client-install --hostname=`hostname -f` --mkhomedir --server=citadel.cif.roc
 
 When it asks about autodiscovery not working in this configuration, type `yes`. When it asks about configuring chrony with NTP or pool address, type `no`?
 
-3. When prompted for "User authorized to enroll computers," sign in with your lab account (you must be a tech director)
+4. When prompted for "User authorized to enroll computers," sign in with your lab account (you must be an admin)
 
 ## Error: Host is already joined
 
-If this error is seen, it means a system with the same name is already registered on Citadel. You should stop and consider why a server with the same name already exists. If you did not know about the previous server, consider changing the name of the new one.
+If this error is seen, it means a system with the same name is already registered on [[Citadel]]. You should stop and consider why a server with the same name already exists. If you did not know about the previous server, consider changing the name of the new one.
 
 Otherwise, if you want to **break** the old server's authentication (perhaps because it is no longer used or you are replacing it with new hardware/system), re-run the `ipa-client-install` command with the `--force-join` option added.
 
