@@ -7,3 +7,4 @@ All reference documentation not specific to one machine can be found here.
 * [[Setting up an IPA Client]]
 * [[Website Management]]
 * [Mailing List Management](Managing-the-Mailing-List)
+* [[Windows LDAP Authentication]]
