@@ -11,3 +11,6 @@ The outgoing Logistics Director should:
 * Keeping and maintaining a working knowledge of all current members for CIF and Residential Life records. 
 * Assisting the president with the preparation for and presentation of the annual E4E report to Residential Life.
 * Organizing, planning for, and presiding over the Housing Meeting during the Spring semester.
+* Maintaining the board's Google Calendar for events, meetings, etc., via OneDrive. 
+* Sending a weekly email update on upcoming events and passing along information to those on the CIF mailing lists. Currently "Wednesday Night Live".
+ 
