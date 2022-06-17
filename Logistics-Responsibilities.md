@@ -13,4 +13,5 @@ The outgoing Logistics Director should:
 * Organizing, planning for, and presiding over the Housing Meeting during the Spring semester.
 * Maintaining the board's Google Calendar for events, meetings, etc., via OneDrive. 
 * Sending a weekly email update on upcoming events and passing along information to those on the CIF mailing lists. Currently "Wednesday Night Live".
+* Acting as the primary contact point for prospective members and organizing interview meetings between them and Board.
  
