@@ -24,3 +24,10 @@ See [[DNS Management]].
 ## Configuring new computers
 
 See [[Setting up an IPA Client]] for instructions on how to configure a computer with IPA.
+
+## Host Based Access Control (HBAC)
+
+These settings (found in the `Policy` tab) allow choosing which user groups can access which hosts. Currently, two important rules exist:
+
+- `allow_all`: For giving SSH access to full members and associate members to "public" hosts. To edit which hosts are public, add/remove hosts to the `public` host group.
+- `allow_privileged`: Allows admins and trusted users SSH access to all servers.
