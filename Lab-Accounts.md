@@ -45,6 +45,8 @@ Full Member | cif_full_members, users
 Associate Member | cif_associate_members, users
 Non-Member | cif_guest_accounts, users
 
+Note that the `admins` and `cif_trusted_users` groups are given SSH access to all hosts. `cif_full_members` and `cif_associate_members` are given SSH access to "public" machines (see [[Citadel]] for how to configure this).
+
 ## Updating an account with a new LCC number
 
 Should one's university ID need to be replaced for any reason, their LCC will increase by 1. In order to update the account so that the card reader will work, navigate to `citadel.cif.rochester.edu` and login (beware of escaping the login popup to make the rest of the page load). On the user settings page you land on, scroll down to `Employee Details` at the bottom of the page and update the field marked `Employee Type`. Once this is done, save your changes and your card should be working again. This operation does not need a tech director to complete.
@@ -52,5 +54,4 @@ Should one's university ID need to be replaced for any reason, their LCC will in
 ## Retiring an Account
 
 If an account is to be turned off for any reason (the most common of which is that the person graduated), open the account and click `Actions`. One of the drop down options is to disable the account. Accounts are disabled rather than deleted to prevent someone trying to get a new account when a prior one was disabled (perhaps for violating the TOS for the lab).
-
 
