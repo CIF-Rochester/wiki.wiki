@@ -35,6 +35,7 @@ IP | Device | Purpose
 24 | [[normandy]] | VM server
 30 | [[crucible]] | IPA fallback server
 31 | [[citadel]] | IPA primary server
+32 | [[unio]] | Public Ubuntu Lab Desktop
 35 | [[urdak]] | discord bot
 40 | emersyn | VM for a web server for Emersyn
 41 | satisfactory | VM for a private game server
