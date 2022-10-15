@@ -28,6 +28,10 @@ If this error is seen, it means a system with the same name is already registere
 
 Otherwise, if you want to **break** the old server's authentication (perhaps because it is no longer used or you are replacing it with new hardware/system), re-run the `ipa-client-install` command with the `--force-join` option added.
 
+# Desktop Logins with IPA
+
+WIP
+
 # Troubleshooting IPA Clients
 
 In one instance, where a server was not able to authenticate IPA users. This was resolved by restarting the server.
