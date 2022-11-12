@@ -32,6 +32,7 @@ IP | Device | Purpose
 10 | [[desktop1]] | Windows VM for university licensed software access
 11 | [[black mesa]] | Backup/File server
 12 | [[redmine]] | Redmine Task Management server
+13 | [[hosnian]] | Member SSH-able Server
 24 | [[normandy]] | VM server
 30 | [[crucible]] | IPA fallback server
 31 | [[citadel]] | IPA primary server
