@@ -1,4 +1,4 @@
-Hosnian is our server open to members to run programs on (similar to CSUG's cycle machines). It was donated to CIF in 2019, probably.
+Hosnian is our server open to members to run programs on (similar to CSUG's cycle machines). It was donated to CIF in 2019, probably. Also known as Othello.
 
 ## Hardware
 Component | Specs
