@@ -12,9 +12,11 @@ The Cage is where all of our servers and much of our networking and [A/V systems
 * [[Dantooine]]
     * primary public DNS server
 * [[Hal]]
-    * cardreader computer, lives above the door to the lab
+    * cardreader computer, desktop PC on the cabinet next to the entrance to the lab
 * [[Normandy]]
     * main VM server
+* [[Hosnian]]
+    * member-accessible server
 
 ### VMs
 #### Hosted on [[Normandy]]
