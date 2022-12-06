@@ -1,6 +1,6 @@
-Hosnian is our server open to members to run programs on (similar to CSUG's cycle machines). It was donated to CIF in 2019, probably. Also known as Othello.
+Hosnian is our server open to members to run programs on (similar to CSUG's cycle machines). It was donated to CIF in 2019, probably.
 
-## Hardware
+# Hardware
 Component | Specs
 --- | ---
 Model | PowerEdge R620
@@ -13,3 +13,116 @@ IPs | eno1: `***.***.220.13`
 GPU | 0b:00.0 Matrox Electronics Systems Ltd. G200eR2
 OS | Ubuntu Server 20.04
 PSU Count | x2
+
+# Member Web-Hosting
+
+Members are allowed to host a web server on Hosnian. Currently, we only allow short-term projects to be hosted on Hosnian (for example, an assignment for a class). If the member wants longer term hosting, it should be hosted on [[Normandy]] or any other dedicated VM server.
+
+## Hosting Options
+
+Hosnian supports hosting servers with:
+
+- Python + Flask + Gunicorn
+- Docker
+
+Tech directors may add more options to this at their own discretion.
+
+The member can choose a hostname for their server (which must end with `.cif.rochester.edu`).
+
+### Python + Flask + Gunicorn
+
+> Note:
+>
+> The member's project has to be set up in a slightly particular way. It should contain a `requirements.txt` file, which includes gunicorn. should also have a `wsgi.py` file which starts the web server when run with `gunicorn ... wsgi:app`
+
+For installing a web server with hostname `example`, the following steps should be performed:
+
+1. Add a CNAME record pointing `example.cif.rochester.edu` to `hosnian.cif.rochester.edu` ([[DNS Management]])
+
+2. Created a user named `example` on Hosnian: `sudo useradd --system --disabled-password --shell /bin/bash example`
+
+3. Create a user group named `example-manage` on Hosnian, and add both `example` user and the lab account for the requesting member to this user group:
+
+```sh
+sudo addgroup example-manage
+sudo usermod -g example-manage example
+sudo adduser <member_lab_account> example-manage
+```
+
+4. Create the folder `/var/www/example` and make it RW by the user group `example-manage` with `chown example:example-manage /var/www/example`.
+
+5. Add an entry to the web server table `/var/www/servers.txt` (this is purely for book-keeping, but its important this is kept up to date). The redundant entries are used in case some of the names need to different from the standard naming for any reason.
+
+```txt
+# add at the bottom of the file
+
+Hostname: example
+CreatedAt: <todays_date>
+User: example
+Group: example-manage
+Directory: /var/www/example
+Service: member-example
+Nginx: /etc/nginx/{sites-available,sites-enabled}/example
+```
+
+6. Have the member download their code into `/var/www/example` (i.e. using `scp`). Then navigate into the folder, create a venv with `virtualenv venv`, active it with `source ./venv/bin/activate`, then `pip install -r requirements.txt`. (before running these commands, log in as `example` with `sudo -i -u example`)
+
+7. Create a systemd service at `/etc/systemd/system/member-example.service`:
+
+```service
+[Unit]
+Description=Member gunicorn server for example
+After=network.target
+
+[Service]
+User=example
+Group=www-data
+WorkingDirectory=/var/www/example
+Environment="PATH=/var/www/example/venv/bin"
+ExecStart=/var/www/example/venv/bin/gunicorn --workers 1 --bind unix:example.sock -m 007 wsgi:app
+
+[Install]
+WantedBy=multi-user.target
+```
+
+8. Run `sudo systemctl start member-example` and `sudo systemctl enable member-example` to start the server and make it run at boot. Check status with `sudo systemctl status example` and hope it worked.
+
+9. Create nginx config at `/etc/nginx/sites-available/example`:
+
+```
+server {
+    listen 80;
+    server_name example.cif.rochester.edu www.example.cif.rochester.edu;
+
+    location / {
+        include proxy_params;
+        proxy_pass http://unix:/var/www/example/example.sock;
+    }
+}
+```
+
+10. Enable the nginx config with `sudo ln -s /etc/nginx/sites-available/example /etc/nginx/sites-enabled`
+
+11. Run `nginx -t` to check that you typed in the config properly, then `sudo systemctl restart nginx` to get nginx to see the new config
+
+12. Give `example-manage` group ability to control `member-example` service. Run `sudo visudo` and add the following lines at the end. Note: you have to change the hostname to be only uppercase letters, underscores, and numbers for this file.
+
+```
+Cmnd_Alias EXAMPLE_CMDS = /usr/bin/systemctl start member-example, /sr/bin/systemctl stop member-example, /usr/bin/systemctl restart member-example
+%example-manage ALL=(ALL) NOPASSWD: EXAMPLE_CMDS
+```
+
+At this point, assuming DNS records have propagated, the page should be able to be loaded at `example.cif.rochester.edu`.
+
+1. Find it's entry in `/var/www/servers.txt`. In the rest of these instructions, a name enclosed in angle brackets should be replaced by the field in its entry.
+2. Run `sudo systemctl disable <Service>` and `sudo systemctl stop <Service>`
+3. Delete files listed in the <Nginx> field of the entry
+4. Delete `/etc/systemd/system/<Service>.service`
+5. Delete directory `<Directory>`
+6. Remove user group `Group` and user `User`
+7. Restart nginx service: `sudo systemctl restart nginx`
+8. Clean up sudoers file (undo step 12 of installation)
+
+### Docker
+
+TODO
