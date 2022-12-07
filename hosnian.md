@@ -49,7 +49,7 @@ sudo usermod -g example-manage example
 sudo adduser <member_lab_account> example-manage
 ```
 
-4. Create the folder `/var/www/example` and make it RW by the user group `example-manage` with `chown example:example-manage /var/www/example`.
+4. Create the folder `/var/www/example` and make it RW by the user group `example-manage` with `chown example:example-manage /var/www/example`. Also make it group writeable with `chmod -R g+w /var/www/example`
 
 5. Add an entry to the web server table `/var/www/servers.txt` (this is purely for book-keeping, but its important this is kept up to date). The redundant entries are used in case some of the names need to different from the standard naming for any reason.
 
