@@ -22,7 +22,7 @@ Members are allowed to host a web server on Hosnian. Currently, we only allow sh
 
 Hosnian supports hosting servers with:
 
-- [Python + Flask + Gunicorn](#python--flask--gunicon)
+- [Python + Flask + Gunicorn](#python--flask--gunicorn)
 - [Docker](#docker)
 
 Tech directors may add more options to this at their own discretion.
