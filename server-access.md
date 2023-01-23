@@ -1,4 +1,4 @@
-# How to log in to CIF Servers
+# How to log in to CIF Servers (Cage Hardware)
 
 This is a simple guide for logging into CIF's various servers. This guide will use our general use server, [Hosnian](https://github.com/CIF-Rochester/wiki/wiki/hosnian), as an example.
 
