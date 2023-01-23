@@ -40,7 +40,7 @@ That's it! You can start transferring files to and from a CIF server.
 ## Step 5 (Optional) - Install Termius or WindTerm
 [Termius](https://www.termius.com/) is a paid SSH and SFTP GUI client, that you may be able to get for free from [Github Student](https://education.github.com/students). Log in with your UR account and you can get Termius free while you are a student at UR.
 
-If Termius doesn't work out, another good GUI SSH and SFTP client is [WindTerm](https://github.com/kingToolbox/WindTerm/releases/tag/2.5.0), which is free.
+If Termius doesn't work out, another good GUI SSH and SFTP client is [WindTerm](https://github.com/kingToolbox/WindTerm/releases), which is free.
 
 Your settings for these clients should be:
 * Address: hosnian.cif.rochester.edu
@@ -49,7 +49,7 @@ Your settings for these clients should be:
 
 
 ## Step 6 (Optional) - Connect to CIF servers off campus
-You can use the University's [VPN](https://tech.rochester.edu/services/remote-access-vpn/), and repeat the above steps to access the servers from off campus.
+You can use the University's [VPN](https://tech.rochester.edu/services/remote-access-vpn/) and repeat the steps above to access the servers from off campus.
 
 ## Help!
 
