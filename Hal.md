@@ -4,8 +4,8 @@ Hal is the card reader access control server. It runs [Cerberus Access Control](
 
 Component | Specs
 --- | ---
-CPU | TODO
-Cores/Threads | TODO
+CPU | Intel Core 2 Quad Q9650 @ 2.007GHz
+Cores/Threads | 2/2
 RAM | 1x4GB DDR3
 Storage | 1x500GB HDD
 IPs | enp7s0:`***.***.220.9`
