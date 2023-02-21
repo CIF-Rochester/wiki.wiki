@@ -39,17 +39,21 @@ For installing a web server with hostname `example`, the following steps should 
 
 1. Add a CNAME record pointing `example.cif.rochester.edu` to `hosnian.cif.rochester.edu` ([[DNS Management]])
 
-2. Created a user named `example` on Hosnian: `sudo useradd --system --disabled-password --shell /bin/bash example`
+2. Created a user named `example` on Hosnian: `sudo useradd --system --disabled-password --shell /bin/bash example`. Thenn, create a group named `example-manage` and add the lab account usernames for anyone who should be able to manage the server:
 
-3. Create a user group named `example-manage` on Hosnian, and add both `example` user and the lab account for the requesting member to this user group:
-
-```sh
+```
 sudo addgroup example-manage
-sudo usermod -g example-manage example
 sudo adduser <member_lab_account> example-manage
 ```
 
-4. Create the folder `/var/www/example` and make it RW by the user group `example-manage` with `chown example:example-manage /var/www/example`. Also make it group writeable with `chmod -R g+w /var/www/example`
+3. Give the members permission to become `example` user. Run `sudo visudo` and add the following lines at the end. Note: you have to change the hostname to be only uppercase letters, underscores, and numbers for this file.
+
+```
+Cmnd_Alias EXAMPLE_CMDS = sudo -i -u example
+%example-manage ALL=(ALL) NOPASSWD: EXAMPLE_CMDS
+```
+
+4. Create the folder `/var/www/example` and make it RW by the user/group `example` with `chown example:example /var/www/example`.
 
 5. Add an entry to the web server table `/var/www/servers.txt` (this is purely for book-keeping, but its important this is kept up to date). The redundant entries are used in case some of the names need to different from the standard naming for any reason.
 
@@ -65,7 +69,7 @@ Service: member-example
 Nginx: /etc/nginx/{sites-available,sites-enabled}/example
 ```
 
-6. Have the member download their code into `/var/www/example` (i.e. using `scp`). Then navigate into the folder, create a venv with `virtualenv venv`, active it with `source ./venv/bin/activate`, then `pip install -r requirements.txt`. (before running these commands, log in as `example` with `sudo -i -u example`)
+6. Have the member download their code into `/var/www/example` (i.e. using `scp`). Then navigate into the folder, create a venv with `virtualenv venv`, active it with `source ./venv/bin/activate`, then `pip install -r requirements.txt`. (before running these commands, log in as `example` with `sudo -i -u example`).
 
 7. Create a systemd service at `/etc/systemd/system/member-example.service`:
 
@@ -105,13 +109,6 @@ server {
 
 11. Run `nginx -t` to check that you typed in the config properly, then `sudo systemctl restart nginx` to get nginx to see the new config
 
-12. Give `example-manage` group ability to control `member-example` service. Run `sudo visudo` and add the following lines at the end. Note: you have to change the hostname to be only uppercase letters, underscores, and numbers for this file.
-
-```
-Cmnd_Alias EXAMPLE_CMDS = /usr/bin/systemctl start member-example, /sr/bin/systemctl stop member-example, /usr/bin/systemctl restart member-example
-%example-manage ALL=(ALL) NOPASSWD: EXAMPLE_CMDS
-```
-
 At this point, assuming DNS records have propagated, the page should be able to be loaded at `example.cif.rochester.edu`.
 
 1. Find it's entry in `/var/www/servers.txt`. In the rest of these instructions, a name enclosed in angle brackets should be replaced by the field in its entry.
@@ -121,7 +118,7 @@ At this point, assuming DNS records have propagated, the page should be able to 
 5. Delete directory `<Directory>`
 6. Remove user group `Group` and user `User`
 7. Restart nginx service: `sudo systemctl restart nginx`
-8. Clean up sudoers file (undo step 12 of installation)
+8. Clean up sudoers file (undo step 3 of setup)
 
 ### Docker
 
