@@ -33,6 +33,7 @@ IP | Device | Purpose
 11 | [[black mesa]] | Backup/File server
 12 | [[redmine]] | Redmine Task Management server
 13 | [[hosnian]] | Member SSH-able Server
+14 | [[pterodactyl]] | Temporary IP for new game server before it takes [[malachorv]]'s IP
 24 | [[normandy]] | VM server
 30 | [[crucible]] | IPA fallback server
 31 | [[citadel]] | IPA primary server
