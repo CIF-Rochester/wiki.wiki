@@ -1,0 +1,23 @@
+Pterodactyl is CIF's game server, running https://pterodactyl.io. It is hosted as a VM on [[Normandy]].
+
+# Hardware
+Component | Specs
+--- | ---
+CPU | N/A
+Cores/Threads | 8/8
+RAM | 16 GB
+Storage | 120 GB
+RAID | N/A
+IPs | `***.***.220.14` *Note: temporary until it replaces [[malachorv]]*
+GPU | None
+OS | Ubuntu 20.04 LTS
+
+# Set-Up
+
+Followed Pterodactyl installation guide for Ubuntu 20.04. Archived copy of the page as it appeared when the instructions were followed https://web.archive.org/web/20230316183820/https://pterodactyl.io/community/installation-guides/panel/ubuntu2004.html
+
+# History
+
+The previous game server, [[malachorv]], ran MultiMC to host Minecraft servers. This is a paid software with licenses limiting use to a finite and small number of servers. CIF has a license for a 2 server copy, which became a frustrating limit when we began hosting servers for other purposes than a single survival MC server.
+
+Pterodactyl was suggested by another member when he heard of our issues with MultiMC. The first use of Pterodactyl was to host a Fantasy/Adventure Creative Build event for URSGA's SIMCON.
