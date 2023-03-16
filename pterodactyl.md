@@ -16,6 +16,8 @@ OS | Ubuntu 20.04 LTS
 
 Followed Pterodactyl installation guide for Ubuntu 20.04. Archived copy of the page as it appeared when the instructions were followed https://web.archive.org/web/20230316183820/https://pterodactyl.io/community/installation-guides/panel/ubuntu2004.html
 
+Both the Panel and the single Wing are installed on this server.
+
 # History
 
 The previous game server, [[malachorv]], ran MultiMC to host Minecraft servers. This is a paid software with licenses limiting use to a finite and small number of servers. CIF has a license for a 2 server copy, which became a frustrating limit when we began hosting servers for other purposes than a single survival MC server.
