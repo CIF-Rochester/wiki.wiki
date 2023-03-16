@@ -18,6 +18,13 @@ Followed Pterodactyl installation guide for Ubuntu 20.04. Archived copy of the p
 
 Both the Panel and the single Wing are installed on this server.
 
+# Places that the IP needs to be adjusted
+
+- DNS records (A record for pterodactyl)
+- Node allocations in the Admin panel
+
+This section can probably be removed after the server is moved to `***.***.167.69`
+
 # History
 
 The previous game server, [[malachorv]], ran MultiMC to host Minecraft servers. This is a paid software with licenses limiting use to a finite and small number of servers. CIF has a license for a 2 server copy, which became a frustrating limit when we began hosting servers for other purposes than a single survival MC server.
