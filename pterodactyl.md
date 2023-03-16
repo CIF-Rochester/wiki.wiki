@@ -21,3 +21,5 @@ Followed Pterodactyl installation guide for Ubuntu 20.04. Archived copy of the p
 The previous game server, [[malachorv]], ran MultiMC to host Minecraft servers. This is a paid software with licenses limiting use to a finite and small number of servers. CIF has a license for a 2 server copy, which became a frustrating limit when we began hosting servers for other purposes than a single survival MC server.
 
 Pterodactyl was suggested by another member when he heard of our issues with MultiMC. The first use of Pterodactyl was to host a Fantasy/Adventure Creative Build event for URSGA's SIMCON.
+
+> **Fun Fact!** The MultiMC server was created by a member named Jack. Coincidentally, the member to suggest Pterodactyl was a different person also named Jack.
