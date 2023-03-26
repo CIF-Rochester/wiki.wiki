@@ -41,6 +41,7 @@ IP | Device | Purpose
 35 | [[urdak]] | discord bot
 40 | emersyn | VM for a web server for Emersyn
 41 | satisfactory | VM for a private game server
+42 | library | VM for Fenway's CSC 211 project
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
 250 | gateway | -
