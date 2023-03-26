@@ -1,4 +1,4 @@
-This guide describes how to install and configure an IPA client on a server for authentication.
+This guide describes how to install and configure an IPA client on a server for authentication. All commands on this page are to be run on the server/computer where the IPA client is being installed, unless specifically noted otherwise.
 
 # Installing the IPA Client
 
