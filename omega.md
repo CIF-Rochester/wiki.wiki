@@ -15,6 +15,8 @@ OS | CentOS 8
 
 Omega is an evolution of the previous iteration of our website, [[Web1]]. All that has changed is porting the website to a VM on Normandy and moving to CentOS from Debian. As such, refer to the [[Web1]] page for installation information.
 
+*The above might not be true, see the section "Configuration?" below.*
+
 # Website Management
 
 Accessing the management portal and how to complete most common tasks can be found on the [[Website-Management]] page.
@@ -41,3 +43,10 @@ In the event that the website does not cooperate with a newer PHP version, use:
 `dnf remove php php-cli php-common`.
 
 Next, enable the php repo version you intend to use. Then, run `dnf install php php-cli php-common php-mysql php-mbstring`. Should the website need to be restarted, use `apachectl restart`.
+
+# Configuration?
+
+The configuration does not match what is documented on [[Web1]]. The actual configuration is still being documented, and this section serves as notes before the documentation is completed. Please add to it as new things are discovered.
+
+- Uses nginx and php-fpm instead of apache2?
+- Can't find configuration files that get the web server/cdn to run
