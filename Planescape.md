@@ -16,4 +16,4 @@ OS | Windows 10
 
 - OS installer
 - Standard cifadmin account
-- Uses pGina for IPA accounts, not fully documented/understood/working yet
+- Uses pGina for IPA accounts, see [[Windows LDAP Authentication]]
