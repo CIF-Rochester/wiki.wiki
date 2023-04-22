@@ -1,3 +1,5 @@
+This page—and related role-specific pages—should be used to document responsibilities/procedures that don't make sense to be part of the CIF constitution.
+
 # Role specific responsibilities
 
 * [[President Responsibilities]]
