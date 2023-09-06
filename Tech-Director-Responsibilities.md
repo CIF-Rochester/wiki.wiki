@@ -13,6 +13,7 @@ Both outgoing Tech Directors are responsible for:
 * Contacting IT (through the Help Desk) to change the ownership of all CIF u.rochester emails to the incoming Board members
 * Turning in their Lab and Cage keys to Res-Life
 * Giving incoming Tech Directors a tour of the lab and cage hardware
+* Telling Tech Directors of the existence of this wiki and its documentation of lab and cage hardware/software
 
 The incoming Tech Directors are responsible for:
 * Talking with their other incoming Tech Director to share responsibilities
@@ -22,4 +23,9 @@ The incoming Tech Directors are responsible for:
 
 # Responsibilities
 
-TODO
+* TODO
+* Maintaining the CIF Lab.
+  * Monitor the lab for violations of the AUP.
+    * Recommendation: Finding unacceptable food/drink in the lab is hard. Monitor the lab trashcan in conjunction with the door access logs to get an idea of who might be bringing food/drink into the lab.
+  * Keep the lab in an acceptable state: furniture being arranged properly, technology staying in working order, keeping the lab reasonably clean.
+    * Recommendation: Deep clean the lab (cleaning all surfaces and furniture) at least at the beginning of each semester; cleaning computer peripherals weekly.
