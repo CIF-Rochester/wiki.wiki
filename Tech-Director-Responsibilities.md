@@ -26,6 +26,6 @@ The incoming Tech Directors are responsible for:
 * TODO
 * Maintaining the CIF Lab.
   * Monitor the lab for violations of the AUP.
-    * Recommendation: Finding unacceptable food/drink in the lab is hard. Monitor the lab trashcan in conjunction with the door access logs to get an idea of who might be bringing food/drink into the lab.
+    * *Recommendation: Finding unacceptable food/drink in the lab is hard. Monitor the lab trashcan in conjunction with the door access logs to get an idea of who might be bringing food/drink into the lab.*
   * Keep the lab in an acceptable state: furniture being arranged properly, technology staying in working order, keeping the lab reasonably clean.
-    * Recommendation: Deep clean the lab (cleaning all surfaces and furniture) at least at the beginning of each semester; cleaning computer peripherals weekly.
+    * *Recommendation: Deep clean the lab (cleaning all surfaces and furniture) at least at the beginning of each semester; cleaning computer peripherals weekly.*
