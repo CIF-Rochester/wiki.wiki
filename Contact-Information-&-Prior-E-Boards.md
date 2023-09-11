@@ -7,7 +7,7 @@ Should you need to contact a member of the current Executive Board, you can reac
 * Junior Tech Director: CIF_juniortechdirector@u.rochester.edu
 
 ## Current Executive Board Members:
-**President**: Samson Tsegai ('24) & Nate Angafor ('25)
+**President**:  Fenway Powers ('25) & Winter Nakhwa ('26) (Fall)
 
 **Logistics**: Ronin Ross ('24)
 
@@ -15,19 +15,19 @@ Should you need to contact a member of the current Executive Board, you can reac
 
 **Senior Tech Director**: Craig McIlwrath ('24)
 
-**Junior Tech Director**: Fenway Powers ('25)
+**Junior Tech Director**: Tristan Gamard ('26)
 
 ## Past E-Boards:
 ### 2023
-**President**: *Current*
+**President**: Samson Tsegai ('24) & Nate Angafor ('25) (Spring) / *Current*
 
 **Logistics**: *Current*
 
-**Sec-Tres**: (Spring 1st Half) Nikhil Khanna ('25)
+**Sec-Tres**: Nikhil Khanna ('25) (Spring 1st Half) / *Current*
 
 **Senior Tech Director**: *Current*
 
-**Junior Tech Director**: *Current*
+**Junior Tech Director**: Fenway Powers ('25) (Spring) / *Current*
 
 ### 2022
 **President**: Keegan Matthews ('23)
