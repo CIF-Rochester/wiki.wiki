@@ -38,6 +38,7 @@ IP | Device | Purpose
 32 | [[unio]] | Public Ubuntu Lab Desktop
 35 | [[urdak]] | discord bot
 36 | tech0923 | temporary tech seminar machine, VM on normady
+37 | [[trantor]] | printer/print server PC
 42 | library | VM for Fenway's CSC 211 project
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
