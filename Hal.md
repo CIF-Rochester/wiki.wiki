@@ -1,63 +1,86 @@
-Hal is the card reader access control server. It runs [Cerberus Access Control](https://github.com/CIF-Rochester/CerberusAccessControl) and is connected to the card reader.
+Hal is the card reader access control server. It runs [GateKeeper](https://github.com/CIF-Rochester/GateKeeper) and is connected to the card reader and the door strike.
 
 ## Hardware
 
+Raspberry PI 3 Model B Rev 1.2
+
 Component | Specs
 --- | ---
-CPU | Intel Core 2 Quad Q9650 @ 2.007GHz
+CPU | BCM2835 (4) @ 1.2GHz
 Cores/Threads | 2/4
-RAM | 1x4GB DDR3
-Storage | 1x500GB HDD
-IPs | enp7s0:`***.***.220.9`
+RAM | 906MiB
+Storage | 8GB MicroSD
+IPs | eth0:`***.***.220.9`
 GPU | None
-OS | Ubuntu Server 21.04
+OS | Ubuntu Server 20.04.6 aarch64
 PSU Count | x1
+
+### Electronics
+
+**TODO** The circuitry to interact with the door strike is still WIP. A circuit diagram will be added here once it is completed.
 
 ## Management
 
-Login to the `cifadmin` account using the `cif-service-acc` password.
+Login with an admin-privileged CIF account.
 
-## Deployment
+## Configuration
 
-OpenJDK 8 is installed on the server.
+Python 3.8 is installed on the server, along with our [GateKeeper](https://github.com/CIF-Rochester/GateKeeper) software for interacting with the card reader and door strike.
 
-A GitHub deploy key for the [Cerberus Access Control](https://github.com/CIF-Rochester/CerberusAccessControl) repo exists for the root user on Hal. This is used to clone the repo.
-
-### Deploying a New Version of Cerberus
+### Deploying a New Version of GateKeeper
 
 1. Log in to Hal, `sudo -i` as root
-2. `cd ~/CerberusAccessControl`
+2. `cd ~/GateKeeper`
 3. `git pull origin master`
-5. `./gradlew build`
-6. Edit `~/CerberusAccessControl/cerberus.properties` if needed
-7. Run with `java -jar ~/CerberusAccessControl/build/libs/cerberus-1.3.jar -c ~/CerberusAccessControl/cerberus.properties`
+4. Update the config in `config.cfg` if needed.
+5. Restart the systemd service: `systemctl restart gatekeeper`
 
-A systemd unit, named `cerberus`, manages the Cerberus program. Its unit file, located at `/etc/systemd/system/cerberus.service` is:
+A systemd unit, named `gatekeeper`, manages the GateKeeper program. Its unit file, located at `/etc/systemd/system/gatekeeper.service` is:
 
 ```service
 [Unit]
-Description=Cerberus Card Reader Server
-
-Wants=network.target
-After=syslog.target network-online.target
+Description=GateKeeper Service
+After=multi-user.target
 
 [Service]
-Type=simple
-ExecStart=/root/CerberusAccessControl/start.sh
+User=root
+WorkingDirectory=/root/GateKeeper
+ExecStart=/root/GateKeeper/.venv/bin/python3 /root/GateKeeper/main.py
 Restart=on-failure
-RestartSec=10
-KillMode=control-group
 
 [Install]
 WantedBy=multi-user.target
 ```
+### GateKeeper Configuration
 
-## Cerberus Configuration
+A modified version of the example config from the repo is stored in`~/GateKeeper/config.cfg`:
 
-A modified version of the example config from the repo is stored in`~/CerberusAccessControl/cerberus.properties`:
+* Credentials:
+  * Host points to [[Citadel]]
+  * Username is `gatekeeper`
+  * Password is only stored on Hal. If it is lost, reset the password through Citadel using an admin account. *(Note: after resetting the password, log in as `gatekeeper` on Citadel and set the password again)*
 
-* LDAP Host points to [[Citadel]]
-* LDAPBindDN uid is `cerberus`
-* LDAPPassword is the `cif-cerberus` password
+* Strike:
+  * Method is set to `pi`
+
+* Reader:
+  * Mode set to `rawkbd`
+  * Device set to `/dev/input/by-id/usb-c216_0180-event-kbd`
 
 Everything else can be left unmodified.
+
+# History
+
+## Cerberus Access Control Era
+
+**Spring 2020 to Fall 2023**
+
+During this time period, it runs [Cerberus Access Control](https://github.com/CIF-Rochester/CerberusAccessControl) and is connected to the card reader.
+
+From Spring 2020 to mid summer 2020, Hal was a Mac Mini located on top of the filing cabinets in the hallway of the lab. During the summer, a flood killed the mac mini and it was replaced with a desktop computer.
+
+It was later replaced with another desktop computer, in Fall 2023.
+
+## Gatekeeper Era
+
+The physical card reader died and had to be replaced by a new card reader. Because of this, the control software had to be rewritten. So the desktop computer was replaced with a Raspberry Pi with extra electronics to interact with the door.
