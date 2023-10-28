@@ -83,4 +83,6 @@ It was later replaced with another desktop computer, in Fall 2023.
 
 ## Gatekeeper Era
 
+**Fall 2023 to Now**
+
 The physical card reader died and had to be replaced by a new card reader. Because of this, the control software had to be rewritten. So the desktop computer was replaced with a Raspberry Pi with extra electronics to interact with the door.
