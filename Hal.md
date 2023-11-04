@@ -27,6 +27,8 @@ Login with an admin-privileged CIF account.
 
 Python 3.8 is installed on the server, along with our [GateKeeper](https://github.com/CIF-Rochester/GateKeeper) software for interacting with the card reader and door strike.
 
+A crontab entry restarts GateKeeper every day at 03:00 AM, to work around a current issue with the software (https://github.com/CIF-Rochester/GateKeeper/issues/6)
+
 ### Deploying a New Version of GateKeeper
 
 1. Log in to Hal, `sudo -i` as root
