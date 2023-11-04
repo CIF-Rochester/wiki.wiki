@@ -16,7 +16,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Dantooine]]
     * primary public DNS server
 * [[Hal]]
-    * cardreader computer, desktop PC on the cabinet next to the entrance to the lab
+    * cardreader computer, raspberry pi next to entrance of the lab
 * [[Normandy]]
     * main VM server
 * [[Hosnian]]
