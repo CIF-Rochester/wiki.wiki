@@ -25,6 +25,12 @@ See [[DNS Management]].
 
 See [[Setting up an IPA Client]] for instructions on how to configure a computer with IPA.
 
+## SSL Certification Errors
+
+In 2023, the SSL certificates expired despite the fact they should be auto-renewed. This resulted in the IPA server being inaccessible. To fix this, SSH into Citadel and run the command, `ipa-cert-fix`. If that doesn't work, try updating dnf and restarting the system. 
+
+If that still doesn't work, then you've wandered into unexplored territory. Good luck.
+
 ## Host Based Access Control (HBAC)
 
 These settings (found in the `Policy` tab) allow choosing which user groups can access which hosts. Currently, two important rules exist:
