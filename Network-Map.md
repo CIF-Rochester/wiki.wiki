@@ -40,6 +40,7 @@ IP | Device | Purpose
 36 | tech0923 | temporary tech seminar machine, VM on normady
 37 | [[trantor]] | printer/print server PC
 42 | library | VM for Fenway's CSC 211 project
+41 | Vicious | VM for Jack's Projects
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
 250 | gateway | -
