@@ -126,11 +126,14 @@ You will not be able to use CNAME aliases on citadel with MZ servers. Your panel
 [Follow all the instructions listed here](https://pterodactyl.io/community/installation-guides/panel/centos8.html) You should follow the hyperlink to the [official Panel installation documentation](https://pterodactyl.io/panel/1.0/getting_started.html#download-files)
 
 **Do you have fake certs? Follow these instructions:**
-[Follow all the instructions listed here](https://pterodactyl.io/community/installation-guides/panel/centos8.html) {
+[Follow all the instructions listed here](https://pterodactyl.io/community/installation-guides/panel/centos8.html)
    **But**
-   In /etc/nginx/conf.d/pterodactyl.conf replace `/etc/letsencrypt/live/<domain>/fullchain.pem` with `/var/www/pterodactyl/keys/server.crt`
-   In /etc/nginx/conf.d/pterodactyl.conf replace `/etc/letsencrypt/live/<domain>/privkey.pem` with `/var/www/pterodactyl/keys/server.key`
-}
+   ```
+   # In /etc/nginx/conf.d/pterodactyl.conf replace 
+   `/etc/letsencrypt/live/<domain>/fullchain.pem` with `/var/www/pterodactyl/keys/server.crt`
+   # In /etc/nginx/conf.d/pterodactyl.conf replace 
+   `/etc/letsencrypt/live/<domain>/privkey.pem` with `/var/www/pterodactyl/keys/server.key`
+   ```
 
 ### Part 1.5: The Web Panel (distro-irrelevant portion)
 You should follow the hyperlink to the [official Panel installation documentation](https://pterodactyl.io/panel/1.0/getting_started.html#download-files)
@@ -145,9 +148,9 @@ Here's the relevant [Fedora/CentOS Setup Instructions](https://pterodactyl.io/co
 **Do you have fake certs? Follow these instructions:** move onto [Installing Wings](https://pterodactyl.io/wings/1.0/installing.html#enabling-swap) 
    **But**
    ```
-   //In /etc/pterodactyl/config.yml replace 
+   # In /etc/pterodactyl/config.yml replace 
   `/etc/letsencrypt/live/zzz/fullchain.pem` with `/var/www/pterodactyl/keys/server.crt`
-   //In /etc/nginx/conf.d/pterodactyl.conf replace 
+   # In /etc/nginx/conf.d/pterodactyl.conf replace 
   `/etc/letsencrypt/live/zzz/privkey.pem` with `/var/www/pterodactyl/keys/server.key`
    ```
 
