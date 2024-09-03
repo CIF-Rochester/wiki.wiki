@@ -144,8 +144,10 @@ Here's the relevant [Fedora/CentOS Setup Instructions](https://pterodactyl.io/co
 **Do you have real certs? Follow these instructions:** move onto [Installing Wings](https://pterodactyl.io/wings/1.0/installing.html#enabling-swap)
 **Do you have fake certs? Follow these instructions:** move onto [Installing Wings](https://pterodactyl.io/wings/1.0/installing.html#enabling-swap) 
    **But**
-
-   In /etc/pterodactyl/config.yml replace `/etc/letsencrypt/live/zzz/fullchain.pem` with `/var/www/pterodactyl/keys/server.crt`
-
-   In /etc/nginx/conf.d/pterodactyl.conf replace `/etc/letsencrypt/live/zzz/privkey.pem` with `/var/www/pterodactyl/keys/server.key`
+   ```
+   //In /etc/pterodactyl/config.yml replace 
+  `/etc/letsencrypt/live/zzz/fullchain.pem` with `/var/www/pterodactyl/keys/server.crt`
+   //In /etc/nginx/conf.d/pterodactyl.conf replace 
+  `/etc/letsencrypt/live/zzz/privkey.pem` with `/var/www/pterodactyl/keys/server.key`
+   ```
 
