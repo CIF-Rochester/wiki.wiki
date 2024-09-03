@@ -214,6 +214,8 @@ Access cockpit by going to <HOSTNAME>.cif.rochester.edu:9090. Login with your cr
 However there are some issues with the base installation with SSL
 
 ### Using HTTPS with fake certs
+! Warning this doesn't seem to be working right now, its fine though, cockpit generates its own fake certs so you're secure enough!
+
 For those using fake certs, you can easily force cockpit to use them.
 
 Run these commands:
