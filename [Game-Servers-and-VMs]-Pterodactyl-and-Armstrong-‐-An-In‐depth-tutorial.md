@@ -87,9 +87,66 @@ This is not mentioned at all anywhere in Pterodactyl docs. You're welcome. First
 mkdir /var/www/pterodactyl/keys
 cd /var/www/pterodactyl/keys
 ```
+All your certs and keys will be stored here. Now we will generate our keys. Replace the HOSTNAME variable with your hostname.
+This cert is fake anyways so I've made it last 10 years, you're welcome.
 
-### Part 1: The Web panel.
+```sh
+openssl req -x509 -sha256 -days 3650 -newkey rsa:2048 -keyout rootCA.key -out rootCA.crt
+openssl genrsa -out server.key 2048
+openssl req -key server.key -new -out server.csr -addext "subjectAltName = DNS:armstrong.cif.rochester.edu"
+openssl x509 -extfile <(printf "subjectAltName=DNS:armstrong.cif.rochester.edu") -req -CA rootCA.crt -CAkey rootCA.key -in server.csr -out server.crt -days 3650 -CAcreateserial
+```
+
+You'll now have a few files in the keys directory. Remember these paths:
+```
+//The cert
+/var/www/pterodactyl/keys/server.crt
+//The cert key
+/var/www/pterodactyl/keys/server.key
+//The CA Cert
+/var/www/pterodactyl/keys/rootCA.crt
+```
+
+Run
+```sh
+cp /var/www/pterodactyl/keys/server.crt /etc/pki/ca-trust/source/anchors
+cp /var/www/pterodactyl/keys/rootCA.crt /etc/pki/ca-trust/source/anchors
+update-ca-trust enable
+update-ca-trust extract
+```
+This will ensure that your server recognizes its own certs as legitimate. You may want to do a similar thing locally (you'll need to download the certs somehow)
+
+Your certs are now set up. Be warned that there are some critical extra steps up ahead due to these custom certs. Be vigilant!
+
+### Part 0.75: A Warning for MZ users.
+You will not be able to use CNAME aliases on citadel with MZ servers. Your panel's hostname must be the hostname given to the VM.
+
+### Part 1: The Web panel. (Fedora/CentOS)
+**Do you have real certs? Follow these instructions:**
 [Follow all the instructions listed here](https://pterodactyl.io/community/installation-guides/panel/centos8.html) You should follow the hyperlink to the [official Panel installation documentation](https://pterodactyl.io/panel/1.0/getting_started.html#download-files)
 
-When this step is completed.
+**Do you have fake certs? Follow these instructions:**
+[Follow all the instructions listed here](https://pterodactyl.io/community/installation-guides/panel/centos8.html) {
+   **But**
+   In /etc/nginx/conf.d/pterodactyl.conf replace `/etc/letsencrypt/live/<domain>/fullchain.pem` with `/var/www/pterodactyl/keys/server.crt`
+   In /etc/nginx/conf.d/pterodactyl.conf replace `/etc/letsencrypt/live/<domain>/privkey.pem` with `/var/www/pterodactyl/keys/server.key`
+}
 
+### Part 1.5: The Web Panel (distro-irrelevant portion)
+You should follow the hyperlink to the [official Panel installation documentation](https://pterodactyl.io/panel/1.0/getting_started.html#download-files)
+
+At this point you should be able to connect and log into the web panel by going to <HOSTNAME>.cif.rochester.edu. If you get a security warning because of the fake certs, open advanced and access the page anyways. 
+
+### Part 2: Setting up your Node and Wings
+The Node handles pterodactyl's access to running server instances. Your Node corresponds to the actual machine running the game servers (this is most likely the same server as your pterodactyl panel)
+
+Here's the relevant [Fedora/CentOS Setup Instructions](https://pterodactyl.io/community/installation-guides/wings/centos8.html)
+**For those with real certs:** move onto [Installing Wings](https://pterodactyl.io/wings/1.0/installing.html#enabling-swap)
+**For those with fake certs:** move onto [Installing Wings](https://pterodactyl.io/wings/1.0/installing.html#enabling-swap) {
+   **But**
+
+   When configuring the node on the node machine:
+
+   In /etc/pterodactyl/config.yml replace `/etc/letsencrypt/live/zzz/fullchain.pem` with `/var/www/pterodactyl/keys/server.crt`
+   In /etc/nginx/conf.d/pterodactyl.conf replace `/etc/letsencrypt/live/zzz/privkey.pem` with `/var/www/pterodactyl/keys/server.key`
+}
