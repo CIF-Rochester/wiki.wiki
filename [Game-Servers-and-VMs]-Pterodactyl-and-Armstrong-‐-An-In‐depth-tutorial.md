@@ -47,7 +47,7 @@ Second, visit the [Network Map Page](https://github.com/CIF-Rochester/wiki/wiki/
 
 You're done with citadel for now!
 
-# Part 2: Setting the Static IP.
+### Part 2: Setting the Static IP.
 
 First of all, I recommend sshing into your server instead of accessing it through the normandy virt-manager. This may be impossible if your server is on the DMZ, vuln management blocks port 22 by default, breaking SSH!
 
