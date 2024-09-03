@@ -29,6 +29,7 @@ Once fedora server downloads and installs you'll be greeted with a setup menu.
 3. Click the Root Account icon, enable it. Make sure you give it a secure password and allow SSH login for convenience of access.test.
 4. Press the continue button on the main page, wait for setup and reboot.
 5. Once the system reboots you'll be asked for root login. As this point you are soon going to be doomed to the eternal command line adventure. Good luck.
+6. run `dnf install -y nano` - Nano is a text editor that isn't vim. :P 
 
 # Setting the hostname and Static IPs.
 First, [check out this page for information on CIF's IP management](https://github.com/CIF-Rochester/wiki/wiki/Static-IPs) don't run any commands yet, I'll tell you what to do here.
@@ -140,6 +141,8 @@ You should follow the hyperlink to the [official Panel installation documentatio
 
 At this point you should be able to connect and log into the web panel by going to <HOSTNAME>.cif.rochester.edu. If you get a security warning because of the fake certs, open advanced and access the page anyways. 
 
+If you do not understand the web panel, [check out this page](https://github.com/CIF-Rochester/wiki/wiki/Pterodactyl)
+
 ### Part 2: Setting up your Node and Wings
 The Node handles pterodactyl's access to running server instances. Your Node corresponds to the actual machine running the game servers (this is most likely the same server as your pterodactyl panel)
 
@@ -154,3 +157,72 @@ Here's the relevant [Fedora/CentOS Setup Instructions](https://pterodactyl.io/co
   `/etc/letsencrypt/live/zzz/privkey.pem` with `/var/www/pterodactyl/keys/server.key`
    ```
 
+Node when you go to https://<PANEL_ADDRESS>/admin/nodes your node should be colored green. This means that your panel is READY to start hosting servers :D
+
+But Fedora is not :(
+Also if you're on the DMZ you're going to need to talk with Vuln man. Have fun with them asking for log access for a Minecraft server.
+
+### Curse of the Firewall.
+Thanks to fedora, your server can't be accessed yet. This is because firewalld is too secure. Time to make it less so. By now you've definitely already encountered "firewall-cmd" so this shouldn't surprise you.
+
+To make your server accessible its port must be added to firewalld exclusion. Run 
+```sh
+firewall-cmd --add-port=<YOUR GAME SERVER PORT>/tcp -- permanent
+firewall-cmd --reload
+```
+This will make the port accessible from the outside world. You'll need to do this with any future ports aswell.
+
+### Curse of Vuln Man
+This only applies to the foolish DMZ hosted servers. Those of you on 220 can skip to the next section.
+
+Now that you've told Fedora that your port is ok. You're going to need to convince the university as well. Don't worry, by now your CIF hosted VM is probably more secure than the no fly list and your social security number. Unfortunately, Vulnerability Management disagrees. By this point you've probably already talked to them. Needless to say, anytime a port needs to be opened you'll have to ask them to do it. As a suggestion, you're best off getting them to open ports in bulk. Godspeed CIF Admin! For your convenience here's a list of ports that you should open:
+
+* 22 (SSH, recommend switching the SSH port if you don't want to get flooded by brute force attempts)
+* 80 (HTTP)
+* 443 (HTTPS)
+* 9090 (Fedora Cockpit)
+* 25565 (Minecraft default port)
+
+# Actually Making a server
+For this example we'll make a simple minecraft server. Fortunately for you its basically only a few button presses.
+
+First ensure that a port is exposed on the fedora firewall and also on the node instance.
+
+1. go to <PANEL>/admin/nodes. Click your target node.
+2. Go to the "Allocation" tab.
+3. Assign new allocations at the right. For our minecraft server all we need is one port.
+4. Make sure to submit.
+
+1. Go to <PANEL>/admin/servers
+2. Press the create new button.
+3. Fill out the required fields. The Default allocation will likely get auto-assigned.
+4. Create the server.
+5. Wait for install.
+6. Try to connect to the server.
+
+If you can pull off step 6 you are done! Congratulations!
+
+# Next Steps
+
+By now you've created a working CIF VM for a pterodactyl game server but you may still be a little lost on how to use Pterodactyl and also may be interested in another Fedora feature, I'll list this here for your convenience.
+
+## Fedora Cockpit
+Fedora Cockpit is a really nice web gui that allows accessing a machine remotely (similar to SSH) that you may want to use. It is definitely worth checking out.
+
+Access cockpit by going to <HOSTNAME>.cif.rochester.edu:9090. Login with your credentials.
+
+However there are some issues with the base installation with SSL
+
+### Using HTTPS with fake certs
+For those using fake certs, you can easily force cockpit to use them.
+
+Run these commands:
+```
+systemctl stop cockpit.service
+rm -f /etc/cockpit/ws-certs.d/* 
+install -m 644 /var/www/pterodactyl/keys/server.crt /etc/cockpit/ws-certs.d/0-self-signed.cert
+install -m 640 /var/www/pterodactyl/keys/server.key /etc/cockpit/ws-certs.d/0-self-signed.key
+systemctl start cockpit.service
+```
+
+This will make cockpit use the fake certs.
