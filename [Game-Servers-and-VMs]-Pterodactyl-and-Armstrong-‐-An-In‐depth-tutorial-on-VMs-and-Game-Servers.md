@@ -24,7 +24,7 @@ The VM should now show up in the list and instantly start up.
 
 Once fedora server downloads and installs you'll be greeted with a setup menu.
 
-1. Set the language to English (United States) if its isn't already. Continue.
+1. Set the language to English (United States) if it isn't already. Continue.
 2. Click the Installation Destination icon and then press Done in the top left corner (if you don't do this you can't install)
 3. Click the Root Account icon, enable it. Make sure you give it a secure password and allow SSH login for convenience of access.test.
 4. Press the continue button on the main page, wait for setup and reboot.
