@@ -141,12 +141,11 @@ At this point you should be able to connect and log into the web panel by going 
 The Node handles pterodactyl's access to running server instances. Your Node corresponds to the actual machine running the game servers (this is most likely the same server as your pterodactyl panel)
 
 Here's the relevant [Fedora/CentOS Setup Instructions](https://pterodactyl.io/community/installation-guides/wings/centos8.html)
-**For those with real certs:** move onto [Installing Wings](https://pterodactyl.io/wings/1.0/installing.html#enabling-swap)
-**For those with fake certs:** move onto [Installing Wings](https://pterodactyl.io/wings/1.0/installing.html#enabling-swap) {
+**Do you have real certs? Follow these instructions:** move onto [Installing Wings](https://pterodactyl.io/wings/1.0/installing.html#enabling-swap)
+**Do you have fake certs? Follow these instructions:** move onto [Installing Wings](https://pterodactyl.io/wings/1.0/installing.html#enabling-swap) 
    **But**
 
-   When configuring the node on the node machine:
-
    In /etc/pterodactyl/config.yml replace `/etc/letsencrypt/live/zzz/fullchain.pem` with `/var/www/pterodactyl/keys/server.crt`
+
    In /etc/nginx/conf.d/pterodactyl.conf replace `/etc/letsencrypt/live/zzz/privkey.pem` with `/var/www/pterodactyl/keys/server.key`
-}
+
