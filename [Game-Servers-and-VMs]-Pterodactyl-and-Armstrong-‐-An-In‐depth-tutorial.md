@@ -51,10 +51,15 @@ You're done with citadel for now!
 
 First of all, I recommend sshing into your server instead of accessing it through the normandy virt-manager. This may be impossible if your server is on the DMZ, vuln management blocks port 22 by default, breaking SSH!
 
-1. run `dnf install NetworkManager-tui -y` for convenient net editting.
-2. run `nmtui`
-3. 
+1. run `dnf install NetworkManager-tui -y` for convenient net editting. Wait for install.
+2. run `nmtui`, this gui is controlled with the arrow keys. Select "Edit a Connection". Select the relevant connection (likely only one)
+3. Move down the the IPv4 Configuration's "Automatic" field, press enter to open a drop down. Change it to manual. Go right to the show button and press enter.
+4. Add your static IP to the addresses list.
+5. In the gateway, add your relevant gateway (128.151.220.250 for MZ, 128.151.167.65 for DMZ)
+6. In DNS servers add 1.1.1.1, 1.0.0.1, 128.151.167.66, and 128.151.167.67.
+7. Press the OK button, Press the back button. Press the set system hostname button. Set the hostname to the same name you gave the IP on citadel. Press OK. Press OK.
 
+Your static IP and hostname is now set!
 
 
 https://pterodactyl.io/community/installation-guides/panel/centos8.html
