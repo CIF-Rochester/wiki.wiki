@@ -8,3 +8,4 @@ All reference documentation not specific to one machine can be found here.
 * [[Website Management]]
 * [Mailing List Management](Managing-the-Mailing-List)
 * [[Windows LDAP Authentication]]
+* [[Setting up a CIF VM with a Pterodactyl Game Server]]
