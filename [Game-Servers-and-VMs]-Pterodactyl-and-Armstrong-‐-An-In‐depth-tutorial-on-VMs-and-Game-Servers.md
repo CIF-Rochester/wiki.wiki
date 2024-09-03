@@ -100,11 +100,11 @@ openssl x509 -extfile <(printf "subjectAltName=DNS:armstrong.cif.rochester.edu")
 
 You'll now have a few files in the keys directory. Remember these paths:
 ```
-//The cert
+# The cert
 /var/www/pterodactyl/keys/server.crt
-//The cert key
+# The cert key
 /var/www/pterodactyl/keys/server.key
-//The CA Cert
+# The CA Cert
 /var/www/pterodactyl/keys/rootCA.crt
 ```
 
