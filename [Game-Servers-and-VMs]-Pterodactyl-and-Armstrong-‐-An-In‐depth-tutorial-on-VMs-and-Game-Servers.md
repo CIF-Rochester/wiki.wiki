@@ -94,8 +94,8 @@ This cert is fake anyways so I've made it last 10 years, you're welcome.
 ```sh
 openssl req -x509 -sha256 -days 3650 -newkey rsa:2048 -keyout rootCA.key -out rootCA.crt
 openssl genrsa -out server.key 2048
-openssl req -key server.key -new -out server.csr -addext "subjectAltName = DNS:<HOSTNAME>.cif.rochester.edu"
-openssl x509 -extfile <(printf "subjectAltName=DNS:<HOSTNAME>.cif.rochester.edu") -req -CA rootCA.crt -CAkey rootCA.key -in server.csr -out server.crt -days 3650 -CAcreateserial
+openssl req -key server.key -new -out server.csr -addext "subjectAltName = DNS:HOSTNAME.cif.rochester.edu"
+openssl x509 -extfile <(printf "subjectAltName=DNS:HOSTNAME.cif.rochester.edu") -req -CA rootCA.crt -CAkey rootCA.key -in server.csr -out server.crt -days 3650 -CAcreateserial
 ```
 
 You'll now have a few files in the keys directory. Remember these paths:
@@ -139,7 +139,7 @@ You will not be able to use CNAME aliases on citadel with MZ servers. Your panel
 ### Part 1.5: The Web Panel (distro-irrelevant portion)
 You should follow the hyperlink to the [official Panel installation documentation](https://pterodactyl.io/panel/1.0/getting_started.html#download-files)
 
-At this point you should be able to connect and log into the web panel by going to <HOSTNAME>.cif.rochester.edu. If you get a security warning because of the fake certs, open advanced and access the page anyways. 
+At this point you should be able to connect and log into the web panel by going to HOSTNAME.cif.rochester.edu. If you get a security warning because of the fake certs, open advanced and access the page anyways. 
 
 If you do not understand the web panel, [check out this page](https://github.com/CIF-Rochester/wiki/wiki/Pterodactyl)
 
@@ -209,7 +209,7 @@ By now you've created a working CIF VM for a pterodactyl game server but you may
 ## Fedora Cockpit
 Fedora Cockpit is a really nice web gui that allows accessing a machine remotely (similar to SSH) that you may want to use. It is definitely worth checking out.
 
-Access cockpit by going to <HOSTNAME>.cif.rochester.edu:9090. Login with your credentials.
+Access cockpit by going to HOSTNAME.cif.rochester.edu:9090. Login with your credentials.
 
 However there are some issues with the base installation with SSL
 
