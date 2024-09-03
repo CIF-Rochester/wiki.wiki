@@ -94,8 +94,8 @@ This cert is fake anyways so I've made it last 10 years, you're welcome.
 ```sh
 openssl req -x509 -sha256 -days 3650 -newkey rsa:2048 -keyout rootCA.key -out rootCA.crt
 openssl genrsa -out server.key 2048
-openssl req -key server.key -new -out server.csr -addext "subjectAltName = DNS:armstrong.cif.rochester.edu"
-openssl x509 -extfile <(printf "subjectAltName=DNS:armstrong.cif.rochester.edu") -req -CA rootCA.crt -CAkey rootCA.key -in server.csr -out server.crt -days 3650 -CAcreateserial
+openssl req -key server.key -new -out server.csr -addext "subjectAltName = DNS:<HOSTNAME>.cif.rochester.edu"
+openssl x509 -extfile <(printf "subjectAltName=DNS:<HOSTNAME>.cif.rochester.edu") -req -CA rootCA.crt -CAkey rootCA.key -in server.csr -out server.crt -days 3650 -CAcreateserial
 ```
 
 You'll now have a few files in the keys directory. Remember these paths:
