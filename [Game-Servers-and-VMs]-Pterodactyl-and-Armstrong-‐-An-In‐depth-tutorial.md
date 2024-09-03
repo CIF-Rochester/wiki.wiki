@@ -61,5 +61,35 @@ First of all, I recommend sshing into your server instead of accessing it throug
 
 Your static IP and hostname is now set!
 
+# Setting Up Pterodactyl
 
-https://pterodactyl.io/community/installation-guides/panel/centos8.html
+First let me explain everything Pterodactyl needs to work.
+
+1. A webserver pointing to the panel instance.
+2. A mysql server in the backend.
+3. A node server running Wings.
+4. A large number of dependencies.
+5. Lots of patience.
+
+Fortunately for you, all the steps you need to do are conveniently listed on their website! Let's get started!
+
+## Part 0: SSL Certs
+For those of you doing a server on the DMZ, bless your heart, you do have one massive advantage: You can actually use a real Cert authority! Yay! [Follow this tutorial to get your certs set up](https://pterodactyl.io/tutorials/creating_ssl_certificates.html)
+
+For those of you not dealing with Vuln Man, you'll have to make your own certs. Web browsers won't like this, but thankfully you can just make your browser think the cert is fine (which it is)
+
+ALWAYS USE SSL!!! It will make your life easier by preventing some bugs!
+
+### Part 0.5 Making your own SSL Certs.
+
+This is not mentioned at all anywhere in Pterodactyl docs. You're welcome. First, run 
+```sh
+mkdir /var/www/pterodactyl/keys
+cd /var/www/pterodactyl/keys
+```
+
+### Part 1: The Web panel.
+[Follow all the instructions listed here](https://pterodactyl.io/community/installation-guides/panel/centos8.html) You should follow the hyperlink to the [official Panel installation documentation](https://pterodactyl.io/panel/1.0/getting_started.html#download-files)
+
+When this step is completed.
+
