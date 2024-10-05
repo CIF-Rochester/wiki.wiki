@@ -20,4 +20,4 @@ If you have any issues or have ideas for improving the lab, please either talk t
 
 ### Misc
 * [A/C Unit](https://github.com/CIF-Rochester/wiki/wiki/AC-Unit)
-* [A/V System](https://github.com/CIF-Rochester/wiki/wiki/AV-System)
+* [Audio Visual Capabilties](https://github.com/CIF-Rochester/wiki/wiki/Audio-Visual-Capabilities)
