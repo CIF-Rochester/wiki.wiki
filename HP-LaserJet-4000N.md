@@ -1,4 +1,4 @@
-he HP LaserJet 4000N is the printer that sits on the left side of the lab, below the air conditioner. It was picked up from [Bargain Basement](https://github.com/CIF-Rochester/wiki/wiki/Bargain-Basement-(E-Waste)) in December 2016 by Ben Ackerman. It replaced the [[Brother HL-5250DN]] (the "gray printer"), which had started acting up.
+The HP LaserJet 4000N was the printer that sat on the left side of the lab, below the air conditioner. It has now been **decommissioned**. It was picked up from [Bargain Basement](https://github.com/CIF-Rochester/wiki/wiki/Bargain-Basement-(E-Waste)) in December 2016 by Ben Ackerman. It replaced the [[Brother HL-5250DN]] (the "gray printer"), which had started acting up.
 
 ## Configuration
 ### Using the Menus
