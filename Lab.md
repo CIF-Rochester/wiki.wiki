@@ -6,8 +6,6 @@ If you have any issues or have ideas for improving the lab, please either talk t
 
 ## Devices:
 ### Lab Computers
-- [[Unio]]
-- [[Eora]]
 - [[Planescape]]
 - [[Tamriel]]
 - [[Retropi]]
