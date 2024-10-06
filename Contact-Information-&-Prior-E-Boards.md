@@ -1,5 +1,5 @@
 Should you need to contact a member of the current Executive Board, you can reach them at the below emails:
-* General Board: CIF_board@u.rochester.edu
+* General Board: computerinterestfloor@gmail.com
 * Chair: CIF_chair@u.rochester.edu
 * Logistics Director: CIF_logistics@u.rochester.edu
 * Sec-Tres: CIF_treasurer@u.rochester.edu
@@ -7,6 +7,19 @@ Should you need to contact a member of the current Executive Board, you can reac
 * Junior Tech Director: CIF_juniortechdirector@u.rochester.edu
 
 ## Current Executive Board Members:
+**President**:  Winter Nakhwa ('26)
+
+**Logistics**: Tristan Gamard ('26)
+
+**Sec-Tres**: Jack Anderson ('25)
+
+**Senior Tech Director**: Fenway Powers ('25)
+
+**Junior Tech Director**: Rory Brennan-Jones ('26)
+
+
+## Past E-Boards:
+### 2023 Fall
 **President**:  Fenway Powers ('25) & Winter Nakhwa ('26) (Fall)
 
 **Logistics**: Ronin Ross ('24)
@@ -17,17 +30,17 @@ Should you need to contact a member of the current Executive Board, you can reac
 
 **Junior Tech Director**: Tristan Gamard ('26)
 
-## Past E-Boards:
-### 2023
-**President**: Samson Tsegai ('24) & Nate Angafor ('25) (Spring) / *Current*
 
-**Logistics**: *Current*
+### 2023 Spring
+**President**: Samson Tsegai ('24) & Nate Angafor ('25) (Spring)
 
-**Sec-Tres**: Nikhil Khanna ('25) (Spring 1st Half) / *Current*
+**Logistics**: Ronin Ross ('23)
 
-**Senior Tech Director**: *Current*
+**Sec-Tres**: Jack Andersen ('25)
 
-**Junior Tech Director**: Fenway Powers ('25) (Spring) / *Current*
+**Senior Tech Director**: Craig McIlwraith ('23)
+
+**Junior Tech Director**: Fenway Powers ('25) (Spring)
 
 ### 2022
 **President**: Keegan Matthews ('23)
