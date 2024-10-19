@@ -5,9 +5,12 @@ When you enter the lab, you first head through a hallway that is mostly used for
 If you have any issues or have ideas for improving the lab, please either talk to the E-Board or [contact](https://github.com/CIF-Rochester/wiki/wiki/Contact-Information-&-Prior-E-Boards) us.
 
 ## Devices:
-### Lab Computers
+### Non-Linux Computers
 - [[Planescape]]
 - [[Tamriel]]
+
+### Linux Computers
+- 
 
 ### Printers
 - [Brother HL-L328OCDW](https://github.com/CIF-Rochester/wiki/wiki/Brother-HL‐L328OCDW)
