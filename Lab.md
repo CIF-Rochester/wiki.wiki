@@ -10,6 +10,7 @@ If you have any issues or have ideas for improving the lab, please either talk t
 - [[Tamriel]]
 
 ### Linux Computers
+- [[Bajor]]
 - [[Mantilles]]
 
 ### Printers
