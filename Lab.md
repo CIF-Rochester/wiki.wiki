@@ -12,6 +12,9 @@ If you have any issues or have ideas for improving the lab, please either talk t
 ### Printers
 - [Brother HL-L328OCDW](https://github.com/CIF-Rochester/wiki/wiki/Brother-HL‐L328OCDW)
 
+### Virtual Reality
+- [Virtual Reality](https://github.com/CIF-Rochester/wiki/wiki/Virtual-Reality)
+
 ### Misc
 * [A/C Unit](https://github.com/CIF-Rochester/wiki/wiki/AC-Unit)
 * [Audio Visual Capabilties](https://github.com/CIF-Rochester/wiki/wiki/Audio-Visual-Capabilities)
