@@ -6,7 +6,6 @@ Before posting, please read the [Posting Guidelines](https://github.com/CIF-Roch
 Lab:
 * [Lab Hardware & About the Lab](https://github.com/CIF-Rochester/wiki/wiki/Lab)
 * [Cage Hardware](https://github.com/CIF-Rochester/wiki/wiki/Cage)
-* [Virtual Reality](https://github.com/CIF-Rochester/wiki/wiki/Virtual-Reality)
 * [Reference](https://github.com/CIF-Rochester/wiki/wiki/Reference)
 * [Legacy Information](https://github.com/CIF-Rochester/wiki/wiki/Legacy)
 
