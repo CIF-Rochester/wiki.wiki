@@ -1,6 +1,6 @@
 Printer portion of this device is broken, and the touchscreen is also broken. However the scanning functionality can still be utilized.
 
-Steps:
+## How to Scan:
 - Turn the scanner on. 
 - Put what you wish to scan on the scanning tray.
 - Sign in to the windows computer ([[Planescape]]).
