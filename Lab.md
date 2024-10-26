@@ -15,8 +15,9 @@ If you have any issues or have ideas for improving the lab, please either talk t
 - [[El Adrel]]
 - [[Vulcan]]
 
-### Printers
+### Printers/Scanners
 - [Brother HL-L328OCDW](https://github.com/CIF-Rochester/wiki/wiki/Brother-HL‐L328OCDW)
+- [HP Officejet Pro 8610 SCANNER ONLY](https://github.com/CIF-Rochester/wiki/wiki/HP-Officejet-Pro-8610)
 
 ### Virtual Reality
 - [Virtual Reality](https://github.com/CIF-Rochester/wiki/wiki/Virtual-Reality)
