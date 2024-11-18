@@ -44,6 +44,20 @@ In the event that the website does not cooperate with a newer PHP version, use:
 
 Next, enable the php repo version you intend to use. Then, run `dnf install php php-cli php-common php-mysql php-mbstring`. Should the website need to be restarted, use `apachectl restart`.
 
+## SSL Cert Issues
+The SSL Certificates should automatically renew. However, if the site is down due to SSL Certificate issues, you can use this command to manually renew the cert:
+```bash
+sudo certbot renew --force-renewal -v
+```
+The `-v` option should theoretically only be for verbose output. However, the certification only worked when the `-v` option was used. This is thoroughly perplexing but perhaps it's better not to think about it.
+
+To view the expiration date of the cert, enter:
+```bash
+openssl x509 -enddate -noout -in /etc/letsencrypt/live/cif.rochester.edu/cert.pem
+```
+
+It has not yet been tested if the result of the force renewal command above will auto-renew. This section will be updated once that is known.
+
 # Configuration?
 
 The configuration does not match what is documented on [[Web1]]. The actual configuration is still being documented, and this section serves as notes before the documentation is completed. Please add to it as new things are discovered.
