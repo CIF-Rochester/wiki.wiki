@@ -6,6 +6,7 @@ Unfortunately, Virtual Machine Manager does not have simple buttons to do this s
 3. Open the VM Details menu (the light bulb icon)
 4. Navigate to the VirtIO Disk <#> tab.
 5. Find the source path value. This is the path of the virtual disk. Write this somewhere.
+
 ![image](https://github.com/user-attachments/assets/d2bb063d-7c7c-4262-ae2e-5e1dc2c32138)
 
 # Increase disk size
@@ -23,6 +24,7 @@ The new disk file will now have the exact contents of the old file with a differ
 5. Put the path of the new .qcow2 file you generated.
 6. Make sure the device type and bus type matches that of the old disk. 
 7. Finish.
+
 ![image](https://github.com/user-attachments/assets/bf6e2733-a691-44cf-88c0-178239cae540)
 
 # Remove the old disk.
