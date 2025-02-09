@@ -1,13 +1,20 @@
-Should you need to contact a member of the current Executive Board, you can reach them at the below emails:
-* General Board: computerinterestfloor@gmail.com
-* Chair: CIF_chair@u.rochester.edu
-* Logistics Director: CIF_logistics@u.rochester.edu
-* Sec-Tres: CIF_treasurer@u.rochester.edu
-* Senior Tech Director: CIF_seniortechdirector@u.rochester.edu
-* Junior Tech Director: CIF_juniortechdirector@u.rochester.edu
+Should you need to contact a member of the current Executive Board, you can reach them at urcomputerinterestfloor@gmail.com
 
 ## Current Executive Board Members:
 **President**:  Winter Nakhwa ('26)
+
+**Logistics**: Eva Persephone Frontier ('27)
+
+**Sec-Tres**: Matthew Jones ('27)
+
+**Senior Tech Director**: Ehren Collins ('27)
+
+**Junior Tech Director**: Leo Leider ('27)
+
+
+## Past E-Boards:
+### 2024
+**President**: Winter Nakhwa ('26)
 
 **Logistics**: Tristan Gamard ('26)
 
@@ -15,12 +22,11 @@ Should you need to contact a member of the current Executive Board, you can reac
 
 **Senior Tech Director**: Fenway Powers ('25)
 
-**Junior Tech Director**: Rory Brennan-Jones ('26)
+**Junior Tech Director**: Rory Brennan-Jones ('26) (Fall) & Ehren Collins ('27) (Spring)
 
 
-## Past E-Boards:
 ### 2023 Fall
-**President**:  Fenway Powers ('25) & Winter Nakhwa ('26) (Fall)
+**President**:  Fenway Powers ('25) & Winter Nakhwa ('26)
 
 **Logistics**: Ronin Ross ('24)
 
