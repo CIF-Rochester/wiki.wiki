@@ -3,7 +3,7 @@ Should you need to contact a member of the current Executive Board, you can reac
 ## Current Executive Board Members:
 **President**:  Winter Nakhwa ('26)
 
-**Logistics**: Eva Persephone Frontier ('27)
+**Logistics**: Eva Frontier ('27)
 
 **Sec-Tres**: Matthew Jones ('27)
 
