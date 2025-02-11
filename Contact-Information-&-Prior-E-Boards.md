@@ -11,6 +11,8 @@ Should you need to contact a member of the current Executive Board, you can reac
 
 **Junior Tech Director**: Leo Leider ('27)
 
+**Marketing Director**: Saul Cardona ('27)
+
 
 ## Past E-Boards:
 ### 2024
@@ -22,7 +24,9 @@ Should you need to contact a member of the current Executive Board, you can reac
 
 **Senior Tech Director**: Fenway Powers ('25)
 
-**Junior Tech Director**: Rory Brennan-Jones ('26) (Fall) & Ehren Collins ('27) (Spring)
+**Junior Tech Director**: Rory Brennan-Jones ('26) (Spring) & Ehren Collins ('27) (Fall)
+
+**Marketing Director**: Saul Cardona ('27) (Fall
 
 
 ### 2023 Fall
