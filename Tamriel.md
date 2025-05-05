@@ -1,4 +1,4 @@
-Unio is our MacOS lab machine.
+Tamriel is our MacOS lab machine.
 
 ## Hardware
 Component | Specs
