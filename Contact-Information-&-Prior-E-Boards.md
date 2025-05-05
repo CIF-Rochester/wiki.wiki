@@ -1,15 +1,15 @@
 Should you need to contact a member of the current Executive Board, you can reach them at urcomputerinterestfloor@gmail.com
 
 ## Current Executive Board Members:
-**President**:  Winter Nakhwa ('26)
+**President**:  Winter Nakhwa ('26) (January-March) & Rory Brennan-Jones ('26) (March-Present)
 
-**Logistics**: Eva Frontier ('27)
+**Logistics**: Eva Frontier ('27) (January-April) & Leo Leider ('27) (April-Present)
 
 **Sec-Tres**: Matthew Jones ('27)
 
 **Senior Tech Director**: Ehren Collins ('27)
 
-**Junior Tech Director**: Leo Leider ('27)
+**Junior Tech Director**: Leo Leider ('27) (January-April) & Sam White ('28) (April-Present)
 
 **Marketing Director**: Saul Cardona ('27)
 
