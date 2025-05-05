@@ -12,4 +12,4 @@ GPU | Unknown, integrated
 OS | MS-DOS 6.22, Windows 3.11
 
 ## Installation
-This system does not boot from C: for an unknown reason, it will only boot from drive A: (5.25" floppy), to boot from B: you need to manually swap the cables connecting the drives internally. Write MS-DOS 6.22 to floppy disks and install them on the hard drive, then install Windows 3.11 in the same way. To "boot" from C: use the 5.25" floppy disk labeled HDD BOOT. This will use files from the C: drive an autoboot Windows, however the disk will need to be inserted into the drive when exiting Windows.
+This system does not boot from C: for an unknown reason, it will only boot from drive A: (5.25" floppy), to boot from B: you need to manually swap the cables connecting the drives internally. Write MS-DOS 6.22 to floppy disks and install them on the hard drive, then install Windows 3.11 in the same way. To "boot" from C: use the 5.25" floppy disk labeled HDD BOOT. This will use files from the C: drive and autoboot Windows, however the disk will need to be inserted into the drive when exiting Windows.
