@@ -53,5 +53,4 @@ IP | Device | Purpose
 66 | [[dantooine]] | DNS primary
 67 | [[taris]] | DNS fallback
 68 | [[omega]] | website
-69 | [[excelsus]] | game server
 70 | [[normandy]] | 2nd link to Normandy, for DMZ VMs
