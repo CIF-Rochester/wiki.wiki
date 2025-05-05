@@ -9,7 +9,7 @@ Cores/Threads | 4/8
 RAM | 2x4GiB DDR3
 Storage | 120 GiB SSD
 IPs | eno1: Dynamic
-GPU | NVIDIA Gefore GTX 550
+GPU | NVIDIA Geforce GTX 550
 OS | Windows 10
 
 ## Installation
