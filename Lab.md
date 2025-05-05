@@ -8,6 +8,7 @@ If you have any issues or have ideas for improving the lab, please either talk t
 ### Non-Linux Computers
 - [[Planescape]]
 - [[Tamriel]]
+- [[Genesis]]
 
 ### Linux Computers
 - [[Bajor]]
