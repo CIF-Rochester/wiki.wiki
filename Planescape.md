@@ -9,7 +9,7 @@ Cores/Threads | 4/8
 RAM | 2x4GiB DDR3
 Storage | 120 GiB SSD
 IPs | eno1: Dynamic
-GPU | AMD ATI Radeon HD 5000/6000/7000
+GPU | NVIDIA Gefore GTX 550
 OS | Windows 10
 
 ## Installation
