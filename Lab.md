@@ -15,6 +15,7 @@ If you have any issues or have ideas for improving the lab, please either talk t
 - [[Mantilles]]
 - [[El Adrel]]
 - [[Vulcan]]
+- [[Risa]]
 
 ### Printers/Scanners
 - [Brother HL-L328OCDW](https://github.com/CIF-Rochester/wiki/wiki/Brother-HL‐L328OCDW)
