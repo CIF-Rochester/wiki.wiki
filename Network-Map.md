@@ -26,22 +26,21 @@ The main network switch in the server rack is a 1 Gbps switch owned by IT. The m
 
 IP | Device | Purpose
 --- | --- | ---
-3 | [[ackerman]] | management portal
 4 | [[ben]] | router & DHCP
 9 | [[hal]] | card reader
 11 | [[black mesa]] | Backup/File server
 13 | [[hosnian]] | Member SSH-able Server
-14 | [[pterodactyl]] | Temporary IP for new game server before it takes [[malachorv]]'s IP
 24 | [[normandy]] | VM server
 30 | [[crucible]] | IPA fallback server
 31 | [[citadel]] | IPA primary server
-32 | [[unio]] | Public Ubuntu Lab Desktop
 35 | [[urdak]] | discord bot
-36 | tech0923 | temporary tech seminar machine, VM on normady
-37 | [[trantor]] | printer/print server PC
-42 | library | VM for Fenway's CSC 211 project
-41 | Vicious | VM for Jack's Projects
+37 | [[trantor]] | printer/print server
 111 | armstrong | VM for the CIF pterodactyl server.
+136 | [[bajor]] | public lab Linux computer
+137 | [[vulcan]] | public lab Linux computer
+138 | [[el adriel]] | public lab Linux computer
+139 | [[mantilles]] | public lab Linux computer
+140 | [[risa]] | public lab computer for projector
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
 250 | gateway | -
