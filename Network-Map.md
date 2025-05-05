@@ -38,7 +38,7 @@ IP | Device | Purpose
 111 | armstrong | VM for the CIF pterodactyl server.
 136 | [[bajor]] | public lab Linux computer
 137 | [[vulcan]] | public lab Linux computer
-138 | [[el adriel]] | public lab Linux computer
+138 | [[el adrel]] | public lab Linux computer
 139 | [[mantilles]] | public lab Linux computer
 140 | [[risa]] | public lab computer for projector
 248 | main switch?? | IT's switch, top of server rack
