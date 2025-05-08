@@ -31,7 +31,7 @@ TrueNAS is installed onto `vd01` (`da0`, in the OS). The other drives are all ad
 
 ## Authentication
 
-TrueNAS does not use the same configuration as in [[Setting up an IPA Client]]. IPA is currently not set up, so use the CIF Admin account under root for logging into the web portal (http://blackmesa.cif.rochester.edu) and adjusting settings.
+TrueNAS does not use the same configuration as in [[Setting up an IPA Client]]. IPA is currently not set up, so use the CIF Admin account under root for logging into the web portal (http://blackmesa.cif.rochester.edu) and adjusting settings.  Again, the username is root not cifadmin.
 
 ## Backups
 
