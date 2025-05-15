@@ -6,8 +6,6 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 
 ## Devices
 ### Servers
-* [[Ackerman]]
-    * provides a management portal for all servers
 * [[Black Mesa]]
     * storage server
 * [[Citadel]]
