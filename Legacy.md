@@ -2,6 +2,8 @@ All of the information here pertains to servers or services that are no longer i
 
 ## Devices:
 * [[Atlas]] (S 2020)
+* [[Atlas (Former VM Server)]]
+* [[Brother HL-2270]]
 * [[CIFAFS]] (S 2020)
 * [[Exdeath]] (S 2020)
 * [[Frank]] (S 2020)
