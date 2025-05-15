@@ -5,6 +5,12 @@ All of the information here pertains to servers or services that are no longer i
 * [[Atlas (Former VM Server)]]
 * [[Brother HL-2270]]
 * [[CIFAFS]] (S 2020)
+* [[Conspire]] (2016-17)
+* [[Data]]
+* [[desktop1]]
+* [[Downpour]]
+* [[Dystopia]]
+* [[Eora]]
 * [[Exdeath]] (S 2020)
 * [[Frank]] (S 2020)
 * [[Gasleak]]
@@ -13,6 +19,9 @@ All of the information here pertains to servers or services that are no longer i
 * [[Hedrons]]
 * [[Heptagontable]]
 * [[Hexagontable]]
+* [[HP LaserJet 4000N]]
+* [[HP P4014]] (F 2019)
+* [[HP P4015]] (S 2022)
 * [[Infra3]]
 * [[Kefka]]
 * [[Labmaster]] (S 2020)
@@ -20,19 +29,23 @@ All of the information here pertains to servers or services that are no longer i
 * [[Locusts]]
 * [[Lucifer]] (S 2020)
 * [[Magi]] (S 2020)
+* [[malachorv]]
 * [[Media]] (S 2020)
 * [[Neuromancer]] (S 2020)
 * [[Plunger]] (S 2020)
 * [[Puppet Master]]
 * [[Ragnarok]]
+* [[Redmine]]
 * [[Skynet]]
 * [[Sunstorm]] (S 2020)
+* [[Unio]]
 * [[Web1]] (S 2020)
 * [[Web2]]
 * [[Webplusplus]]
 * [[Wintermute]] (S 2020)
 * [[Wwwtest]]
 * [[Xana]]
+* [[Xerox Phaser 6510]]
 ## Reference:
 * [[Bonding Interfaces]]
 * [[Booting into Open Firmware]]
