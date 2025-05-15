@@ -1,4 +1,4 @@
-Malachov is CIF's Minecraft server. It is hosted as a VM on [[Normandy]].
+Malachov is CIF's Minecraft server. It is hosted as a VM on [[Normandy]].  It has since been renamed to excelsus and decommissioned.
 
 # Hardware
 Component | Specs
