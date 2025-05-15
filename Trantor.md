@@ -10,7 +10,7 @@ RAM | 2x4GiB DDR3
 Storage | 120 GiB SSD
 IPs | eno1: Dynamic
 GPU | AMD ATI Radeon HD 5000/6000/7000
-OS | Pop!_OS 22.04 LTS
+OS | Ubuntu Server
 
 ## Installation
 
