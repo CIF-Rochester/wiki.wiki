@@ -1,4 +1,4 @@
-Unio is one of our linux lab machines.
+Unio is one of our linux lab machines.  Documentation on this device is sparse.  In Fall 2024, a case labelled Unio was found being used a printing computer next to the arcade machine.  However, the computer itself identified as [[Trantor]].  As a result, I suspect that at some point Trantor's hard drive was transferred into Unio.  Today, Unio and Trantor are one device currently hosting the CIF print server.
 
 ## Hardware
 Component | Specs
