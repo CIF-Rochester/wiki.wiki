@@ -1,6 +1,7 @@
 All of the information here pertains to servers or services that are no longer in use. Some of the pages are sparse as little was recorded about the thing in question. If the time of deprecation is known, the semester will listed after the name.
 
 ## Devices:
+* [[Ackerman]]
 * [[Atlas]] (S 2020)
 * [[Atlas (Former VM Server)]]
 * [[Brother HL-2270]]
