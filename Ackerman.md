@@ -8,6 +8,6 @@ Cores/Threads | 4/8
 RAM | 4 GB DDR3 ECC
 Storage | 2x144GB HDD
 RAID | RAID 1
-IPs | `***.***.220.31`
+IPs | Unknown
 GPU | None
 OS | Unknown
