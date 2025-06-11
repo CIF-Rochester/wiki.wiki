@@ -35,7 +35,6 @@ IP | Device | Purpose
 31 | [[citadel]] | IPA primary server
 35 | [[urdak]] | discord bot
 37 | [[trantor]] | printer/print server
-111 | armstrong | VM for the CIF pterodactyl server.
 136 | [[bajor]] | public lab Linux computer
 137 | [[vulcan]] | public lab Linux computer
 138 | [[el adrel]] | public lab Linux computer
