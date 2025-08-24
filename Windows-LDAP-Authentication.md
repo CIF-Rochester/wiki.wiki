@@ -1,12 +1,8 @@
 To authenticate IPA users on Windows machines, we use [pGina.fork](http://mutonufoai.github.io/pgina/index.html). This runs locally on each Windows device and communicates with [[Citadel]] through LDAP.
 
-# Installing
-
-TODO
-
 # Configuration
 
-To edit pGina configuration, log on to the Windows machine as an administrator and open pGina.
+To edit pGina configuration, log on to the Windows machine as an administrator, open pGina, and navigate to "Plugin Selection".
 
 ## pGina plugins
 
@@ -28,6 +24,8 @@ Enabled for `Authentication`, `Authorization`, and `Gateway`.
 - Check `bind with user credentials instead of anonymously`
 - Search DN: `uid=pgina,cn=users,cn=accounts,dc=cif,dc=rochester,dc=edu`
 - Search Password: `<redacted>`
+
+Be sure to also specify the certificate path.  Both the password and certificate can be found on previous window devices
 
 ### Authentication
 
@@ -54,6 +52,3 @@ This section adds users in the `admins` and `trust admins` user groups on [[Cita
 If "(&(member=*uid=%u*))" level Base in "cn=admins,cn=groups,cn=accounts,dc=cif,dc=rochester,dc=edu" add to "Administrators"
 If "(&(member=*uid=%u*))" level Base in "cn=trust admins,cn=groups,cn=accounts,dc=cif,dc=rochester,dc=edu" add to "Administrators"
 ```
-
-TODO: This isn't actually working yet.
-TODO: This stuff is untested
