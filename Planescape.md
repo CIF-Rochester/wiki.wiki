@@ -1,4 +1,4 @@
-Planescape is our windows lab machine.
+Planescape was our windows lab machine.
 
 ## Hardware
 Component | Specs
