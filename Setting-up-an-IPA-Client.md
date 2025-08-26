@@ -31,7 +31,7 @@ If this doesn't work, try running a snap program from the terminal and search th
 3. Run the client installer:
 
 ```sh
-sudo ipa-client-install --hostname=`hostname -f` --mkhomedir --server=citadel.cif.rochester.edu --domain=cif.rochester.edu --realm=CIF.ROCHESTER.EDU
+sudo ipa-client-install --hostname=<server>.cif.rochester.edu --mkhomedir --server=citadel.cif.rochester.edu --domain=cif.rochester.edu --realm=CIF.ROCHESTER.EDU
 ```
 
 When it asks about autodiscovery not working in this configuration, type `yes`. When it asks about configuring chrony with NTP or pool address, type `no`.
