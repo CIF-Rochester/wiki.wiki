@@ -4,6 +4,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[Ackerman]]
 * [[Atlas]] (S 2020)
 * [[Atlas (Former VM Server)]]
+* [[Bajor]]
 * [[Brother HL-2270]]
 * [[CIFAFS]] (S 2020)
 * [[Conspire]] (2016-17)
@@ -11,6 +12,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[desktop1]]
 * [[Downpour]]
 * [[Dystopia]]
+* [[El adrel]]
 * [[Eora]]
 * [[Exdeath]] (S 2020)
 * [[Frank]] (S 2020)
@@ -31,8 +33,10 @@ All of the information here pertains to servers or services that are no longer i
 * [[Lucifer]] (S 2020)
 * [[Magi]] (S 2020)
 * [[malachorv]]
+* [[Mantilles
 * [[Media]] (S 2020)
 * [[Neuromancer]] (S 2020)
+* [[Planescape]]
 * [[Plunger]] (S 2020)
 * [[Puppet Master]]
 * [[Ragnarok]]
