@@ -35,11 +35,13 @@ IP | Device | Purpose
 31 | [[citadel]] | IPA primary server
 35 | [[urdak]] | discord bot
 37 | [[trantor]] | printer/print server
-136 | [[bajor]] | public lab Linux computer
-137 | [[vulcan]] | public lab Linux computer
-138 | [[el adrel]] | public lab Linux computer
-139 | [[mantilles]] | public lab Linux computer
+139 | [[vulcan]] | public lab Linux computer
 140 | [[risa]] | public lab computer for projector
+141 | [[romulus]] | public lab Windows computer
+142 | [[remus]] | public lab Windows computer
+143 | [[illuminate]] | public lab Mint computer
+144 | [[sangheili]] | public lab Ubuntu computer
+145 | [[terminator]] | public lab terminal Ubuntu computer
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
 250 | gateway | -
