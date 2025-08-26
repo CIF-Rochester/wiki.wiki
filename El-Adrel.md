@@ -1,5 +1,7 @@
 El Adrel is a combined computer and monitor. "Donation" from IT in Early Spring Semester 2024.
 
+Currently is being used as a monitor for one of the alienware pcs
+
 ## Hardware
 Component | Specs
 --- | ---
