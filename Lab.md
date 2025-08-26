@@ -6,16 +6,17 @@ If you have any issues or have ideas for improving the lab, please either talk t
 
 ## Devices:
 ### Non-Linux Computers
-- [[Planescape]]
-- [[Tamriel]]
+- [[Remus]]
+- [[Romulus]]
+- [[Oscar]]
 - [[Genesis]]
 
 ### Linux Computers
-- [[Bajor]]
-- [[Mantilles]]
-- [[El Adrel]]
+- [[Illuminate]]
+- [[Sangheili]]
 - [[Vulcan]]
 - [[Risa]]
+- [[Terminator]]
 
 ### Printers/Scanners
 - [Brother HL-L328OCDW](https://github.com/CIF-Rochester/wiki/wiki/Brother-HL‐L328OCDW)
