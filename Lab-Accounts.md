@@ -18,7 +18,7 @@ GID | `users`
 New password | A temporary password
 Verify password | Same password as above
 
-Press `Add and Edit`. Under `Employee Information`, fill in student ID number as Employee Number and LCC as Employee Type. At this point, the account will be able to use the card reader, but will not have a very useful account beyond that. One thing to note is that the first time the person logs in, it will request them to change their temporary password. Please have them do this as soon as possible.
+Press `Add and Edit`. In 'Display Name', fill in the student's discord username if they have one. Under `Employee Information`, fill in student ID number as Employee Number and LCC as Employee Type. At this point, the account will be able to use the card reader, but will not have a very useful account beyond that. One thing to note is that the first time the person logs in, it will request them to change their temporary password. Please have them do this as soon as possible.
 
 Go to the `User Groups` tab. Add the person to the applicable user groups using the `add` button.
 
@@ -27,9 +27,8 @@ There are 9 user groups. Below is a table containing their names and uses.
 | Group Name | Description |
 ---|---
 admins | Full admin access to all systems, required to add new users to IPA server.
-users | Basic user privileges, everyone is a part of this user group.
+users | Basic user privileges, everyone other than alumni is a part of this user group.
 cif_board | For Board Members. Grants sudo access.
-cif_associate_members | For Associate Members
 cif_full_members | For Full Members
 cif_guest_accounts | For anyone not part of CIF with an account
 cif_trusted_users | For sudo access to all computers
@@ -42,7 +41,6 @@ The recommended groups that each type of person should be in are:
 Board | admins, cif_board, cif_full_members, trust admins, users
 Sysadmin | cif_full_members, cif_trusted_users, trust admins, users (sometimes admins)
 Full Member | cif_full_members, users
-Associate Member | cif_associate_members, users
 Non-Member | cif_guest_accounts, users
 
 Note that the `admins` and `cif_trusted_users` groups are given SSH access to all hosts. `cif_full_members` and `cif_associate_members` are given SSH access to "public" machines (see [[Citadel]] for how to configure this).
