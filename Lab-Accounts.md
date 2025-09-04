@@ -18,7 +18,7 @@ GID | `users`
 New password | A temporary password
 Verify password | Same password as above
 
-Press `Add and Edit`. In 'Display Name', fill in the student's discord username if they have one. Under `Employee Information`, fill in student ID number as Employee Number and LCC as Employee Type. At this point, the account will be able to use the card reader, but will not have a very useful account beyond that. One thing to note is that the first time the person logs in, it will request them to change their temporary password. Please have them do this as soon as possible.
+Press `Add and Edit`.  Under `Employee Information`, fill in student ID number as Employee Number and LCC as Employee Type.  Finally, add the user's discord username as 'Street address'.  At this point, the account will be able to use the card reader, but will not have a very useful account beyond that. One thing to note is that the first time the person logs in, it will request them to change their temporary password. Please have them do this as soon as possible.
 
 Go to the `User Groups` tab. Add the person to the applicable user groups using the `add` button.
 
