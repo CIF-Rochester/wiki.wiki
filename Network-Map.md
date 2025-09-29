@@ -33,7 +33,7 @@ IP | Device | Purpose
 24 | [[normandy]] | VM server
 30 | [[crucible]] | IPA fallback server
 31 | [[citadel]] | IPA primary server
-35 | [[urdak]] | discord bot
+34 | [[immora]] | discord bot
 37 | [[trantor]] | printer/print server
 139 | [[vulcan]] | public lab Linux computer
 140 | [[risa]] | public lab computer for projector
