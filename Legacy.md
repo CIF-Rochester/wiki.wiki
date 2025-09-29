@@ -33,7 +33,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[Lucifer]] (S 2020)
 * [[Magi]] (S 2020)
 * [[malachorv]]
-* [[Mantilles
+* [[Mantilles]]
 * [[Media]] (S 2020)
 * [[Neuromancer]] (S 2020)
 * [[Planescape]]
