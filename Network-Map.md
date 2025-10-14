@@ -33,6 +33,7 @@ IP | Device | Purpose
 24 | [[normandy]] | VM server
 30 | [[crucible]] | IPA fallback server
 31 | [[citadel]] | IPA primary server
+32 | [[gosha]] | Member accessible Storage Server
 34 | [[immora]] | discord bot
 37 | [[trantor]] | printer/print server
 38 | [[fire]] | Anderson fire alarm server
