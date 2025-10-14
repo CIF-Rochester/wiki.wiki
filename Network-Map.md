@@ -35,7 +35,7 @@ IP | Device | Purpose
 31 | [[citadel]] | IPA primary server
 34 | [[immora]] | discord bot
 37 | [[trantor]] | printer/print server
-38 | [[trantor]] | Anderson fire alarm server
+38 | [[fire]] | Anderson fire alarm server
 139 | [[vulcan]] | public lab Linux computer
 140 | [[risa]] | public lab computer for projector
 141 | [[romulus]] | public lab Windows computer
