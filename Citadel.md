@@ -10,7 +10,7 @@ Storage | 2x144GB HDD
 RAID | RAID 1
 IPs | `***.***.220.31`
 GPU | None
-OS | CentOS 8
+OS | Rocky Linux 9
 
 # Usage
 
