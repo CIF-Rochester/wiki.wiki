@@ -17,10 +17,12 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * Member accessible storage server
 * [[Hal]]
     * cardreader computer, raspberry pi next to entrance of the lab
-* [[Normandy]]
-    * main VM server
 * [[Hosnian]]
     * member-accessible server
+* [[Normandy]]
+    * main VM server
+* [[Trantor]]
+    * print server
 
 ### VMs
 #### Hosted on [[Normandy]]
