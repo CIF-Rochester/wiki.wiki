@@ -13,6 +13,8 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * primary internal DNS server
 * [[Dantooine]]
     * primary public DNS server
+* [[Gosha]]
+    * Member accessible storage server
 * [[Hal]]
     * cardreader computer, raspberry pi next to entrance of the lab
 * [[Normandy]]
@@ -25,17 +27,16 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Crucible]]
     * fallback IPA server
     * fallback internal DNS server
-* [[Desktop1]]
-    * Windows VM to access proprietary licensed software
-    * Fulfills the same function as the Remote Viewer tool from IT for school accounts, but without resetting data upon logout
+* [[Dos5]]
+    * server autoupdater
+* [[Fire]]
+    * Anderson fire alarm tracker website
+* [[Immora]]
+    * discord bot
 * [[Omega]]
     * main CIF website
 * [[Taris]]
     * fallback public DNS server
-* [[Urdak]]
-    * discord bot
-* [[Malachorv]]
-    * game server
 
 ### Networking
 * [[Ben]]
