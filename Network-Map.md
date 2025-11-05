@@ -27,7 +27,6 @@ The main network switch in the server rack is a 1 Gbps switch owned by IT. The m
 IP | Device | Purpose
 --- | --- | ---
 4 | [[ben]] | router & DHCP
-9 | [[hal]] | card reader
 11 | [[black mesa]] | Backup/File server
 13 | [[hosnian]] | Member SSH-able Server
 24 | [[normandy]] | VM server
@@ -38,6 +37,7 @@ IP | Device | Purpose
 37 | [[trantor]] | printer/print server
 38 | [[fire]] | Anderson fire alarm server
 39 | [[dos5]] | Auto-updater
+134 | [[hal]] | card reader
 139 | [[vulcan]] | public lab Linux computer
 140 | [[risa]] | public lab computer for projector
 141 | [[romulus]] | public lab Windows computer
