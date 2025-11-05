@@ -53,6 +53,8 @@ Restart=on-failure
 [Install]
 WantedBy=multi-user.target
 ```
+
+In the event of an emergency, the GateKeeper directory also includes an ```emergency_unlock.py``` that temporarily unlocks the door when run.
 ### GateKeeper Configuration
 
 A modified version of the example config from the repo is stored in`~/GateKeeper/config.cfg`:
