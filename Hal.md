@@ -10,9 +10,9 @@ CPU | BCM2835 (4) @ 1.2GHz
 Cores/Threads | 2/4
 RAM | 906MiB
 Storage | 8GB MicroSD
-IPs | eth0:`***.***.220.9`
+IPs | eth0:`***.***.220.134`
 GPU | None
-OS | Ubuntu Server 20.04.6 aarch64
+OS | Ubuntu Server 22
 PSU Count | x1
 
 ### Electronics
