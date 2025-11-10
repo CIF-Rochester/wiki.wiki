@@ -26,4 +26,6 @@ Ben handles two different DHCP networks: the internal NATed network on `eth1` an
 
 # History
 
-The router was purchased in Fall 2019 and configured by Jack ('22) and Joshua Coppola ('22) to replace [[Frank]] and remove another 100 Mb bottleneck from the lab. Since its deployment, it has been largely forgettable -- a very good trait for a router. 
+The router was purchased in Fall 2019 and configured by Jack ('22) and Joshua Coppola ('22) to replace [[Frank]] and remove another 100 Mb bottleneck from the lab. Since its deployment, it has been largely forgettable -- a very good trait for a router.
+
+This was the case until November 2025 when server failure exposed CIF networking charm, resulting in an almost 4 hour search for Ben's physical location.  The router was eventually found **inside** the bottom of the back-right column of the server rack.
