@@ -23,6 +23,8 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * main VM server
 * [[Trantor]]
     * print server
+* [[Websharp]]
+    * DHCP server
 
 ### VMs
 #### Hosted on [[Normandy]]
