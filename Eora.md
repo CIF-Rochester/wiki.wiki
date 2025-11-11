@@ -1,4 +1,4 @@
-Eora is one of our linux lab machines.
+Eora was originally a lab machine, however it has been reassigned to main DNS server.
 
 ## Hardware
 Component | Specs
@@ -7,14 +7,11 @@ System | OptiPlex 9020 00
 CPU | Intel i5-4590
 Cores/Threads | 4/8
 RAM | 2x4GiB DDR3
-Storage | 120 GiB SSD
+Storage | 500gb HDD
 IPs | eno1: Dynamic
 GPU | Integrated
-OS | Ubuntu 22.04.1 LTS
+OS | Rocky Linux 9
 
 ## Installation
 
-- OS installer
-- Standard cifadmin account
-- [[Setting up an IPA Client]] for Ubuntu desktop
-  - Also followed steps for allowing snap applications to run
+See [Setting up a DNS Forwarder](https://github.com/CIF-Rochester/wiki/wiki/Setting-up-a-DNS-Forwarder)
