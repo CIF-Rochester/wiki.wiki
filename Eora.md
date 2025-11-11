@@ -15,3 +15,7 @@ OS | Rocky Linux 9
 ## Installation
 
 See [Setting up a DNS Forwarder](https://github.com/CIF-Rochester/wiki/wiki/Setting-up-a-DNS-Forwarder)
+
+## Issues
+
+One ongoing issue is IT's systems still refer to Eora as [Neuromancer](https://github.com/CIF-Rochester/wiki/wiki/Neuromancer). As far as we can tell, this is an issue on their end. The implications of this is that occasionally IT will ask about [Neuromancer](https://github.com/CIF-Rochester/wiki/wiki/Neuromancer), and they mean Eora.
