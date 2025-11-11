@@ -11,7 +11,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Citadel]]
     * primary IPA server - provides account authentication for network
     * primary internal DNS server
-* [[Dantooine]]
+* [[Eora]]
     * primary public DNS server
 * [[Gosha]]
     * Member accessible storage server
