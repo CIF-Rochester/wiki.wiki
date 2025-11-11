@@ -26,7 +26,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 
 ### VMs
 #### Hosted on [[Normandy]]
-* [[Crucible]]
+* [[Distress]]
     * fallback IPA server
     * fallback internal DNS server
 * [[Dos5]]
