@@ -1,6 +1,6 @@
 Websharp is presently our primary DHCP server for the lab.  It is an Apple Xserve G5 from 2005, and replaced [[Ben]] for this purpose in late 2025 after a series of cascading failures identified some... unique quirks about the CIF network.  
 
-Directly, Websharp is a combination of components from [[Web1]] and [[Webplusplus]] (Two servers were generated from this, Websharp and Web1/Webplusplus (which doesn't directly have a name)).  Some describe this as an "Unholy Union", but don't listen to them.  It's wonderful : )
+Directly, Websharp is a combination of components from [[Web1]] and [[Webplusplus]] (Two servers were generated from this, Websharp and Web1/Webplusplus (which doesn't directly have a name)).  Some describe this as an "Unholy Union", but (don't) listen to them.  It's wonderful : )
 
 # Hardware
 Component | Specs
