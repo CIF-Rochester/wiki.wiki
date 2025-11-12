@@ -1,4 +1,5 @@
 Distress is CIF's fallback IPA server. Should [[Citadel]] be unreachable, Crucible handles authentication and internal DNS requests. It is a VM hosted on [[Normandy]]
+
 Currently identifies itself as [[Crucible]]
 
 # Specifications
