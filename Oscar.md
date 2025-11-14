@@ -15,6 +15,6 @@ OS | MacOS Sequoia
 
 Special installation needed for OSes higher than MacOS 12 Monterey:
 If the Mac has OS X Mavericks, you should upgrade to MacOS Sierra from [this page](https://web.archive.org/web/20250907165837/https://support.apple.com/en-us/102662). Then upgrade to Monterey via the Mac App Store (shouldn't require an Apple ID). This is the highest a late 2013 Mac Pro can offically go.
-Follow the instructions at https://dortania.github.io/OpenCore-Legacy-Patcher/START.html in order to upgrade past that, but this will only go so far since this is an Intel-based mac.
+Follow the instructions [here](https://dortania.github.io/OpenCore-Legacy-Patcher/START.html) in order to upgrade past that, but this will only go so far since this is an Intel-based mac.
 
 Also of note is the LDAP authentication we were using seems(?) to be non-functional past MacOS Catalina, so we have been using local accounts instead.
