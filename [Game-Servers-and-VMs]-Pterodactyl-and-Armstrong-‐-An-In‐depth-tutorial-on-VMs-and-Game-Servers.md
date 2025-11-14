@@ -34,7 +34,7 @@ Once fedora server downloads and installs you'll be greeted with a setup menu.
 # Setting the hostname and Static IPs.
 First, [check out this page for information on CIF's IP management](https://github.com/CIF-Rochester/wiki/wiki/Static-IPs) don't run any commands yet, I'll tell you what to do here.
 
-Second, visit the [Network Map Page](https://github.com/CIF-Rochester/wiki/wiki/Network-Map) and select a static IP. Your IP should not already be used. As a reference armstrong's IP is "128.151.220.111", where 220 is the MZ and 111 is the unique identifier.
+Second, visit the [Network Map Page](https://github.com/CIF-Rochester/wiki/wiki/Network-Map) and select a static IP. Your IP should not already be used. As a reference armstrong's IP is "***.***.220.111", where 220 is the MZ and 111 is the unique identifier.
 
 ### Part 1: Citadel
 [Citadel](https://citadel.cif.rochester.edu/ipa/ui/#/e/user/search) manages CIF network architecture. You must follow these instructions to make your server able to use hostnames and static ips.
