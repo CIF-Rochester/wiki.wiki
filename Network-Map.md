@@ -45,6 +45,7 @@ IP | Device | Purpose
 143 | [[illuminate]] | public lab Mint computer
 144 | [[sangheili]] | public lab Ubuntu computer
 145 | [[terminator]] | public lab terminal Ubuntu computer
+146 | [[oscar]] | public lab Mac
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
 250 | gateway | -
