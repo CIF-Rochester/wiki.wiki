@@ -9,7 +9,7 @@ Cores | 8
 RAM | 32GB
 Main Storage | 250GB SSD
 GPU | AMD FirePro D700
-OS | MacOS Monterey
+OS | MacOS Sequoia
 
 ## Installation
 
