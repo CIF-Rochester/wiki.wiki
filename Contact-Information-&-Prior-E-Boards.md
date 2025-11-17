@@ -26,7 +26,7 @@ Should you need to contact a member of the current Executive Board, you can reac
 
 **Junior Tech Director**: Rory Brennan-Jones ('26) (Spring) & Ehren Collins ('27) (Fall)
 
-**Marketing Director**: Saul Cardona ('27) (Fall
+**Marketing Director**: Saul Cardona ('27) (Fall)
 
 
 ### 2023 Fall
