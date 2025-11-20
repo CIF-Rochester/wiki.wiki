@@ -1,0 +1,17 @@
+Tau is part of the ECM haul from fall 2025. It is one of 2 of the same model, the other being [[Protoss]].
+
+## Hardware
+Component | Specs
+--- | ---
+System | Alienware Aurora R8
+CPU | Intel i5-9600k @5.2GHz
+Cores/Threads | 10/20
+RAM | 32GB
+Main Storage | 500GB Toshiba nvme SSD
+GPU | Nvidia GTX 1080ti
+OS | Kubuntu 24 LTS
+
+## Installation
+
+- OS installer
+- Standard cifadmin account
