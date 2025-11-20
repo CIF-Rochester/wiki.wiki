@@ -32,20 +32,19 @@ IP | Device | Purpose
 24 | [[normandy]] | VM server
 30 | [[crucible]] | IPA fallback server
 31 | [[citadel]] | IPA primary server
-32 | [[gosha]] | Member accessible Storage Server
 34 | [[immora]] | discord bot
 37 | [[trantor]] | printer/print server
 38 | [[fire]] | Anderson fire alarm server
 39 | [[dos5]] | Auto-updater
 134 | [[hal]] | card reader
-139 | [[vulcan]] | public lab Linux computer
 140 | [[risa]] | public lab computer for projector
 141 | [[romulus]] | public lab Windows computer
 142 | [[remus]] | public lab Windows computer
-143 | [[illuminate]] | public lab Mint computer
-144 | [[sangheili]] | public lab Ubuntu computer
+143 | [[tau]] | public lab linux computer
+144 | [[sangheili]] | public lab linuxcomputer
 145 | [[terminator]] | public lab terminal Ubuntu computer
 146 | [[oscar]] | public lab Mac
+147 | [[protoss]] | public lab linux computer
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
 250 | gateway | -
