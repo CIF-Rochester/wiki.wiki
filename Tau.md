@@ -5,7 +5,7 @@ Component | Specs
 --- | ---
 System | Alienware Aurora R8
 CPU | Intel i5-9600k @5.2GHz
-Cores/Threads | 10/20
+Cores/Threads | 6/6
 RAM | 32GB
 Main Storage | 500GB Toshiba nvme SSD
 GPU | Nvidia GTX 1080ti
