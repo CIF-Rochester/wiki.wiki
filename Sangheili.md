@@ -10,7 +10,7 @@ CPU | Intel i7-6950X @4GHz
 Cores/Threads | 10/20
 RAM | 32GB
 Main Storage | 500GB Toshiba nvme SSD
-Secondary Storage | 2TB Toshiba HDD
+Secondary Storage | 1TB WD HDD
 GPU | Nvidia GTX 1080ti
 OS | Kubuntu 24 LTS
 
