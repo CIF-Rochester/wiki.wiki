@@ -12,9 +12,9 @@ If you have any issues or have ideas for improving the lab, please either talk t
 - [[Genesis]]
 
 ### Linux Computers
-- [[Illuminate]]
 - [[Sangheili]]
-- [[Vulcan]]
+- [[Tau]]
+- [[Protoss]]
 - [[Risa]]
 - [[Terminator]]
 
