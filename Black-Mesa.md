@@ -46,7 +46,7 @@ To start doing backups for a new server called `<servername>`, follow these step
 3. Add the following to the crontab file (using `crontab -e` as root) on the server to back up. If more folders specific to the server need to be backed up, add them after `/opt` in the command.
 
 ```crontab
-0 3 * * 5 rsync -av --exclude='/var/log' /etc /home /root /var /usr/local/bin /usr/local/sbin /srv /opt rsync://blackmesa.cif.rochester.edu/backup_<servername>
+0 3 * * 5 rsync -av / rsync://blackmesa.cif.rochester.edu/backup_<servername>
 ```
 
 ### Backup Snapshots
