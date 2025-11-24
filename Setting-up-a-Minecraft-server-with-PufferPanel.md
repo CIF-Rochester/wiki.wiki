@@ -70,6 +70,9 @@ Finally, the PufferPanel host receives the request and connects the user to the 
 
 A diagram has been attached for your convenience.
 
+<img width="1066" height="600" alt="Ceurnmsms" src="https://github.com/user-attachments/assets/d7f582cd-b574-4445-9040-39e2443f20ad" />
+
+
 ## Setting Up HTTP
 httpd setup is relatively easy to setup.  Simply go to ```/etc/httpd/conf/httpd.conf``` and change "Listen 80" to "Listen localhost:80". This allows httpd to share port 80 by only listening to request from itself which it receives from sslh.  Note that localhost MUST be used.  Despite them being the same, using 127.0.0.1:80 breaks everything.
 
