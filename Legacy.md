@@ -63,6 +63,8 @@ All of the information here pertains to servers or services that are no longer i
 * [[Naming Scheme]]
 * [[Networking]]
 * [[Projector Loaning]]
+* [Setting up a CIF VM with a Pterodactyl Game Server](https://github.com/CIF-Rochester/wiki/wiki/%5BGame-Servers-and-VMs%5D-Pterodactyl-and-Armstrong-%E2%80%90-An-In%E2%80%90depth-tutorial-on-VMs-and-Game-Servers)
 * [[Updating SSL Certificates]]
 * [[Using the FOG Image Server]]
 * [[Using WebAuth]]
+
