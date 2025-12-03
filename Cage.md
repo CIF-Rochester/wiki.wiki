@@ -15,10 +15,12 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * primary public DNS server
 * [[Gosha]]
     * Member accessible storage server
-* [[Hal]]
-    * cardreader computer, raspberry pi next to entrance of the lab
-* [[Hosnian]]
+* [[Gandalf]]
+    * cardreader computer, Optiplex next to entrance of the lab
+* [[Q]]
     * member-accessible server
+* [[Hosnian]]
+    * Minecraft server service
 * [[Normandy]]
     * main VM server
 * [[Trantor]]
@@ -41,7 +43,10 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * main CIF website
 * [[Taris]]
     * fallback public DNS server
+### Other
 
+* [[The Collective]]
+    * monitor all-in-ones
 ### Networking
 * [[Ben]]
 * [[Fake Ben]]
