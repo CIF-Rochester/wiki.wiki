@@ -17,12 +17,12 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * Member accessible storage server
 * [[Gandalf]]
     * cardreader computer, Optiplex next to entrance of the lab
-* [[Q]]
-    * member-accessible server
 * [[Hosnian]]
     * Minecraft server service
 * [[Normandy]]
     * main VM server
+* [[Roundtable]]
+    * public university accessible server
 * [[Trantor]]
     * print server
 * [[Websharp]]
