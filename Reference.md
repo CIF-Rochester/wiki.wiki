@@ -8,4 +8,6 @@ All reference documentation not specific to one machine can be found here.
 * [[Website Management]]
 * [Mailing List Management](Managing-the-Mailing-List)
 * [[Windows LDAP Authentication]]
+* [[Setting up a new Lab Computer]]
+* [[Setting up a new Server]]
 * [[Setting up a Minecraft server with PufferPanel]]
