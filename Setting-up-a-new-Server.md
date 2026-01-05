@@ -24,3 +24,58 @@ If the server also requires automount, NFS automount can be set up with ```sudo 
 A server may have up to two different agents: one for IT and security vulnerability management, and one for CIF's one server monitoring system.
 ## Spscanner
 IT's agent works by adding a new user named "spscanner," giving it a specific SSH key, providing IT a backdoor into CIF servers.  This should be done for all servers.
+
+### Configuring home_local (Kerberized servers only)
+You need to edit the auto.master file on debian to overide what freeIPA is telling it to do, to run a script first.  ```nano /etc/auto.master```
+Add the following line above the uncommented lines:
+```
+/home  program:/etc/auto.home.program
+```
+
+Create ```/etc/auto.home.program```, a script which determines if a user is an IPA user of a local one by scanning the /etc/passwd file.  Is this elegant, no.  Does it work, yes.
+
+```
+#!/bin/sh
+
+USER="$1"
+ENTRY=$(getent passwd "$USER")
+[ -z "$ENTRY" ] && exit 0
+if grep -q "^$USER:" /etc/passwd; then
+    exit 0
+fi
+echo "-fstype=nfs4,sec=krb5p,rw,soft,intr lal.cif.rochester.edu:/mnt/nfs_share/$USER"
+```
+
+Change permissions
+```
+sudo chmod 755 /etc/autofs/auto.home.program
+```
+Restart autofs
+```
+sudo systemctl restart autofs
+```
+Create a new /home_local directory
+```
+mkdir /home_local
+```
+#Create a new directory in there for each of your users, where <USER> is your user.  You have to do this for EACH local user, cifadmin, spscanner, should be the only ones.  If the spscanner user doesn't exist yet, create it with ```sudo adduser spscanner```
+```
+mkdir /home_local/<USER>
+```
+You should also probably change ownership and whatnot, but these are by default 777d, so it's fine-ish.  CIF <3 Data Security and all that jazz.
+
+Change your LOCAL user's home directory to the new /home_local/<USER> directory you just created.
+```
+sudo usermod -d /home_local/<USER> <USER>
+```
+As a note, when you do this, you cannot be ssh'd (Or logged in) as the user you are changing the directory for.  You also may need to kill some processes with the kill command.  Make sure to investigate what these are before killing them with systemctl status PID, if it prompts you with a PID as the reason why usermod can't run.
+
+### Adding the spscanner agent
+If the spscanner does not exist yet, create it with ```sudo adduser spscanner```.
+
+For the rest of this tutorial, I will assume the spscanner's home directory is ```/home/spscanner```.  Note that if you followed the steps above, the home directory will actually be ```/home_local/spscanner```
+
+Create ```/home/spscanner/.ssh``` if it doesn't already exist with ```sudo mkdir /home/spscanner/.ssh```
+
+
+
