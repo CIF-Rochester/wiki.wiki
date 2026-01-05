@@ -38,7 +38,7 @@ IP | Device | Purpose
 37 | [[trantor]] | printer/print server
 38 | [[fire]] | Anderson fire alarm server
 39 | [[dos5]] | Auto-updater
-134 | [[hal]] | card reader
+134 | [[gandalf]] | card reader
 141 | [[romulus]] | public lab Windows computer
 142 | [[remus]] | public lab Windows computer
 143 | [[tau]] | public lab linux computer
