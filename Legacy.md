@@ -22,6 +22,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[Gasleak]]
 * [[Gentoo]]
 * [[Grimreaper]] (S 2020)
+* [[hal]] (F 2025)
 * [[Hedrons]]
 * [[Heptagontable]]
 * [[Hexagontable]]
