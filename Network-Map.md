@@ -55,7 +55,7 @@ IP | Device | Purpose
 IP | Device | Purpose
 --- | --- | ---
 65 | gateway | -
-66 | [[dantooine]] | DNS primary
+66 | [[eora]] | DNS primary
 67 | [[talos]] | DNS fallback
 68 | [[omega]] | website
 70 | [[normandy]] | 2nd link to Normandy, for DMZ VMs
