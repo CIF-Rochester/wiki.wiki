@@ -26,18 +26,19 @@ The main network switch in the server rack is a 1 Gbps switch owned by IT. The m
 
 IP | Device | Purpose
 --- | --- | ---
-4 | [[ben]] | router & DHCP
+3 | [[roundtable]] | publically accessible server
+5 | [[websharp]] | DHCP
 11 | [[black mesa]] | Backup/File server
-13 | [[hosnian]] | Member SSH-able Server
+13 | [[hosnian]] | Minecraft hosting server
 24 | [[normandy]] | VM server
 30 | [[crucible]] | IPA fallback server
 31 | [[citadel]] | IPA primary server
+32 | [[lal]] | NFS storage server
 34 | [[immora]] | discord bot
 37 | [[trantor]] | printer/print server
 38 | [[fire]] | Anderson fire alarm server
 39 | [[dos5]] | Auto-updater
 134 | [[hal]] | card reader
-140 | [[risa]] | public lab computer for projector
 141 | [[romulus]] | public lab Windows computer
 142 | [[remus]] | public lab Windows computer
 143 | [[tau]] | public lab linux computer
@@ -55,6 +56,6 @@ IP | Device | Purpose
 --- | --- | ---
 65 | gateway | -
 66 | [[dantooine]] | DNS primary
-67 | [[taris]] | DNS fallback
+67 | [[talos]] | DNS fallback
 68 | [[omega]] | website
 70 | [[normandy]] | 2nd link to Normandy, for DMZ VMs
