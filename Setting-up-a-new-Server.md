@@ -20,12 +20,10 @@ sudo ipa-client-install --mkhomedir
 ```
 
 If the server also requires automount, NFS automount can be set up with ```sudo ipa-client-automount``` and editing ```/etc/nsswitch.conf``` to include ```automount:  files sss```
-# Agents
-A server may have up to two different agents: one for IT and security vulnerability management, and one for CIF's one server monitoring system.
-## Spscanner
-IT's agent works by adding a new user named "spscanner," giving it a specific SSH key, providing IT a backdoor into CIF servers.  This should be done for all servers.
+# IT Authentification
+IT's authentification works by adding a new user named "spscanner," giving it a specific SSH key, providing IT a backdoor into CIF servers.  This should be done for all servers.
 
-### Configuring home_local (Kerberized servers only)
+## Configuring home_local (Kerberized servers only)
 You need to edit the auto.master file on debian to overide what freeIPA is telling it to do, to run a script first.  ```nano /etc/auto.master```
 Add the following line above the uncommented lines:
 ```
@@ -70,12 +68,30 @@ sudo usermod -d /home_local/<USER> <USER>
 ```
 As a note, when you do this, you cannot be ssh'd (Or logged in) as the user you are changing the directory for.  You also may need to kill some processes with the kill command.  Make sure to investigate what these are before killing them with systemctl status PID, if it prompts you with a PID as the reason why usermod can't run.
 
-### Adding the spscanner agent
+## Setting up spscanner
 If the spscanner does not exist yet, create it with ```sudo adduser spscanner```.
 
 For the rest of this tutorial, I will assume the spscanner's home directory is ```/home/spscanner```.  Note that if you followed the steps above, the home directory will actually be ```/home_local/spscanner```
 
 Create ```/home/spscanner/.ssh``` if it doesn't already exist with ```sudo mkdir /home/spscanner/.ssh```
 
+Create ```/home/spscanner/.ssh/authorized_keys```.  This file should contain a singular line: an SSH key.  I recommend pulling this key from another server or emailing IT for help.
+
+Edit ```/etc/ssh/sshd_config``` and modify the AuthorizedKeysFile line to be as follows:
+```
+AuthorizedKeysFile      %h/.ssh/authorized_keys
+```
+
+Give ownership and permissions:
+```
+sudo chown -R spscanner:spscanner /home/spscanner/.ssh/
+sudo chmod 700 /home/spscanner/.ssh/
+sudo chmod 600 /home/spscanner/.ssh/authorized_keys
+```
+
+Finally, restart SSH
+```
+sudo systemctl restart sshd
+```
 
 
