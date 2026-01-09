@@ -94,4 +94,67 @@ Finally, restart SSH
 sudo systemctl restart sshd
 ```
 
+# CIF Agent
+In order to monitor CPU, memory, and disk usage of our servers, CIF uses small agents that sent packets from their host machines to a server monitor web portal at status.cif.rochester.edu.  Installing the agents is quite simple.
+
+Create a home directory for the agent.  Typically, it is located at ```/metrics-agent```.  However, for RHEL based systems, SELinux prevents executables from being run in ```/```.  For RHEL operating systems such as CentOS and Rocky, the agent's directory is ```/opt/metrics-agent```.  The rest of this tutorial will assume the home directory is ```/metrics-agent```
+
+Add the agent.  While you can technically clone the agent from github, the code is so short and straightforward that I find it easier to simply copy the code into a new file.  ```sudo nano /metrics-agent/metrics_agent.py```
+```
+import time
+import socket
+import requests
+import psutil
+
+SERVER = "http://status.cif.rochester.edu:5000/ingest"
+HOSTNAME = socket.gethostname()
+
+while True:
+    payload = {
+        "name": HOSTNAME,
+        "cpu": psutil.cpu_percent(interval=1),
+        "mem": psutil.virtual_memory().percent,
+        "disk": psutil.disk_usage(__file__).percent,
+        "status": "Active"
+    }
+    try:
+        requests.post(SERVER, json=payload, timeout=2)
+    except Exception:
+        pass  # server down, ignore
+
+    time.sleep(1)
+```
+
+Configure the virtual environment.  You may need to install the python pip and/or virtual environment packages.
+```
+cd /metrics-agent
+python3 -m venv .venv
+source .venv/bin/activate
+pip install psutil requests
+```
+
+Setup the metrics-agent service.  ```sudo nano /etc/systemd/system/metrics-agent.service```
+```
+[Unit]
+Description=Server Metrics Agent
+After=multi-user.target
+
+[Service]
+User=root
+WorkingDirectory=/metrics-agent
+ExecStart=sudo /metrics-agent/.venv/bin/python3 /metrics-agent/metrics_agent.py
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+```
+Ensure that the WorkingDirectory and ExecStart lines match the location of the script and virtual environment
+
+Finally,
+```
+sudo systemctl enable metrics-agent
+sudo systemctl start metrics-agent
+```
+
+The server is now sending information to the CIF status page.  If status.cif.rochester.edu does not display your new server, either wait until midnight when it restarts and pulls the latest information from DNS or manually restart it with ```sudo systemctl restart server-monitor``` on the proper server
 
