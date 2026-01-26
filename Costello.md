@@ -20,7 +20,7 @@ OS | Debian 13.
 Follow the guide laid out in [[Setting Up a DNS Secondary (Slave)]].  
 Costello pulls its DNS data from [[Abbott]].  
 
-##Known Issues
+## Known Issues
 
 On January 26th, 2026, Costello had a rather strange issue, which was determined to be some faulty RAM.  The faulty RAM was destroyed and replaced, courtesy of CIF's Stash.  
   
