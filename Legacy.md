@@ -19,6 +19,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[El adrel]] (F 2025)
 * [[Eora]]
 * [[Exdeath]] (S 2020)
+* [[Fire]] (S 2026)
 * [[Frank]] (S 2020)
 * [[Gasleak]]
 * [[Gentoo]]
@@ -32,6 +33,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[HP P4014]] (F 2019)
 * [[HP P4015]] (S 2022)
 * [[Infra3]]
+* [[Immora]] (S 2026)
 * [[Kefka]]
 * [[Labmaster]] (S 2020)
 * [[Labmistress]] (S 2020)
@@ -50,6 +52,8 @@ All of the information here pertains to servers or services that are no longer i
 * [[risa]]
 * [[Skynet]]
 * [[Sunstorm]] (S 2020)
+* [[Talos]] (S 2026)
+* [[Taris]] (F 2025)
 * [[Unio]]
 * [[Web1]] (S 2020)
 * [[Web2]]
