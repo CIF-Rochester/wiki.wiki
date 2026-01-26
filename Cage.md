@@ -27,6 +27,16 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * print server
 * [[Websharp]]
     * DHCP server
+* [[Distress]]
+    * Backup IPA
+* [[Malignity]]
+    * Misc Python Scripts
+* [[Abbott]]
+    * Primary External DNS
+* [[Costello]]
+    * Fallback External DNS
+* [[Lal]]
+    * NFS server
 
 ### VMs
 #### Hosted on [[Normandy]]
@@ -43,6 +53,38 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * main CIF website
 * [[Taris]]
     * fallback public DNS server
+
+### Roundtable
+* [[Guinevere]]
+    * Login Node
+* [[Arthur]]
+    * CPU node Controller
+* [[Lancelot]]
+    * CPU worker node
+* [[Pellinore]]
+    * CPU worker node
+* [[Galahad]]
+    * CPU worker node
+* [[Palamedes]]
+    * CPU worker node
+* [[Lamorak]]
+    * CPU worker node
+* [[Dagonet]]
+    * CPU worker node
+* [[Agravain]]
+    * CPU worker node
+* [[Bors]]
+    * CPU worker node
+* [[Gawain]]
+    * CPU worker node
+* [[Kay]]
+    * CPU worker node
+* [[Tristan]]
+    * CPU worker node
+* [[Merlin]]
+    * GPU node
+
+
 ### Other
 
 * [[The Collective]]
