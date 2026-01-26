@@ -1,4 +1,4 @@
-Talos was CIF's Fallback (Secondary) Public DNS server.  It was a very short lived, and was only on for about 2-3 months between the end of 2025 and 2026.  It was discovered sometime in early 2026 that all DNS queries to it had been failing due to firewalld blocking any and all DNS requests (namely 2 days before being taken offline).  It was fully taken offline on January 26nd, 2026, and replaced by [[costello]]
+Talos was CIF's Fallback (Secondary) Public DNS server.  It was a very short lived, and was only on for about 2-3 months between the end of 2025 and 2026.  It was discovered sometime in early 2026 that all DNS queries to it had been failing due to firewalld blocking any and all DNS requests (namely 2 days before being taken offline).  It was fully taken offline on January 25nd, 2026, and replaced by [[costello]]
 
 ## Hardware
 Component | Specs
