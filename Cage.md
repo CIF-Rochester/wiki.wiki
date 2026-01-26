@@ -6,11 +6,17 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 
 ## Devices
 ### Servers
+* [[Abbott]]
+    * Primary External DNS
 * [[Black Mesa]]
     * storage server
 * [[Citadel]]
     * primary IPA server - provides account authentication for network
     * primary internal DNS server
+* [[Costello]]
+    * Fallback External DNS
+* [[Distress]]
+    * Backup IPA
 * [[Eora]]
     * primary public DNS server
 * [[Gosha]]
@@ -19,6 +25,10 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * cardreader computer, Optiplex next to entrance of the lab
 * [[Hosnian]]
     * Minecraft server service
+* [[Lal]]
+    * NFS server
+* [[Malignity]]
+    * Misc Python Scripts
 * [[Normandy]]
     * main VM server
 * [[Roundtable]]
@@ -27,16 +37,9 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * print server
 * [[Websharp]]
     * DHCP server
-* [[Distress]]
-    * Backup IPA
-* [[Malignity]]
-    * Misc Python Scripts
-* [[Abbott]]
-    * Primary External DNS
-* [[Costello]]
-    * Fallback External DNS
-* [[Lal]]
-    * NFS server
+
+
+
 
 ### VMs
 #### Hosted on [[Normandy]]
