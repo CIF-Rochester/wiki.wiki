@@ -8,7 +8,7 @@ CPU | Intel i5-4590
 Cores/Threads | 4/8
 RAM | 2x4GiB DDR3
 Storage | 500gb HDD
-IPs | ***.***.167.66
+IPs | ```###.###.167.66```
 GPU | Integrated
 OS | Rocky Linux 9
 
