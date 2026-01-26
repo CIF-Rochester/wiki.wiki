@@ -14,3 +14,8 @@ Storage | 160gb HDD
 IPs | ```###.###.167.66```
 GPU | Integrated
 OS | Debian 13.  
+
+## Install
+
+Follow the guide laid out in [[Setting Up a DNS Secondary (Slave)]].  
+Abbott allows it's BIND data to be pulled from by [[Costello]].  
