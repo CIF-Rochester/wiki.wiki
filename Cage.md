@@ -16,7 +16,8 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Costello]]
     * Fallback External DNS
 * [[Distress]]
-    * Backup IPA
+    * Fallback IPA server
+    * Fallback Internal DNS Server.  
 * [[Eora]]
     * primary public DNS server
 * [[Gosha]]
@@ -45,19 +46,10 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 
 ### VMs
 #### Hosted on [[Normandy]]
-* [[Distress]]
-    * fallback IPA server
-    * fallback internal DNS server
 * [[Dos5]]
     * server autoupdater
-* [[Fire]]
-    * Anderson fire alarm tracker website
-* [[Immora]]
-    * discord bot
 * [[Omega]]
     * main CIF website
-* [[Taris]]
-    * fallback public DNS server
 
 ### Roundtable
 * [[Guinevere]]
