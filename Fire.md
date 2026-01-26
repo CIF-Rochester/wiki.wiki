@@ -10,6 +10,6 @@ Cores/Threads | 1/2
 RAM | 4 GB
 Storage | 20 GB
 RAID | N/A
-IPs | `***.***.220.39`
+IPs | `***.***.220.38`
 GPU | None
 OS | Ubuntu Server 24
