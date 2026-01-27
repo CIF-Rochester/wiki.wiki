@@ -17,15 +17,15 @@ GPU | 0b:00.0 Matrox Electronics Systems Ltd. G200eR2
 OS | Ubuntu Server 20.04
 PSU Count | x2
 
-## For Pufferpanel
+# For Pufferpanel
 See, [Setting up a Minecraft server with PufferPanel](https://github.com/CIF-Rochester/wiki/wiki/Setting-up-a-Minecraft-server-with-PufferPanel).  
 
 
 
-## Oooooo Disclaimer!
+# Oooooo Disclaimer!
 Anything below this line is considered outdated information, and is only included here for reference.  If you would like to see how to set up a server, please view the appropriate pages.  
 
-# Member Web-Hosting
+## Member Web-Hosting
 
 Members are allowed to host a web server on Hosnian. Currently, we only allow short-term projects to be hosted on Hosnian (for example, an assignment for a class). If the member wants longer term hosting, it should be hosted on [[Normandy]] or any other dedicated VM server.
 
