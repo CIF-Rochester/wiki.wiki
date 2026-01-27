@@ -18,3 +18,5 @@ OS | Kubuntu 24 LTS
 
 - OS installer
 - Standard cifadmin account
+
+See, [Setting up a new Server](https://github.com/CIF-Rochester/wiki/wiki/Setting-up-a-new-Server)
