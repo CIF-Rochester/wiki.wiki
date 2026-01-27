@@ -47,6 +47,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[Planescape]] (F 2025)
 * [[Plunger]] (S 2020)
 * [[Puppet Master]]
+* [[Q]] (S 2026)
 * [[Ragnarok]]
 * [[Redmine]]
 * [[risa]]
@@ -54,6 +55,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[Sunstorm]] (S 2020)
 * [[Talos]] (S 2026)
 * [[Taris]] (F 2025)
+* [[Terminator]] (S 2026)
 * [[Unio]]
 * [[Web1]] (S 2020)
 * [[Web2]]
