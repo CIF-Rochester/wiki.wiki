@@ -6,4 +6,4 @@ As far as we know, there has been some form of A/C unit in its spot on the wall 
 
 After the previous A/C unit was replaced, the 220-volt outlet remained despite the new A/C using 110 volts. Because of this, the new A/C was plugged in using a power strip up until April of 2019 when Facilities replaced the 220-volt outlet with the correct one. When the A/C was plugged in using a power strip, it was liable to trip the breaker on the power strip and shut off. 
 
-At some point, the A/C unit broke down and would start smoking within seconds of being turned on.  In late October of 2025, the A/C unit was finally replaced by facilities.
+At some point, the A/C unit broke down and would start smoking within seconds of being turned on.  In late October of 2025, the A/C unit was finally replaced by facilities.  In Winter of 2026, it was discovered that the installation led to some drafts in the CIF lab, especially during the winter storm of January, 2026.  If it gets too cold in the CIF lab, there is a heater, which is turned on via the 60 amp breaker located in the study space/hallway.  
