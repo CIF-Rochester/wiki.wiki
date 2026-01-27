@@ -1,4 +1,5 @@
 Risa is a combined computer and monitor. "Donation" from IT in Early Spring Semester 2024.
+It was decommissioned from it's usage as a projection computer sometime in early fall of 2025.  Eventually, it was turned into a monitor for lab computers.  For this purpose, see [[the collective]].  
 
 ## Hardware
 Component | Specs
