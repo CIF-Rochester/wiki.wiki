@@ -1,4 +1,7 @@
-Hosnian is our server open to members to run programs on (similar to CSUG's cycle machines). It was donated to CIF in 2019, probably.
+Hosnian is presently the server in which CIF runs multiplayer games on.  As of present CIF operates a service to run Minecraft servers for Student Organizations at the University of Rochester.  As such, Hosnian's primary purpose in life is to run Minecraft servers, which are managed via a program called Pufferpanel.  Hosnian started doing this task in Fall of 2025.   
+
+At one point in time, Hosnian was CIF's Publically Accessible Linux Server, which has been described as being "Similar to CSUG's Cycle Machines).  [[Q]] replaced it for this purpose in Fall 2025, which was in turn replaced by [[Roundtable]] in Spring 2026.  It's origins are unknown, but it is thought to have been donated in 2019.  
+
 
 # Hardware
 Component | Specs
@@ -13,6 +16,14 @@ IPs | eno1: `***.***.220.13`
 GPU | 0b:00.0 Matrox Electronics Systems Ltd. G200eR2
 OS | Ubuntu Server 20.04
 PSU Count | x2
+
+## For Pufferpanel
+See, [Setting up a Minecraft server with PufferPanel](https://github.com/CIF-Rochester/wiki/wiki/Setting-up-a-Minecraft-server-with-PufferPanel).  
+
+
+
+## Oooooo Disclaimer!
+Anything below this line is considered outdated information, and is only included here for reference.  If you would like to see how to set up a server, please view the appropriate pages.  
 
 # Member Web-Hosting
 
