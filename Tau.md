@@ -15,3 +15,5 @@ OS | Kubuntu 24 LTS
 
 - OS installer
 - Standard cifadmin account
+
+See, [Setting up a new Lab Computer](https://github.com/CIF-Rochester/wiki/wiki/Setting-up-a-new-Lab-Computer)
