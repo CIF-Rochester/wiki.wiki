@@ -1,4 +1,4 @@
-Q was briefly our publically accessible Linux Server.  [[Roundtable]] has replaced it for this purpose.  
+Q was briefly our publically accessible Linux Server.  [[Roundtable]] has replaced it for this purpose.  It was returned to being a lab computer in January 2026, and was renamed to [[Illuminate]], its name prior to being a Server.  
 
 Q was named after the Star Trek character "Q", though this information is not known to all.  It's funnier that way.  
 
