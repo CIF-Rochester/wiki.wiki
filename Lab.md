@@ -15,12 +15,12 @@ If you have any issues or have ideas for improving the lab, please either talk t
 - [[Sangheili]]
 - [[Tau]]
 - [[Protoss]]
-- [[Risa]]
-- [[Terminator]]
+- [[Illuminate]]
 
 ### Printers/Scanners
 - [Brother HL-L328OCDW](https://github.com/CIF-Rochester/wiki/wiki/Brother-HL‐L328OCDW)
 - [HP Officejet Pro 8610 SCANNER ONLY](https://github.com/CIF-Rochester/wiki/wiki/HP-Officejet-Pro-8610)
+- [[Brother HL 2040]]
 
 ### Virtual Reality
 - [Virtual Reality](https://github.com/CIF-Rochester/wiki/wiki/Virtual-Reality)
