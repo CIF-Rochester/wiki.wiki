@@ -14,7 +14,7 @@ RAM | 16GB
 Main Storage | 500GB Toshiba nvme SSD
 Secondary Storage | 2TB Toshiba HDD
 GPU | Nvidia GTX 1080ti
-OS | Linux Mint 22
+OS | Kubuntu 24.04 LTS
 
 ## Installation
 
