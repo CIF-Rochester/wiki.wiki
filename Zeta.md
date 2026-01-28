@@ -14,6 +14,34 @@ IPs | ```###.###.220.40```
 GPU | Integrated
 OS | Debian 13.  
 
+# Usage and day-to-day operation. 
+The hope is very much to make Zeta as easy to administer as possible, and, hopefully, not need too many interventions on the OS side of things, outside of the regular update, which is handled by [Dos5], our autoupdater.  Please make sure the website works somewhat regularly.  
+
+## Adding Minutes to the website. 
+The way minutes were imported to [[Omega]], and thereby stored on it, was deemed to be unsatisfactory, if just for the reason of exporting the documents for the purpose of record keeping.  Only the Minutes from 2009 - 2018 were stored in a fashion that could be automatically extracted through scripts, whilst the rest had to be manually turned into HTML files via inspecting the page source of various pages on [[Omega]]. 
+
+So, a new method for uploading Minutes was devised for Zeta!  This is located at https://cif.rochester.edu/minutes .  This system works by reading the file structure of a specific directory (including its sub-directories), so as to contain the documents contained inside.  It's pretty nifty, and all you need to do to extend onto it is add new folders and files!  It accepts html files and pdf documents, both of which can be displayed in all modern web browsers.  
+Presently, this directory's structure can be seen as following the template listed below: 
+'''
+Type of Meeting --> Year --> Semester --> File with date as the name.  
+'''
+
+## Certs
+https://cif.rochester.edu , Our main website, is basically the only one to which we get certificates for at this point in time.  Much has changed in the way of how we acquire certificates since when [[Omega]] or [[Web1]] was set up, so the information contained in [[Updating SSL Certificates]] can be considered obsolete.  As far as I'm aware, the recommended method for acquiring new certificates is for us to acquire them via Let's Encrypt's Certbot.  
+If you have to update the main website's certs, run the following command: 
+```
+sudo certbot renew --force-renew -d cif.rochester.edu -v
+```
+
+As mentioned with [[Omega]], you can run the following command to see when your cert will expire.  
+```
+openssl x509 -enddate -noout -in /etc/letsencrypt/live/cif.rochester.edu/cert.pem
+```
+
+
+# Migration
+A lot of information was ported to Zeta from [[Omega]], Which in turn was port of [[Web1]].  In addition to this, the entirety of the wordpress instance was moved from Ubuntu 24.04 lts to Debian 13 Trixie.  Much of the below information concerns this transfer.  Should you ever have to complete this again, I am sorry.  
+
 ## Before we start...
 For the sake of argument, I will presume that you are transferring from an Ubuntu server to a Debian Server.  Things are mostly the same across these releases, but weird small things have been known to vary.  If you are transferring to or from another release, be weary of versions!  It should be possible to transfer between things, but Apache can look VERY different dependent on the Linux Distro.  
 
@@ -125,12 +153,15 @@ Listen 80
 If you want to enable SSL, you will need to also declare that Apache needs to listen to port 443.  
 
 
-## Deploying Zeta as the main web server. 
+# Deploying Zeta as the main web server. 
 From my understanding, wordpress is very dependent on the original internal name of the computer.  (We made this mistake one night when we were testing it).  You can change this by way of SQL, or (I think) by way of the `wp-config.php` file.  by pasting the following into that file, somewhere by the define statements.  
 ```
 define('WP_HOME',    'http://zeta.cif.rochester.edu');
 define('WP_SITEURL','http://zeta.cif.rochester.edu');
 ```
+Additionally, there are some permalinks that depend on the previous name.  If you edit the PHP file, or SQL database, you should be able to get into the WebUI to change these with the click of a button.  If this is not possible, WP-CLI is a helpful resource.  
+
+
 
 There are some other weird shenanigans here and there.  This entire page was written from memory, so I'm sorry if things are a bit shaky.  If you need any support, it is a very well-documented thing.  CIF has done it at least once before with the switch from [[Web1]] to [[Omega]], but unfortunately that information was lost to time.  
 
