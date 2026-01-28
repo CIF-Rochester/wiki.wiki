@@ -15,7 +15,7 @@ GPU | Integrated
 OS | Debian 13.  
 
 # Usage and day-to-day operation. 
-The hope is very much to make Zeta as easy to administer as possible, and, hopefully, not need too many interventions on the OS side of things, outside of the regular update, which is handled by [Dos5], our autoupdater.  Please make sure the website works somewhat regularly.  
+The hope is very much to make Zeta as easy to administer as possible, and, hopefully, not need too many interventions on the OS side of things, outside of the regular update, which is handled by [[Dos5]], our autoupdater.  Please make sure the website works somewhat regularly.  Pretty much all public facing updates to the website are done via wordpress, which is exceedingly well documented.   
 
 ## Adding Minutes to the website. 
 The way minutes were imported to [[Omega]], and thereby stored on it, was deemed to be unsatisfactory, if just for the reason of exporting the documents for the purpose of record keeping.  Only the Minutes from 2009 - 2018 were stored in a fashion that could be automatically extracted through scripts, whilst the rest had to be manually turned into HTML files via inspecting the page source of various pages on [[Omega]]. 
