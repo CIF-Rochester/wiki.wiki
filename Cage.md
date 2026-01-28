@@ -39,7 +39,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Websharp]]
     * DHCP server
 * [[Zeta]]
-    * Web Server (Testing)
+    * Web Server
 
 
 
