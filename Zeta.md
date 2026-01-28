@@ -1,4 +1,4 @@
-Zeta is presently our testing Web Server.  The Website it hosts is intended to replace the old CIF website, hosted on [[Omega]].  
+Zeta is presently our Primary Web Server.  The Website it hosts replaced the old CIF website, hosted on [[Omega]], On January 28th, 2026 at 4:05 AM.  
 
 Originally, Zeta was set up on Ubuntu Server 24.04 LTS, but was eventually merged over to Debian for ease of administration, amongst other factors.  
 
