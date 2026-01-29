@@ -1,4 +1,7 @@
-Normandy is our main VM server. It hosts our website, one of our DNS and IPA servers, game servers, and any other services we wish to run in a VM. It was donated to CIF by IT in 2019.
+Normandy is presently a secondary game server, hosting a number of Minecraft servers, and taking workload off of [[Hosnian]].  It is set up fairly standard, considering its purpose.  
+
+Normandy was previously our main VM server. It hosted our website, one of our DNS and IPA servers, game servers, and any other services we wishe to run in a VM. It was decommissioned for this purpose fully on January 28th, 2026.  CIF, as of this time, no longer operates any VMs.  The VMs that were running on Normandy were migrated to other places.  Namely [[Immora]] & [[Fire]] to [[Malignity]], [[Crucible]] to [[Distress]], [[Talos]] to [[Costello]], and [[Dos5]] to a home yet to be determined.  During the time it was running VMs, it was running CentOS 8, which was EOLd quickly after it was installed, causing many issues in 2025 and 2026.    
+It was donated to CIF by IT in 2019.
 
 ## Hardware
 Component | Specs
@@ -6,13 +9,29 @@ Component | Specs
 CPU | x2 Intel E5-2687W
 Cores/Threads | 16/32
 RAM | 8x16GB DDR3 ECC
-Storage | 2x1TB HDD
-RAID | RAID 1
-IPs | eno1: `***.***.220.24`, enp7s0:`***.***.167.70`
-GPU | None
-OS | CentOS 8
+Storage | 1x160GB HDD, 3x500GB HDD
+RAID | The 3 500GB hard drives are RAID 0'd together.  
+IPs | eno1: `***.***.220.24`
+GPU | NVIDIA Quadro 2000
+OS | Debian 13
 PSU Count | x1
 
+#New Stuff
+## Pufferpanel Setup, etc.  
+Setting up a second computer as a node is fairly easy in Pufferpanel!  There are some things you should do first, though.  
+Namely, you should set up a partition table and format the 1.5TB RAID 0 Mega drive (Or whatever you are using at the time).  My preferred way of doing this is with `# cfdisk /dev/sdX` and '# mkfs.ext4 /dev/sdX1'.  Presently, it is set up to have only one partition.  
+
+Next, use `# blkid` to get the UUID of the drive you just made.  It should list it out.  
+you are going to want to automount the drive on boot to the directory in which pufferpanel places its servers, which is ` /var/lib/pufferpanel/servers`.  
+
+This should look something like the following: 
+```
+UUID=########-####-####-####-############       /var/lib/pufferpanel/servers    ext4    defaults        0 2
+```
+
+Raid 0 increases performance a lot for read/write heave applications, which running a Minecraft server is.  I will warn caution concerning the risks of Raid 0.  Namely, the fact that there is absolutely no redundancy, so if a drive fails, all data is lost.  You should be doing this anyways, but make sure the files are backed up frequently!
+
+# Old Stuff.  
 ## Managing VMs
 Our VMs run using QEMU and are managed using Virtual Machine Manager. There are two primary ways to access virt-manager.
 
