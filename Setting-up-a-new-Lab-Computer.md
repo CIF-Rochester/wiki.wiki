@@ -66,3 +66,5 @@ polkit.addAdminRule(function(action, subject) {
  - ``` sudo reboot```
 
 Your computer should be set up now connected to FreeIPA, CIF's NFS drive, and the internet!  Congratulations!  : )
+
+If you're using a device with an Nvidia GPU, read [[Setting up Nvidia Drivers]], and good luck.
