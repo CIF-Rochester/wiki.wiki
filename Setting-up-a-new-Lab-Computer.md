@@ -1,7 +1,7 @@
-This guide aims to provide a straight forward guide on how to set a Debian-based Lab computer running KDE Plasma.  Further details for each process can be found in their respective pages.  See [[Static IPs]], [[DNS Management]], and [[Setting up an IPA Client]] for more information.
+This guide aims to provide a straight forward guide on how to set a Debian-based or Fedora Lab computer running KDE Plasma.  Further details for each process can be found in their respective pages.  See [[Static IPs]], [[DNS Management]], and [[Setting up an IPA Client]] for more information.
 
 # Installation
- - Install Kubuntu, off of a USB drive. Make sure to give it a fully qualified domain name, and that it has a static IP address, name servers set up, etc.
+ - Install Kubuntu or Fedora KDE (or standard but like why), off of a USB drive. Make sure to give it a fully qualified domain name (Fedora has to be done afterwards with ```hostnamectl set-hostname NAME```), and that it has a static IP address, name servers set up, etc.
 The network information should be as follows:
 
 Item | 220 vLAN | 167 vLAN
@@ -17,13 +17,21 @@ Subnet Prefix Length | 24 | 27
 ```
 127.0.0.1 NAME.cif.rochester.edu NAME
 ```
+This line does not exist in Fedora so you will have to add it.
 
-# IPA Client and Automount
+# IPA Client and Automount (Debian-based)
  - ```sudo apt-get install freeipa-client libpam-krb5 nfs-common autofs```
  - ```ipa-client-install --mkhomedir```
  - ```ipa-client-automount```
 
  - ```nano /etc/nsswitch.conf``` add this to a line ```automount:  files sss```
+
+# IPA Client and Automount (Fedora)
+ - ```sudo dnf install freeipa-client nfs-utils autofs sssd-ipa```
+ - ```ipa-client-install --mkhomedir```
+ - ```ipa-client-automount```
+
+ - nswitch.conf should already have the required lines, but check to be sure.
 
 # KDE and Permissions
  - Change the theme to Sugar-Candy, the highest rated theme in SDDM.  You can do this in KDE's Settings.
@@ -42,7 +50,7 @@ ForceHideVirtualKeyboardButton="true"
 HeaderText="Welcome to CIF!"
 ```
 
-
+These steps are required on Debian-based systems only
  - ```nano /etc/polkit-1/rules.d/40-freeipa.rules```
 ```
 polkit.addAdminRule(function(action, subject) {
@@ -55,6 +63,6 @@ polkit.addAdminRule(function(action, subject) {
 %wheel   ALL=(ALL:ALL) ALL
 ```
 
- - ```reboot -h now```
+ - ``` sudo reboot```
 
 Your computer should be set up now connected to FreeIPA, CIF's NFS drive, and the internet!  Congratulations!  : )
