@@ -3,6 +3,7 @@ This guide aims to provide a straight forward guide on how to set a Debian-based
 # Installation
  - Install Kubuntu or Fedora KDE (or standard but like why), off of a USB drive. Make sure to give it a fully qualified domain name (Fedora has to be done afterwards with ```hostnamectl set-hostname NAME```), and that it has a static IP address, name servers set up, etc.
 The network information should be as follows:
+ - If the install crashes or the computer freezes on boot after the install completes, it may be due to Nvidia GPUs being difficult. See [[Setting up Nvidia Drivers]] for more info.
 
 Item | 220 vLAN | 167 vLAN
 --- | --- | ---
