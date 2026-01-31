@@ -1,4 +1,4 @@
-Eora was originally a lab machine, however it has been reassigned to main DNS server.
+Eora was originally a lab machine.  However it had been reassigned to be CIF's main DNS server.  It is presently a lab computer once more.  
 
 Eora was CIF's Primary Public DNS server. It was a very short lived, and was only on for about 2-3 months between the end of 2025 and 2026.  It was fully taken offline on January 25nd, 2026, and replaced by [abbott](https://github.com/CIF-Rochester/wiki/wiki/costello)
 
