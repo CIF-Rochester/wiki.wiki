@@ -16,6 +16,7 @@ If you have any issues or have ideas for improving the lab, please either talk t
 - [[Tau]]
 - [[Protoss]]
 - [[Illuminate]]
+- [[Eora]]
 
 ### Printers/Scanners
 - [Brother HL-L328OCDW](https://github.com/CIF-Rochester/wiki/wiki/Brother-HL‐L328OCDW)
