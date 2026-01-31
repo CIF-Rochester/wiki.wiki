@@ -14,6 +14,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[dantooine]]
 * [[Data]]
 * [[desktop1]]
+* [[Dos5]]
 * [[Downpour]]
 * [[Dystopia]]
 * [[El adrel]] (F 2025)
@@ -44,6 +45,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[Mantilles]] (F 2025)
 * [[Media]] (S 2020)
 * [[Neuromancer]] (S 2020)
+* [[Omega]] (S2026)
 * [[Planescape]] (F 2025)
 * [[Plunger]] (S 2020)
 * [[Puppet Master]]
