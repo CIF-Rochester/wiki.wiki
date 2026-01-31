@@ -18,38 +18,33 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Distress]]
     * Fallback IPA server
     * Fallback Internal DNS Server.  
-* [[Eora]]
-    * primary public DNS server
 * [[Gosha]]
     * Member accessible storage server
 * [[Gandalf]]
     * cardreader computer, Optiplex next to entrance of the lab
 * [[Hosnian]]
-    * Minecraft server service
+    * Minecraft/Game server service
 * [[Lal]]
     * NFS server
 * [[Malignity]]
-    * Misc Python Scripts
+    * Misc Python Scripts, web hosting, etc.  
 * [[Normandy]]
-    * main VM server
+    * Secondary Minecraft/Game Server service
 * [[Roundtable]]
     * public university accessible server
+* [[Theseus]]
+    * Server Monitor
+    * Auto Updater
 * [[Trantor]]
     * print server
 * [[Websharp]]
     * DHCP server
+* [[Ward]]
+    * Minecraft Proxy Server
 * [[Zeta]]
     * Web Server
 
 
-
-
-### VMs
-#### Hosted on [[Normandy]]
-* [[Dos5]]
-    * server autoupdater
-* [[Omega]]
-    * main CIF website
 
 ### Roundtable
 * [[Guinevere]]
