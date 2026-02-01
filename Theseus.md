@@ -8,13 +8,13 @@ Thesus is currently doing the tasks of [[Dos5]] (Auto updater), whilst also serv
 ## Hardware
 Component | Specs
 --- | ---
-System | OptiPlex 780
-CPU | Intel Core 2 Quad Q9650 @ 2.29 GHz
-Cores/Threads | 4/4
-RAM | 4x4GiB DDR3 (16 GB total)
-Storage |160gb HDD
+System | IWill??  Western Scientific server.  
+CPU | 2xAMD Opteron 246 @ 2.00 GHz 
+Cores/Threads | 2/2
+RAM | 8x1GiB DDR (8 GB total)
+Storage |230gb HDD
 IPs | ```###.###.167.69```
-GPU | Integrated
+GPU | Integrated (AMD Rage XL PCI)
 OS | Debian 13.  
 
 ## Setup.  
@@ -22,3 +22,4 @@ Thesus is Kerberized and is automounted.  It is set up with Debian 13 in complia
 The metrics agent which works on Theseus is custom-written for us, and should basically just be a python script and an nginx install.  (Apache could in theory work as well, but was not, since it's predecessor used nginx as well).  
 Ehren can describe how this works in more detail.   
 
+Be very careful if you have to take Theseus out.  It's set up... specially.  You'll see if/when you get there.  
