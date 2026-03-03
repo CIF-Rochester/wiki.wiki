@@ -7,7 +7,7 @@ VLAN | Range | Use
 --- | --- | ---
 220 | 1-39 | Servers
 220 | 40-49 | VMs hosted by CIF for non-CIF purposes.
-220 | 50-247 | DHCP
+220 | 100-247 | DHCP
 220 | 248-255 | IT infrastructure
 167 | 65 | IT infrastructure
 167 | 66-95 | DMZ Servers
@@ -18,7 +18,14 @@ DNS servers for the university can be found at `###.###.7.6`, `###.###.2.1`, `##
 
 ## Network Infrastructure
 
-The main network switch in the server rack is a 1 Gbps switch owned by IT. The main switch is where all of our servers plug into. This is connected to a 1 Gbps link that goes up to an identical switch that serves floor and provides our connection to the greater university and broader internet. Back in the lab, the main switch has a 1 Gbps link to our router ([[ben]]). [[ben]] provides DHCP to the 220 VLAN, as well as the internal network for lab machines. [[ben]] has a 100 Mbps link to the lab switch, where printers and the lab machines are plugged in. Our gateway is `###.###.220.250` for the main VLAN and `###.###.167.65` for the DMZ. DNS is provided by [[dantooine]] (`###.###.167.66`) and [[taris]] (`###.###.167.67`), with a hidden master hosted by [[citadel]] and [[crucible]].
+The main network switch in the server rack is a 1 Gbps switch owned by IT. The main switch is where all of our servers plug into. This is connected to a 1 Gbps link that goes up to an identical switch that serves floor and provides our connection to the greater university and broader internet. Back in the lab, the main switch has a 1 Gbps link to our router ([[korvax]]). [[korvax]] provides DHCP to the 220 VLAN, as well as the three internal networks, one for the [[Roundtable]] (`$$$.$$$.1.0/24`), one for the general lab machines (`$$$.$$$.2.0/24`), and one for the older lab computers (`$$$.$$$.3.1/24`).
+
+[[Korvax]] is connected via a gigabit link to Roundtable, via a switch inside the secondary rack.  
+[[Korvax]] is connected via a gigabit link to the lab machines, via a dummy switch on the bottom of red shelf. 
+[[Korvax]] is also connected via a 10 mbps half-duplex link to the older lab machines [[Turbo]] [[Sonic]] and the SparcStation 10, via a fast ethernet switch located beneath the Silicon Graphics Indigo, immediately beside the SparcStation.     
+
+Our gateway is `###.###.220.250` for the main VLAN and `###.###.167.65` for the DMZ. 
+DNS is provided by [[abbott]] (`###.###.167.66`) and [[costello]] (`###.###.167.67`), with a hidden master hosted by [[distress]] and [[floppy]].  Internal Machines should use the hidden masters as their primary two DNS Servers (`###.###.220.29` & `###.###.220.28`)
 
 ## IP Map
 
@@ -26,26 +33,16 @@ The main network switch in the server rack is a 1 Gbps switch owned by IT. The m
 
 IP | Device | Purpose
 --- | --- | ---
-3 | [[roundtable]] | publically accessible server
+2 | [[korvax]] | Router, DHCP server, status page, and autoupdater!
+3 | [[guinevere]] | Roundtable's Login Node (And Roundtable in general)
 5 | [[websharp]] | DHCP
-11 | [[black mesa]] | Backup/File server
 13 | [[hosnian]] | Minecraft hosting server
-24 | [[normandy]] | VM server
-30 | [[crucible]] | IPA fallback server
-31 | [[citadel]] | IPA primary server
+24 | [[normandy]] | Minecraft Server Node
+28 | [[floppy]] | IPA fallback server
+29 | [[distress]] | IPA primary server
 32 | [[lal]] | NFS storage server
-34 | [[immora]] | discord bot
 37 | [[trantor]] | printer/print server
-38 | [[fire]] | Anderson fire alarm server
-39 | [[dos5]] | Auto-updater
 134 | [[gandalf]] | card reader
-141 | [[romulus]] | public lab Windows computer
-142 | [[remus]] | public lab Windows computer
-143 | [[tau]] | public lab linux computer
-144 | [[sangheili]] | public lab linuxcomputer
-145 | [[terminator]] | public lab terminal Ubuntu computer
-146 | [[oscar]] | public lab Mac
-147 | [[protoss]] | public lab linux computer
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
 250 | gateway | -
@@ -58,4 +55,45 @@ IP | Device | Purpose
 66 | [[eora]] | DNS primary
 67 | [[talos]] | DNS fallback
 68 | [[omega]] | website
+69 | [[ward]] | DDOS Potection
 70 | [[normandy]] | 2nd link to Normandy, for DMZ VMs
+
+### Internal Network 1 (Roundtable)
+IP | Device | Purpose
+--- | --- | ---
+1 | [[korvax]] | - Router/Gateway
+99 | [[merlin]] | GPU Node
+100 | [[arthur]] | CPU Node Controller
+101 | [[lancelot]] | CPU Node Controller
+102 | [[galahad]] | CPU Node Controller
+103 | [[gawain]] | CPU Node Controller
+104 | [[tristan]] | CPU Node Controller
+105 | [[kay]] | CPU Node Controller
+106 | [[agravain]] | CPU Node Controller
+107 | [[pellinore]] | CPU Node Controller
+108 | [[bors]] | CPU Node Controller
+109 | [[dagonet]] | CPU Node Controller
+110 | [[lamorak]] | CPU Node Controller
+111 | [[palamedes]] | CPU Node Controller
+
+### Internal Network 2 (Lab Machines)
+IP | Device | Purpose
+--- | --- | ---
+1 | [[korvax]] | - Router/Gateway
+101 | [[illuminate]] | Public Access Linux Machine
+102 | [[protoss]] | Public Access Linux Machine
+103 | [[tau]] | Public Access Linux Machine
+104 | [[sangheili]] | Public Access Linux Machine
+105 | [[eora]] | Projector Computer
+177 | [[oscar]] | Public Access MacOS Machine
+253 | [[romulus]] | Public Access Windows Machine
+254 | [[remus]] | Public Access Windows Machine
+
+### Internal Network 3 (Old/Vintage Lab Machines)
+IP | Device | Purpose
+--- | --- | ---
+1 | [[korvax]] | - Router/Gateway
+101 | [[turbo]] | Gateway 2000 486DX-33V 
+102 | [[sonic]] | Power Macintosh G3
+103 | Unnamed | SUN SparcStation 10
+
