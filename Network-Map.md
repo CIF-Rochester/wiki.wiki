@@ -94,6 +94,6 @@ IP | Device | Purpose
 --- | --- | ---
 1 | [[korvax]] | - Router/Gateway
 101 | [[turbo]] | Gateway 2000 486DX-33V 
-102 | [[sonic]] | Power Macintosh G3
+102 | [[sonic]] | Power Macintosh G4
 103 | Unnamed | SUN SparcStation 10
 
