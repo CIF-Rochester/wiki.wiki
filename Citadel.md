@@ -1,4 +1,6 @@
-Citadel is CIF's main IPA server. It handles account authentication and coordinates DNS records for servers
+Citadel was CIF's main IPA server.  [[distress]], previously a replica of Citadel, replaced Citadel as the primary in February of 2026. [[floppy]] became the new secondary, replicating [[distress]].  It handled account authentication and coordinated DNS records for servers. 
+
+A brief attempt was made to change the purpose of Citadel's hardware (namely as a router for the lab machines), though this was extremely short-lived, due to some inherent hardware compatibility issues with modern versions of Linux.  Debian 13 will not install on the machine, due to the way its raid card works. IF you upgrade from Debian 7 to Debian 13, Debian will start, than immediately kernel panic.  Though this is likely fixable, due to its age and the number of problems it has given us, it was decommissioned in February 2026.  
 
 # Hardware
 Component | Specs
