@@ -2,7 +2,7 @@ This page is also known as "How to DNS", for it tells you how to install an exte
 
 Our external DNS servers are located at `###.###.167.66` and `###.###.167.67`.  Due to the way our network works, these IP addresses cannot be changed, without much pestering to University IT, which very much is not even worth attempting.    
 
-Our Primary External DNS server ([[abbot]]) pulls it's DNS information from our present Primary IPA server (At the time of this writing, this is [[citadel]]).  IPA only allows for one secondary/slave DNS server, to pass it's information to, so our secondary external DNS server ([[costello]]) pulls its information directly from [[abbott]], thereby creating a chain.  This is unideal, mainly for the fact that if [[abbott]] dies, the external DNS servers do not auto update.  
+Our Primary External DNS server ([[abbott]]) pulls it's DNS information from our present Primary IPA server (At the time of this writing, this is [[citadel]]).  IPA only allows for one secondary/slave DNS server, to pass it's information to, so our secondary external DNS server ([[costello]]) pulls its information directly from [[abbott]], thereby creating a chain.  This is unideal, mainly for the fact that if [[abbott]] dies, the external DNS servers do not auto update.  
 
 Under the condition that [[abbott]] Dies and you are unable to issue a replacement in the immediate future (Which is very much the recommended path), you can configure [[costello]] to pull it's information from Citadel by very much the same way Abbot does, which is written below in this document.  
 
