@@ -8,17 +8,17 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 ### Servers
 * [[Abbott]]
     * Primary External DNS
-* [[Black Mesa]]
+* [[Black Mesa]] $
     * storage server
-* [[Citadel]]
+* [[Citadel]] $
     * primary IPA server - provides account authentication for network
     * primary internal DNS server
-* [[Costello]]
+* [[Costello]] 
     * Fallback External DNS
 * [[Distress]]
     * Fallback IPA server
     * Fallback Internal DNS Server.  
-* [[Gosha]]
+* [[Gosha]] $
     * Member accessible storage server
 * [[Gandalf]]
     * cardreader computer, Optiplex next to entrance of the lab
@@ -32,7 +32,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * Secondary Minecraft/Game Server service
 * [[Roundtable]]
     * public university accessible server
-* [[Theseus]]
+* [[Theseus]] $
     * Server Monitor
     * Auto Updater
 * [[Trantor]]
@@ -82,7 +82,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[The Collective]]
     * monitor all-in-ones
 ### Networking
-* [[Ben]]
+* [[Ben]] #
 * [[Fake Ben]]
 * [[Lab Switch]]
 * [[Main Switch]]
