@@ -23,13 +23,16 @@ The main network switch in the server rack is a 1 Gbps switch owned by IT. The m
 [[Korvax]] is connected via a gigabit link to Roundtable, via a switch inside the secondary rack.  
 [[Korvax]] is connected via a gigabit link to the lab machines, via a dummy switch on the bottom of red shelf. 
 [[Korvax]] is also connected via a 10 mbps half-duplex link to the older lab machines [[Turbo]] [[Sonic]] and the SparcStation 10, via a fast ethernet switch located beneath the Silicon Graphics Indigo, immediately beside the SparcStation.     
+A secondary switch for the 220 VLAN, located atop the secondary rack, is connected via a gigabit link, for all the servers in the secondary rack that need to be connected to the 220 VLAN, to avoid excessive cables.  
 
 Our gateway is `###.###.220.250` for the main VLAN and `###.###.167.65` for the DMZ. 
+The internal networks each have a gateway located at,  `$$$.$$$.1.1`, `$$$.$$$.2.1`, and `$$$.$$$.3.1` respectively
 DNS is provided by [[abbott]] (`###.###.167.66`) and [[costello]] (`###.###.167.67`), with a hidden master hosted by [[distress]] and [[floppy]].  Internal Machines should use the hidden masters as their primary two DNS Servers (`###.###.220.29` & `###.###.220.28`)
 
 ## IP Map
 
 ### 220 VLAN
+100 - 247 is DHCP
 
 IP | Device | Purpose
 --- | --- | ---
@@ -51,6 +54,7 @@ IP | Device | Purpose
 250 | gateway | -
 
 ### 167 VLAN
+No DHCP
 
 IP | Device | Purpose
 --- | --- | ---
@@ -62,6 +66,8 @@ IP | Device | Purpose
 70 | [[normandy]] | 2nd link to Normandy, for DMZ VMs
 
 ### Internal Network 1 (Roundtable)
+2- 50 is DHCP
+
 IP | Device | Purpose
 --- | --- | ---
 1 | [[korvax]] | - Router/Gateway
@@ -80,6 +86,9 @@ IP | Device | Purpose
 111 | [[palamedes]] | CPU Node Controller
 
 ### Internal Network 2 (Lab Machines)
+2 - 100 is DHCP.  
+Linux devices increment from 100, while Windows devices decrement from 255.  Macintosh Machines are to be placed in the middle of that range.  
+
 IP | Device | Purpose
 --- | --- | ---
 1 | [[korvax]] | - Router/Gateway
@@ -93,6 +102,8 @@ IP | Device | Purpose
 254 | [[remus]] | Public Access Windows Machine
 
 ### Internal Network 3 (Old/Vintage Lab Machines)
+2 - 100 is DHCP
+
 IP | Device | Purpose
 --- | --- | ---
 1 | [[korvax]] | - Router/Gateway
