@@ -1,3 +1,15 @@
+I'm not going to edit this page much, to preserve some of the humor, the dedication, and to share of some of the... inaccuracies within the page.  
+
+Exactly how Ben was set up is a bit of a mystery to myself, all things considered.  To the best of my knowledge, the Configuration section of this page, and indeed the usage page, simply did not reflect what Ben was doing towards the end of its life.  Namely, it was only serving DHCP to the 220 VLAN, and had not been serving a NATed network of any sort.  The exact way it was configured was lost to time, as was the password used to configure it.  It was serving [[citadel]] and [[crucible]] as its only DNS servers via DHCP, which we didn't realize until we had re-set up citadel without a DNS forwarder (Leading to a somewhat hilarious situation where individuals on the 3rd floor could only view CIF-hosted webpages, but not the wider internet).  
+
+Once Ben was factory reset, we found its setup page to be... un-intuitive, to say the least of it.  In addition to being unable to really configure it, (And due to the fact that it's internal OS was derived from Debian 8), it was officially decommissioned in Fall of 2025, replaced by [[Websharp]] for DHCP purposes, which in turn was replaced by [[Korvax]] in Spring of 2026 for that purpose (And indeed, in serving the NATed networks for the lab machines).  
+
+Despite how much I desired to kick Ben down a flight of stairs, it was decided that we should keep it, should we ever need a small router to serve one internal NATed Network for a temporary purpose.  (And indeed, because it is a relatively new device, all things considered).  
+
+
+
+# Ben, as it was.  
+
 Ben is CIF's router. It handles DHCP leases for the 220 VLAN, including the ports on Anderson 3, and for the `192.168.1.***` internal network for the CIF's lab computers and printers. Ben does not interface with the 167 VLAN, as all devices are expected to be configured with a static IP. It is named after Ben Ackerman, a Tech Director who graduated in 2018 and who modernized many of the lab's services and streamlined much of our infrastructure. 
 
 # Specifications
