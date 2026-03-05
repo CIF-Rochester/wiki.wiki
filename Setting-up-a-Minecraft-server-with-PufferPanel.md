@@ -49,7 +49,7 @@ From here, SSH into Omega and create ```/etc/httpd/conf.d/[hostname].conf```.  S
 
 Restart httpd with ```sudo systemctl restart httpd```.
 
-Finally, navigate to the mc-router config, currently ```/home/cifadmin/mc-route.json``` and add a line to the mappings of the form ```"[hostname].cif.rochester.edu: "[host_ip]:[port]"```.  Ensure that the mappings are comma separated.
+Finally, navigate to the mc-router config, currently ```/mc-router/mc-router.json``` and add a line to the mappings of the form ```"[hostname].cif.rochester.edu: "[host_ip]:[port]"```.  Ensure that the mappings are comma separated.
 
 Restart mc-router with ```sudo systemctl restart mc-router```
 
