@@ -1,4 +1,4 @@
-Black Mesa is our backup and file server. It runs TrueNAS for its OS.
+Black Mesa was formerly our backup and file server. It ran TrueNAS for its OS.  The hardware is now used as CIF's Debian Mirror, located at http://debian.cif.rochester.edu.  See [[debian]] for this hardware, in its present iteration, for its present purpose.  
 
 ## Hardware
 Component | Specs
