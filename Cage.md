@@ -8,22 +8,25 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 ### Servers
 * [[Abbott]]
     * Primary External DNS
-* [[Black Mesa]] $
-    * storage server
-* [[Citadel]] $
-    * primary IPA server - provides account authentication for network
-    * primary internal DNS server
 * [[Costello]] 
     * Fallback External DNS
+* [[Debian]]
+    * Debian Mirror
 * [[Distress]]
-    * Fallback IPA server
-    * Fallback Internal DNS Server.  
-* [[Gosha]] $
-    * Member accessible storage server
+    * Primary IPA server
+    * Primary Internal DNS Server.  
+* [[floppy]]
+    * Fallback IPA server (TEMPORARY)
+    * Fallback Internal DNS Server (TEMPORARY)
 * [[Gandalf]]
     * cardreader computer, Optiplex next to entrance of the lab
 * [[Hosnian]]
     * Minecraft/Game server service
+* [[Korvax]]
+    * Router for Internal Network 1, 2, & 3. 
+    * DHCP for 220 VLAN AND Internal Network 1, 2, & 3 
+    * Server Monitor
+    * Auto-updater
 * [[Lal]]
     * NFS server
 * [[Malignity]]
@@ -32,13 +35,14 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * Secondary Minecraft/Game Server service
 * [[Roundtable]]
     * public university accessible server
-* [[Theseus]] $
-    * Server Monitor
-    * Auto Updater
+* [[Statler]]
+    * Learning Linux Server (For Tech Seminars, Guests)
 * [[Trantor]]
     * print server
+* [[Waldorf]]
+    * Unallocated
 * [[Websharp]]
-    * DHCP server
+    * Local AI
 * [[Ward]]
     * Minecraft Proxy Server
 * [[Zeta]]
@@ -82,9 +86,22 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[The Collective]]
     * monitor all-in-ones
 ### Networking
-* [[Ben]] #
 * [[Fake Ben]]
 * [[Lab Switch]]
 * [[Main Switch]]
+
+
+### Decommissioned/replaced but not yet merged over to the legacy page.  
+* [[Black Mesa]] $
+    * Backup server
+* [[Citadel]] $
+    * primary IPA server - provides account authentication for network
+    * primary internal DNS server
+* [[Gosha]] $
+    * Member accessible storage server
+* [[Theseus]] $
+    * Server Monitor
+    * Auto Updater
+* [[Ben]] #
 
 A network map can be found [here](/CIF-Rochester/wiki/wiki/Network-Map).
