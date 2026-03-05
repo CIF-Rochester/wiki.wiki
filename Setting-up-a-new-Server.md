@@ -109,12 +109,19 @@ import psutil
 SERVER = "http://status.cif.rochester.edu:5000/ingest"
 HOSTNAME = socket.gethostname()
 
+with open('/etc/os-release', 'r') as f:
+    lines = f.readlines()
+os = "Unknown"
+for line in lines:
+    if line.startswith("NAME="):
+        os = line[(line.index('\"') + 1):line.rindex('\"')]
 while True:
     payload = {
         "name": HOSTNAME,
         "cpu": psutil.cpu_percent(interval=1),
         "mem": psutil.virtual_memory().percent,
         "disk": psutil.disk_usage(__file__).percent,
+        "os": os,
         "status": "Active"
     }
     try:
