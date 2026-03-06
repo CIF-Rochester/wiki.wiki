@@ -74,18 +74,30 @@ A diagram has been attached for your convenience.
 
 
 ## Setting Up HTTP
-httpd setup is relatively easy to setup.  Simply go to ```/etc/httpd/conf/httpd.conf``` and change "Listen 80" to "Listen localhost:80". This allows httpd to share port 80 by only listening to request from itself which it receives from sslh.  Note that localhost MUST be used.  Despite them being the same, using 127.0.0.1:80 breaks everything.
+apache2 setup is relatively easy to setup.  Simply go to ```/etc/apache2/ports.conf``` and change "Listen 80" to "Listen localhost:80". This allows httpd to share port 80 by only listening to request from itself which it receives from sslh.  Note that localhost MUST be used.  Despite them being the same, using 127.0.0.1:80 breaks everything.
 
-Finally, restart httpd
+Finally, restart apache2
 ```
-sudo systemctl restart httpd
+sudo systemctl restart apache2
 ```
 ## Setting Up sslh
 Start by installing sslh
 ```
 sudo apt install sslh
 ```
-Edit ```\etc\sslh.conf```.  Set the host to listen from as Omega's IP, and the listening port to 80.  Change "ssl" in the protocols section to "tls".  Despite being deprecated, sslh still defaults to the name "ssl" for some reason.  For the "anyprot" line ensure the host is localhost and the port is 25565.  Save the config and start sslh.
+Edit ```\etc\default\sslh``` and change the DAEMON_OPTS variable to be as follows:
+```
+DAEMON_OPTS=" \
+--user sslh \
+--listen ###.###.68:80 \
+--ssh localhost:22 \
+--openvpn localhost:1194 \
+--xmpp localhost:5222 \
+--http localhost:80 \
+--tls localhost:443 \
+--anyprot localhost:25565 \
+"
+```
 ```
 sudo systemctl start sslh
 ```
