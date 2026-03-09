@@ -1,3 +1,5 @@
+CIFAFS was a Dell Poweredge 1400.  It has 2 Pentium IIIs, each running at 1 GHz, whilst also having 2 GB of RAM.  Certainly a High End Server for 2000!  It uses SCSI drives as its main storage method, though you could *technically* put an IDE drive in it (Though this would mean you couldn't use the CD drive (Due to some weird master/slave schenaniganry).  CIFAFS was thrown out in F 2022, then picked up by me, independent of CIF.  It was returned to CIF in S 2026.  
+
 # Overview
 CIFAFS (also known as blackhole) is our AFS server. It resides at `###.###.220.11`.
 
