@@ -16,7 +16,8 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * Primary IPA server
     * Primary Internal DNS Server.  
 * [[Gandalf]]
-    * cardreader computer, Optiplex next to entrance of the lab
+    * Cardreader computer, Optiplex next to entrance of the lab
+    * Print Server
 * [[Hosnian]]
     * Minecraft/Game server service
 * [[Korvax]]
@@ -36,8 +37,6 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * public university accessible server
 * [[Statler]]
     * Learning Linux Server (For Tech Seminars, Guests)
-* [[Trantor]]
-    * print server
 * [[Waldorf]]
     * Unallocated
 * [[Websharp]]
@@ -105,5 +104,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[floppy]]
     * Fallback IPA server (TEMPORARY)
     * Fallback Internal DNS Server (TEMPORARY)
+* [[Trantor]]
+    * print server
 
 A network map can be found [here](/CIF-Rochester/wiki/wiki/Network-Map).
