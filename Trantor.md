@@ -1,3 +1,7 @@
+In a previous life, Trantor was CIF's Print Server.  It was decommissioned for this purpose in Spring 2026, with its tasks being taken over by [[Gandalf]].  It served its time well in this capacity, and now it is time for it to lay dormant, until we need another SFF Dell Optiplex.  
+
+
+
 Trantor is an Optiplex 990 with Ubuntu Server running CIF's print server.  In Fall 2024, a case labelled [[Unio]] was found being used a printing computer next to the arcade machine.  However, the computer itself identified as Trantor.  As a result, I suspect that at some point Trantor's hard drive was transferred into Unio.  Today, Unio and Trantor are a single device.  Nothing is known about Trantor before then other than that it previously ran a print server (not the one currently in the github) in some capacity.
 
 ## Hardware
