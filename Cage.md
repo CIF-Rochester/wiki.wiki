@@ -15,9 +15,6 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Distress]]
     * Primary IPA server
     * Primary Internal DNS Server.  
-* [[floppy]]
-    * Fallback IPA server (TEMPORARY)
-    * Fallback Internal DNS Server (TEMPORARY)
 * [[Gandalf]]
     * cardreader computer, Optiplex next to entrance of the lab
 * [[Hosnian]]
@@ -27,10 +24,12 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * DHCP for 220 VLAN AND Internal Network 1, 2, & 3 
     * Server Monitor
     * Auto-updater
+    * Misc Python Scripts, web hosting, etc.  
 * [[Lal]]
     * NFS server
 * [[Malignity]]
-    * Misc Python Scripts, web hosting, etc.  
+    * Fallback IPA server
+    * Fallback Internal DNS Server
 * [[Normandy]]
     * Secondary Minecraft/Game Server service
 * [[Roundtable]]
@@ -103,5 +102,8 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * Server Monitor
     * Auto Updater
 * [[Ben]] #
+* [[floppy]]
+    * Fallback IPA server (TEMPORARY)
+    * Fallback Internal DNS Server (TEMPORARY)
 
 A network map can be found [here](/CIF-Rochester/wiki/wiki/Network-Map).
