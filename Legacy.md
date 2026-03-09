@@ -10,15 +10,14 @@ All of the information here pertains to servers or services that are no longer i
 * [[Brother HL-2270]]
 * [[CIFAFS]] (S 2020)
 * [[Conspire]] (2016-17)
-* [[Crucible]]
-* [[dantooine]]
+* [[Crucible]] (F 2025)
+* [[dantooine]] (F 2025)
 * [[Data]]
 * [[desktop1]]
-* [[Dos5]]
+* [[Dos5]] (S 2026)
 * [[Downpour]]
 * [[Dystopia]]
 * [[El adrel]] (F 2025)
-* [[Eora]]
 * [[Exdeath]] (S 2020)
 * [[Fire]] (S 2026)
 * [[Frank]] (S 2020)
