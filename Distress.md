@@ -1,4 +1,6 @@
-Distress is CIF's fallback IPA server. Should [[Citadel]] be unreachable, [[Distress]] handles authentication and internal DNS requests. It replaced [[Crucible]] for this purpose in Spring 2026.  
+Distress is currently CIF's Primary IPA server.  It handles authentication (via LDAP and Kerberos) for pretty much everything, as well as serving as a portal to edit DNS records (And serve those DNS records to internal devices, as well as serving as a hidden master for [[abbott]] and [[costello]].  
+
+Distress was previously CIF's Fallback IPA server (A fallback to [[citadel]], replacing [[crucible]] for this purpose.  This was short-lived, as [[citadel]] was decommissioned, and Distress promoted to being the primary IPA server, with [[malignity]] serving as its backup at present.  All of these actions were taken in Spring 2026
 
 
 
