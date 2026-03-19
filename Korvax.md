@@ -30,7 +30,7 @@ IP | eth4: `$$$.$$$.3.1`
 GPU | Matrox MGA G200e
 OS | Debian 13
 
-## Setup
+# Setup
 
 Let me just start the setup page by saying, I hate Systemd (more on this in a sec).  Korvax has a lot of network ports.  When it came to us, it had 4 SFP+ ports (Fiber), and 4 General RJ45 Gigabit ports.  Two of the SFP ports were removed, on account of CIF not having anything to connect fiber to (And not having any fiber to connect to).  
 
@@ -79,13 +79,16 @@ allow-hotplug eth4
 iface eth4 inet static
     address $$$.$$$.3.1
     netmask 255.255.255.0
-#    pre-up /usr/sbin/ethtool -s eth4 speed 10 duplex half autoneg off```
+#    pre-up /usr/sbin/ethtool -s eth4 speed 10 duplex half autoneg off
+```
+
+
 Then, of course, restart networking. 
 ```sudo systemctl restart networking```
 
 Make sure that all of the proper switches are connected to the proper ports of Korvax!  If you are unsure of things, please look at the Network Map!  
 
-### DHCP
+## DHCP
 Korvax replaces [[Websharp]] for this purposes, though it uses a different program to do so.  This is due to isc-dhcp-server being eol'd by its makers.  Instead, they encourage the use of Kea.  Unfortunately for us, and our sanity, Kea is slightly more difficult to set up than isc-dhcp-server, though nothing we can't handle!  
 
 First things first, make sure you have everything you need: 
@@ -190,15 +193,15 @@ Then, of course, enable and start kea-dhcp4-server!
 
 Make sure it's running, of course, and make sure that it is actually serving DHCP to the 220 vlan, as well as Internal Networks 1, 2, and 3.  
 
-### Status
+## Status
 Todo later (I swear I'll get to it)
 
-### Fire
+## Fire
 Todo later (Really... I'll get to it)
 
-### Todo
+## Todo
 Todo later (I'm a trustworthy Fellow)
 
-### Random Internal Websites
+## Random Internal Websites
 Todo later (You can trust that I will do it at some point).  
 
