@@ -87,6 +87,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Fake Ben]]
 * [[Lab Switch]]
 * [[Main Switch]]
+* [[Steve]]
 
 
 ### Decommissioned/replaced but not yet merged over to the legacy page.  
