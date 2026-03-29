@@ -92,6 +92,8 @@ Linux devices increment from 100, while Windows devices decrement from 255.  Mac
 IP | Device | Purpose
 --- | --- | ---
 1 | [[korvax]] | - Router/Gateway
+2 | [[steve]] | - Wireless Access Point
+3 | [[lab esquire]] | - AD Server
 101 | [[illuminate]] | Public Access Linux Machine
 102 | [[protoss]] | Public Access Linux Machine
 103 | [[tau]] | Public Access Linux Machine
