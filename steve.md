@@ -1,6 +1,6 @@
 Steve is the lab's access point for devices that require wireless network access, mainly the VR headsets.
 
-Info |
+Info | fwe
 --- | ---
 Model | Verizon ASK-NCM1100
 Bands | 2.4, 5, 6ghz
