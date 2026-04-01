@@ -25,6 +25,9 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * DHCP for 220 VLAN AND Internal Network 1, 2, & 3 
     * Server Monitor
     * Auto-updater
+    * Anderson Fire Alarm Monitor
+    * Mail Server
+    * Password Portal
     * Misc Python Scripts, web hosting, etc.  
 * [[Lal]]
     * NFS server
