@@ -39,16 +39,15 @@ IP | Device | Purpose
 2 | [[korvax]] | Router, DHCP server, status page, and autoupdater!
 3 | [[guinevere]] | Roundtable's Login Node (And Roundtable in general)
 5 | [[websharp]] | DHCP
-7 | [[malignity]] | General Purpose (Discord Bot, Fire, etc)
 13 | [[hosnian]] | Minecraft hosting server
 24 | [[normandy]] | Minecraft Server Node
-28 | [[floppy]] | IPA fallback server
+28 | [[malignity]] | IPA fallback server
 29 | [[distress]] | IPA primary server
 32 | [[lal]] | NFS storage server
 37 | [[trantor]] | printer/print server
 40 | [[statler]] | Learning Server (For Tech Seminars)
 41 | [[waldorf]] | Unallocated.  
-134 | [[gandalf]] | card reader
+99 | [[gandalf]] | card reader
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
 250 | gateway | -
