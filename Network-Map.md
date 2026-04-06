@@ -62,7 +62,7 @@ IP | Device | Purpose
 67 | [[talos]] | DNS fallback
 68 | [[omega]] | website
 69 | [[ward]] | DDOS Potection
-70 | [[normandy]] | 2nd link to Normandy, for DMZ VMs
+70 | [[Debian]] | 2nd link to Normandy, for DMZ VMs
 
 ### Internal Network 1 (Roundtable)
 2- 50 is DHCP
