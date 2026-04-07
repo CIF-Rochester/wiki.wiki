@@ -70,6 +70,7 @@ IP | Device | Purpose
 IP | Device | Purpose
 --- | --- | ---
 1 | [[korvax]] | - Router/Gateway
+2 | [[guinevere]] | - Login Node
 99 | [[merlin]] | GPU Node
 100 | [[arthur]] | CPU Node Controller
 101 | [[lancelot]] | CPU Node 
