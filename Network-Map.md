@@ -58,8 +58,8 @@ No DHCP
 IP | Device | Purpose
 --- | --- | ---
 65 | gateway | -
-66 | [[eora]] | DNS primary
-67 | [[talos]] | DNS fallback
+66 | [[abbott]] | DNS primary
+67 | [[costello]] | DNS fallback
 68 | [[omega]] | website
 69 | [[ward]] | DDOS Potection
 70 | [[Debian]] | Debian Mirror
