@@ -1,4 +1,4 @@
-In a previous life, Trantor was CIF's Print Server.  It was decommissioned for this purpose in Spring 2026, with its tasks being taken over by [[Gandalf]].  It served its time well in this capacity, and now it is time for it to lay dormant, until we need another SFF Dell Optiplex.  
+In a previous life, Trantor was CIF's Print Server.  It was decommissioned for this purpose in Spring 2026, with its tasks being taken over by [[Gandalf]].  It served its time well in this capacity, and now it is time for it to lay dormant, until we need another SFF Dell Optiplex.  In Spring 2026, the hardware became [[Labesquire]], and put back into service.  
 
 
 
