@@ -31,6 +31,8 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * Misc Python Scripts, web hosting, etc.  
 * [[Lal]]
     * NFS server
+* [[Labesquire]]
+    * Active Directory Server (For Windows Machines)
 * [[Malignity]]
     * Fallback IPA server
     * Fallback Internal DNS Server
