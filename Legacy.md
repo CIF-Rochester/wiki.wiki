@@ -9,6 +9,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[Black Mesa]] (S 2026)
 * [[Brother HL-2270]]
 * [[CIFAFS]] (S 2020)
+* [[Citadel]] (S 2026)
 * [[Conspire]] (2016-17)
 * [[Crucible]] (F 2025)
 * [[dantooine]] (F 2025)
@@ -20,6 +21,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[El adrel]] (F 2025)
 * [[Exdeath]] (S 2020)
 * [[Fire]] (S 2026)
+* [[Floppy]] (S 2026)
 * [[Frank]] (S 2020)
 * [[Gasleak]]
 * [[Gentoo]]
@@ -57,6 +59,8 @@ All of the information here pertains to servers or services that are no longer i
 * [[Talos]] (S 2026)
 * [[Taris]] (F 2025)
 * [[Terminator]] (S 2026)
+* [[Theseus]] (S 2026)
+* [[Trantor]] (S 2026)
 * [[Unio]]
 * [[Web1]] (S 2020)
 * [[Web2]]
