@@ -10,9 +10,11 @@ RAM | 64GB
 Main Storage | 500GB Toshiba nvme SSD
 Secondary Storage | 2TB Toshiba HDD
 GPU | 2x Nvidia GTX 1080ti
-OS | Windows 11
+OS | Windows 11 Professional
 
 ## Installation
 
 - OS installer
 - Standard cifadmin account
+
+Adjoin it to the AD forest: ad.cif.rochester.edu to allow for users to log in via that method.
