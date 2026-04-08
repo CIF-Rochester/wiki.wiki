@@ -9,14 +9,14 @@ System | Alienware Area-51 R2
 CPU | Intel i7-6950X @4GHz
 Cores/Threads | 10/20
 RAM | 32GB
-Main Storage | 500GB Toshiba nvme SSD
+Main Storage | 256GB Samsung 850 EVO SSD
 Secondary Storage | 1TB WD HDD
 GPU | Nvidia GTX 1080ti
-OS | Kubuntu 24 LTS
+OS | Windows 11 Professional
 
 ## Installation
 
 - OS installer
 - Standard cifadmin account
 
-See, [Setting up a new Lab Computer](https://github.com/CIF-Rochester/wiki/wiki/Setting-up-a-new-Lab-Computer)
+Adjoin it to the AD forest: ad.cif.rochester.edu to allow for users to log in via that method.
