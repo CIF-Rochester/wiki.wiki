@@ -9,7 +9,7 @@ Cores/Threads | 6/6
 RAM | 32GB
 Main Storage | 500GB Toshiba nvme SSD
 GPU | Nvidia GTX 1080ti
-OS | Kubuntu 24 LTS
+OS | Fedor 43
 
 ## Installation
 
