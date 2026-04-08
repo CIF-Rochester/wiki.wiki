@@ -92,7 +92,7 @@ IP | Device | Purpose
 --- | --- | ---
 1 | [[korvax]] | - Router/Gateway
 2 | [[steve]] | - Wireless Access Point
-3 | [[lab esquire]] | - AD Server
+3 | [[Labesquire]] | - AD Server
 101 | [[protoss]] | Public Access Linux Machine
 102 | [[BzeSD]] | Public Access UNIX Machine
 103 | Unnamed Gentoo Machine | Public Access Linux Machine
