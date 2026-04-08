@@ -94,12 +94,14 @@ IP | Device | Purpose
 1 | [[korvax]] | - Router/Gateway
 2 | [[steve]] | - Wireless Access Point
 3 | [[lab esquire]] | - AD Server
-101 | [[illuminate]] | Public Access Linux Machine
-102 | [[protoss]] | Public Access Linux Machine
-103 | [[tau]] | Public Access Linux Machine
-104 | [[sangheili]] | Public Access Linux Machine
+101 | [[protoss]] | Public Access Linux Machine
+102 | [[BzeSD]] | Public Access UNIX Machine
+103 | Unnamed Gentoo Machine | Public Access Linux Machine
+104 | [[Tau]] | Public Access Linux Machine
 105 | [[eora]] | Projector Computer
 177 | [[oscar]] | Public Access MacOS Machine
+251 | [[Sangheili]] | Public Access Windows Machine
+252 | [[Illuminate]] | Public Access Windows Machine
 253 | [[romulus]] | Public Access Windows Machine
 254 | [[remus]] | Public Access Windows Machine
 
@@ -109,7 +111,8 @@ IP | Device | Purpose
 IP | Device | Purpose
 --- | --- | ---
 1 | [[korvax]] | - Router/Gateway
-101 | [[turbo]] | Gateway 2000 486DX-33V 
+101 | [[turbo]] | Gateway 2000 486DX-33V (Windows)
+101 | [[Toaster]] | Gateway 2000 486DX-33V (Debian)
 102 | [[sonic]] | Power Macintosh G4
 103 | Unnamed | SUN SparcStation 10
 
