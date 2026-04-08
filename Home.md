@@ -11,6 +11,7 @@ Lab:
 
 Networking:
 * [[Setting Up a DNS Secondary (Slave)]]
+* [[Network Map]]
 
 Executive Board:
 * [Executive Board Transitions](https://github.com/CIF-Rochester/wiki/wiki/Transitioning-Between-Executive-Boards)
