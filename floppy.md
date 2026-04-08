@@ -1,4 +1,4 @@
-Floppy was, for a very brief moment in time, CIF's secondary IPA server, mirroring [[Distress]].  Floppy has been decommissioned for this purpose, with [[Malignity]] taking over these duties.  
+Floppy was, for a very brief moment in time, CIF's secondary IPA server, mirroring [[Distress]].  Floppy has been decommissioned for this purpose, with [[Malignity]] taking over these duties.  Floppy was decommissioned in 2026S, the same Semester it took on this purpose.  It was used but for a short amount of time, in a moment of desperation.  
 
 Floppy was thus named due to us running out of labels when naming the collective, and using a label with a floppy icon on it (And a sharpied in 15).  Once it was decommissioned, it was returned to the collective.  
 
