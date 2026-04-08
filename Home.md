@@ -11,6 +11,7 @@ Lab:
 
 Networking:
 * [[Setting Up a DNS Secondary (Slave)]]
+* [[Setting Up an Emergency DNS Forwarder]]
 * [[Network Map]]
 
 Executive Board:
