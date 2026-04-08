@@ -96,21 +96,5 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 
 
 ### Decommissioned/replaced but not yet merged over to the legacy page.  
-* [[Black Mesa]] $
-    * Backup server
-* [[Citadel]] $
-    * primary IPA server - provides account authentication for network
-    * primary internal DNS server
-* [[Gosha]] $
-    * Member accessible storage server
-* [[Theseus]] $
-    * Server Monitor
-    * Auto Updater
-* [[Ben]] #
-* [[floppy]]
-    * Fallback IPA server (TEMPORARY)
-    * Fallback Internal DNS Server (TEMPORARY)
-* [[Trantor]]
-    * print server
 
 A network map can be found [here](/CIF-Rochester/wiki/wiki/Network-Map).
