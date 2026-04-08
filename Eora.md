@@ -14,7 +14,7 @@ RAM | 2x4GiB DDR3
 Storage | 500gb HDD
 IPs | ```###.###.220.???```
 GPU | Integrated
-OS | Kubuntu.  
+OS | Debian 13 
 
 ## Installation For Lab Stuff
 
