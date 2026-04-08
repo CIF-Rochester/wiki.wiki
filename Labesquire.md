@@ -5,6 +5,8 @@ As of this moment in time, two-way forest trusts between IdM (FreeIPA) and Activ
 In Spring 2026, the decision was made to move away from [pgina.fork](https://mutonufoai.github.io/pgina/), on account of it not being updated for 8 years, and Microsoft openly stating that they intend to break the method it uses for Windows 12 home.  Additionally, from an administration standpoint, pgina very much limited our ability to allow users to download new software and install it (often including games!).  
 Windows 11 Professional interacting with Windows Server as an Active Directory is simply better supported, allows for everything we want to do, and has *some amount* of less jank, whilst also adding a different jank.  
 
+The Hardware itself was previously [[Trantor]]
+
 ## Hardware
 Component | Specs
 --- | ---
