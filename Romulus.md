@@ -16,4 +16,5 @@ OS | Windows 11 Professional
 
 - OS installer
 - Standard cifadmin account
+
 Adjoin it to the AD forest: ad.cif.rochester.edu to allow for users to log in via that method.  
