@@ -1,4 +1,7 @@
-THIS PAGE IS NOT UP TO DATE.  A New Windows Authentication page will be made to document how we do it now.  
+# THIS PAGE IS NOT UP TO DATE.  
+A New Windows Authentication page will be made to document how we do it now. 
+
+## As this page was : ) 
 
 To authenticate IPA users on Windows machines, we use [pGina.fork](http://mutonufoai.github.io/pgina/index.html). This runs locally on each Windows device and communicates with [[Citadel]] through LDAP.
 
