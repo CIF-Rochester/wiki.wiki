@@ -13,3 +13,7 @@ Storage | 160gb HDD
 IPs | ```###.###.220.7```
 GPU | Integrated
 OS | Rocky Linux 10
+
+## FreeIPA & Installation
+
+See [[Making a FreeIPA replica]]
