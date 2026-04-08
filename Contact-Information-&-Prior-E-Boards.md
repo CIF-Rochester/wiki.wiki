@@ -1,4 +1,4 @@
-Should you need to contact a member of the current Executive Board, you can reach them at urcomputerinterestfloor@gmail.com
+Should you need to contact a member of the current Executive Board, you can reach them at cif_board@u.rochester.edu or urcomputerinterestfloor@gmail.com
 
 ## Current Executive Board Members:
 **President**:  Winter Nakhwa ('26) (January-March) & Rory Brennan-Jones ('26) (March-December) & Ehren Collins ('27) (January '26-Present)
