@@ -39,7 +39,7 @@ IP | Device | Purpose
 --- | --- | ---
 2 | [[korvax]] | Router, DHCP server, status page, and autoupdater!
 3 | [[guinevere]] | Roundtable's Login Node (And Roundtable in general)
-5 | [[jeorg]] | - Router/Gateway
+5 | [[jeorg]] | Router, DHCP server!
 13 | [[hosnian]] | Minecraft hosting server
 24 | [[normandy]] | Minecraft Server Node
 28 | [[malignity]] | IPA fallback server
@@ -70,9 +70,9 @@ IP | Device | Purpose
 
 IP | Device | Purpose
 --- | --- | ---
-1 | [[korvax]] | - Router/Gateway
-2 | [[guinevere]] | - Login Node
-5 | [[jeorg]] | - Router/Gateway
+1 | [[korvax]] | Router/Gateway
+2 | [[guinevere]] | Login Node
+5 | [[jeorg]] | Router/Gateway
 99 | [[merlin]] | GPU Node
 100 | [[arthur]] | CPU Node Controller
 101 | [[lancelot]] | CPU Node 
@@ -93,10 +93,10 @@ Linux devices increment from 100, while Windows devices decrement from 255.  Mac
 
 IP | Device | Purpose
 --- | --- | ---
-1 | [[korvax]] | - Router/Gateway
-2 | [[steve]] | - Wireless Access Point
-3 | [[Labesquire]] | - AD Server
-5 | [[jeorg]] | - Router/Gateway
+1 | [[korvax]] | Router/Gateway
+2 | [[steve]] | Wireless Access Point
+3 | [[Labesquire]] | AD Server
+5 | [[jeorg]] | Router/Gateway
 101 | [[protoss]] | Public Access Linux Machine
 102 | [[BzeSD]] | Public Access UNIX Machine
 103 | Unnamed Gentoo Machine | Public Access Linux Machine
@@ -113,8 +113,8 @@ IP | Device | Purpose
 
 IP | Device | Purpose
 --- | --- | ---
-1 | [[korvax]] | - Router/Gateway
-5 | [[jeorg]] | - Router/Gateway
+1 | [[korvax]] | Router/Gateway
+5 | [[jeorg]] | Router/Gateway
 101 | [[turbo]] | Gateway 2000 486DX-33V (Windows)
 101 | [[Toaster]] | Gateway 2000 486DX-33V (Debian)
 102 | [[sonic]] | Power Macintosh G4
@@ -125,8 +125,8 @@ IP | Device | Purpose
 
 IP | Device | Purpose
 --- | --- | ---
-1 | [[Korvax]] | - Router/Gateway
-5 | [[jeorg]] | - Router/Gateway
+1 | [[Korvax]] | Router/Gateway
+5 | [[jeorg]] | Router/Gateway
 101 | [[Scott]] | Worker Node
 102 | [[Virgil]] | Worker Node
 103 | [[Alan]] | Worker Node
