@@ -33,6 +33,8 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * NFS server
 * [[Labesquire]]
     * Active Directory Server (For Windows Machines)
+* [[MacStack]]
+    * Local LLM Distributed Cluster
 * [[Malignity]]
     * Fallback IPA server
     * Fallback Internal DNS Server
@@ -83,6 +85,18 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Merlin]]
     * GPU node
 
+
+### MacStack
+* [[Scott]]
+    * Worker Node
+* [[Virgil]]
+    * Worker Node
+* [[Alan]]
+    * Worker Node
+* [[Gordon]]
+    * Unallocated
+* [[John]]
+    * Root Node
 
 ### Other
 
