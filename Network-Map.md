@@ -119,7 +119,7 @@ IP | Device | Purpose
 103 | Unnamed | SUN SparcStation 10
 
 ### Internal Network 4 (MacStack)
-2 - 100 is DHCP
+10 - 100 is DHCP
 
 IP | Device | Purpose
 --- | --- | ---
