@@ -13,15 +13,17 @@ VLAN | Range | Use
 
 ## Upstream DNS
 
-DNS servers for the university can be found at `###.###.7.6`, `###.###.2.1`, `###.###.224.6`, and `###.###.27.5`. Be advised that this list is quite old and non-exhaustive. Our DNS should be used for most applications, and can be found at `###.###.167.66` and `###.###.167.67`.
+DNS servers for the university can be found at `###.###.7.6`, `###.###.2.1`, `###.###.224.6`, and `###.###.27.5`.  ~~Be advised that this list is quite old and non-exhaustive.~~ This list was up-to-date as of S2026, when surprisingly, only `###.###.16.189` was found to be out of service.  Our DNS should be used for most applications, and can be found at `###.###.167.66` and `###.###.167.67`.
+
 
 ## Network Infrastructure
 
-The main network switch in the server rack is a 1 Gbps switch owned by IT. The main switch is where all of our servers plug into. This is connected to a 1 Gbps link that goes up to an identical switch that serves floor and provides our connection to the greater university and broader internet. Back in the lab, the main switch has a 1 Gbps link to our router ([[korvax]]). [[korvax]] provides DHCP to the 220 VLAN, as well as the three internal networks, one for the [[Roundtable]] (`$$$.$$$.1.0/24`), one for the general lab machines (`$$$.$$$.2.0/24`), and one for the older lab computers (`$$$.$$$.3.1/24`).
+The main network switch in the server rack is a 1 Gbps switch owned by IT. The main switch is where all of our servers plug into. This is connected to a 1 Gbps link that goes up to an identical switch that serves floor and provides our connection to the greater university and broader internet. Back in the lab, the main switch has a 1 Gbps link to our router ([[korvax]]). [[korvax]] provides DHCP to the 220 VLAN, as well as the four internal networks, one for the [[Roundtable]] (`$$$.$$$.1.0/24`), one for the general lab machines (`$$$.$$$.2.0/24`), one for the older lab computers (`$$$.$$$.3.0/24`), and one for the MacStack (`$$$.$$$.4.0/24`).
 
 [[Korvax]] is connected via a gigabit link to Roundtable, via a switch inside the secondary rack.  
 [[Korvax]] is connected via a gigabit link to the lab machines, via a dummy switch on the bottom of red shelf. 
-[[Korvax]] is also connected via a 10 mbps half-duplex link to the older lab machines [[Turbo]] [[Sonic]] and the SparcStation 10, via a fast ethernet switch located beneath the Silicon Graphics Indigo, immediately beside the SparcStation.     
+[[Korvax]] is also connected via a 100 mbps link to the older lab machines [[Turbo]] [[Sonic]] and the SparcStation 10, via a fast ethernet switch located beneath the Silicon Graphics Indigo, immediately beside the SparcStation.     
+[[Korvax]] is also connected via a 100 mbps link to the Mac Stack, via a fast ethernet switch located behind behind the Power Mac G5 that holds the MacStack.  
 A secondary switch for the 220 VLAN, located atop the secondary rack, is connected via a gigabit link, for all the servers in the secondary rack that need to be connected to the 220 VLAN, to avoid excessive cables.  
 
 Our gateway is `###.###.220.250` for the main VLAN and `###.###.167.65` for the DMZ. 
