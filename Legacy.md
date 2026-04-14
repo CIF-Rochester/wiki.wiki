@@ -83,4 +83,5 @@ All of the information here pertains to servers or services that are no longer i
 * [[Updating SSL Certificates]]
 * [[Using the FOG Image Server]]
 * [[Using WebAuth]]
+* [[Windows LDAP Authentication]]
 
