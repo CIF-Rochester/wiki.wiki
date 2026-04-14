@@ -17,5 +17,5 @@ It is not uncommon to find useful equipment in these locations around campus.  C
 **B&L**
 * On the fourth floor of B&L at the end of the hallway closest to Harkness and Gavett, there is often a pile of electronics in front of one of the labs. ~~It can be decent and seems to be more consistent than Hopeman.~~  Unfortunately, as of Spring 2024, this spot is no longer viable as it has been replaced with a big sign reading "Do not place electronic junk here."
 
-**Contact IT**
-* In the past, CIF has received generous donations from various IT departments around campus.  I would especially recommend emailing ECM (Event and Classroom Management) as much of the outgoing electronics passes through them.  Most recently (as of Spring 2025), CIF received 4 Alienware Area 51 PCs, each with i7 or better and dual GTX 1080, as well as a 2013 trash can Mac.
+**Contact IT/ECM**
+* In the past, CIF has received generous donations from various IT departments around campus.  I would especially recommend emailing ECM (Event and Classroom Management) as much of the outgoing electronics passes through them.  Most recently (as of Spring 2025), CIF received 4 Alienware Area 51 PCs, each with i7 or better and dual GTX 1080, as well as a 2013 trash can Mac.  Later on (F2026), CIF received even more from ECM in the form of a few Alienware PCs, many Dell Optiplexes (Which have, since become Roundtable and Zeta), and many all-in-ones (May of which have become monitors).  
