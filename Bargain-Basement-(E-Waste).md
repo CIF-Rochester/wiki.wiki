@@ -19,3 +19,7 @@ It is not uncommon to find useful equipment in these locations around campus.  C
 
 **Contact IT/ECM**
 * In the past, CIF has received generous donations from various IT departments around campus.  I would especially recommend emailing ECM (Event and Classroom Management) as much of the outgoing electronics passes through them.  Most recently (as of Spring 2025), CIF received 4 Alienware Area 51 PCs, each with i7 or better and dual GTX 1080, as well as a 2013 trash can Mac.  Later on (F2026), CIF received even more from ECM in the form of a few Alienware PCs, many Dell Optiplexes (Which have, since become Roundtable and Zeta), and many all-in-ones (May of which have become monitors).  
+
+
+
+One would be surprised what you can acquire, and what people would be willing to give you!  Many PCs (And, indeed, many things in the CIF Lab) have been acquired over the course of my tenure here, which help us operate upwards and onwards!  
