@@ -7,10 +7,11 @@ Component | Specs
 --- | ---
 System | Alienware M17 R3
 CPU | Intel i9-10980HK @5.3GHz
-Cores/Threads | 6/6
+Cores/Threads | 8/16
 RAM | 32GB
-Main Storage | 500GB Toshiba nvme SSD
-GPU | Nvidia GTX 2080 Super (laptop)
+Main Storage | 512GB SK Hynix NVME SSD
+GPU 1 | Nvidia GTX 2080 Super (laptop)
+GPU 2 | Intel UHD Graphics @ 1.25 GHz
 OS | Fedora 43 KDE
 
 ## Installation
