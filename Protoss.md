@@ -16,4 +16,4 @@ OS | Fedora 43 KDE
 - OS installer
 - Standard cifadmin account
 
-See, [Setting up a new Lab Computer](https://github.com/CIF-Rochester/wiki/wiki/Setting-up-a-new-Lab-Computer)
+See, [Setting up a new Lab Computer](https://github.com/CIF-Rochester/wiki/wiki/Setting-up-a-new-Lab-Computer), specifically steps related to Fedora.
