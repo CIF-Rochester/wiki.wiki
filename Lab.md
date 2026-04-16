@@ -20,6 +20,7 @@ If you have any issues or have ideas for improving the lab, please either talk t
 - [[Eora]]
 - [[BzeSD]]
 - Unnamed Gentoo Machine
+- [[PortablePower]]
 
 ### Vintage/Old Computers
 - [[Turbo]]/[[Toaster]]
