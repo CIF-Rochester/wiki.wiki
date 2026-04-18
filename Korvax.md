@@ -5,13 +5,16 @@ DHCP on 220 VLAN
 DHCP on Internal Network 1
 DHCP on Internal Network 2
 DHCP on Internal Network 3
+DHCP on Internal Network 4
 NAT for Internal Network 1
 NAT for Internal Network 2
 NAT for Internal Network 3
+NAT for Internal Network 4
 Server Monitor
 Auto Updater
 Fire tracker
 Todo
+Password Portal
 Other Misc Python Scripts.  
 
 
@@ -34,7 +37,7 @@ OS | Debian 13
 
 Let me just start the setup page by saying, I hate Systemd (more on this in a sec).  Korvax has a lot of network ports.  When it came to us, it had 4 SFP+ ports (Fiber), and 4 General RJ45 Gigabit ports.  Two of the SFP ports were removed, on account of CIF not having anything to connect fiber to (And not having any fiber to connect to).  
 
-As of this moment, Korvax has 6 total network ports (2 SFP+, 4 RJ45).  Due to what we're doing with Korvax, this is pretty much perfect, since we have 3 internal networks.  Unfortunately, Systemd is a really stupid program, and, upon each startup, renames every network port to something rather random (Not even persistent upon rebooting).  This is, obviously, non-ideal.  So, before we do anything else, we need to fix this, which is surprisingly not difficult to do on Debian.  
+As of this moment, Korvax has 10 total network ports (2 SFP+, 4 RJ45, and 4 more RJ45 on an extention card).  Due to what we're doing with Korvax, this is pretty much perfect, since we have 4 internal networks.  Unfortunately, Systemd is a really stupid program, and, upon each startup, renames every network port to something rather random (Not even persistent upon rebooting).  This is, obviously, non-ideal.  So, before we do anything else, we need to "fix" this, which is surprisingly not difficult to do on Debian.  This is, to say, that this fix *helps* in that only a few things get moved around, instead of everything.  
 
 To do this, edit /etc/default/grub
 ```sudo nano /etc/default/grub```
@@ -46,7 +49,7 @@ Then,
 and, 
 ```sudo reboot -h now```
 
-And now, the names should  in the eth[0-6] scheme!  Everything else on this page presumes that you've done this.  
+And now, the names should  in the eth[0-9] scheme!  Everything else on this page presumes that you've done this.  
 
 ## Setting IP addresses: 
 Edit /etc/network/interfaces
