@@ -66,7 +66,7 @@ IP | Device | Purpose
 70 | [[Debian]] | Debian Mirror
 
 ### Internal Network 1 (Roundtable)
-10- 50 is DHCP
+10- 75 is DHCP
 
 IP | Device | Purpose
 --- | --- | ---
