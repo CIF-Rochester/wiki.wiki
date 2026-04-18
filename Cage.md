@@ -18,11 +18,15 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Gandalf]]
     * Cardreader computer, Optiplex next to entrance of the lab
     * Print Server
+* [[Grej]]
+    * Unallocated
 * [[Hosnian]]
     * Minecraft/Game server service
+* [[Jeorg]]
+    * Backup for everything Korvax does.  
 * [[Korvax]]
-    * Router for Internal Network 1, 2, & 3. 
-    * DHCP for 220 VLAN AND Internal Network 1, 2, & 3 
+    * Router for Internal Network 1, 2, 3, & 4. 
+    * DHCP for 220 VLAN AND Internal Network 1, 2, 3, & 4
     * Server Monitor
     * Auto-updater
     * Anderson Fire Alarm Monitor
