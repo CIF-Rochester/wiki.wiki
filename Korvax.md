@@ -1,21 +1,21 @@
 Korvax is a bit of a general-purpose server for us.  It was purchased in Spring 2026, when we were in rather desperate need of a new server, as many of ours were actively decaying (And it seemed unlikely to get any through the University).  
 
 As of right now, it does the following: 
-DHCP on 220 VLAN
-DHCP on Internal Network 1
-DHCP on Internal Network 2
-DHCP on Internal Network 3
-DHCP on Internal Network 4
-NAT for Internal Network 1
-NAT for Internal Network 2
-NAT for Internal Network 3
-NAT for Internal Network 4
-Server Monitor
-Auto Updater
-Fire tracker
-Todo
-Password Portal
-Other Misc Python Scripts.  
+DHCP on 220 VLAN <br>
+DHCP on Internal Network 1 <br>
+DHCP on Internal Network 2 <br>
+DHCP on Internal Network 3 <br>
+DHCP on Internal Network 4 <br>
+NAT for Internal Network 1 <br>
+NAT for Internal Network 2 <br>
+NAT for Internal Network 3 <br>
+NAT for Internal Network 4 <br>
+Server Monitor <br>
+Auto Updater <br>
+Fire tracker <br>
+Todo <br>
+Password Portal <br>
+Other Misc Python Scripts. <br>
 
 
 
@@ -293,6 +293,8 @@ Put the following in ```/etc/apache2/sites-enabled/todo.conf```
 
 Then, of course, you'll need to populate todo with all of the proper things in which we need to still do!  In an ideal world, there will be a backup of .md files to which you can use to populate everything.  If not, otterwiki allows you edit files directly (And add them, as you would expect from a wiki).  
 
+## Password Portal
+Todo Later (Really, it'll get uploaded to a github project)
 
 ## Status
 Todo later (I'm a trustworthy Fellow)
