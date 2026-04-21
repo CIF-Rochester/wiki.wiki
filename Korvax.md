@@ -196,13 +196,105 @@ Then, of course, enable and start kea-dhcp4-server!
 
 Make sure it's running, of course, and make sure that it is actually serving DHCP to the 220 vlan, as well as Internal Networks 1, 2, and 3.  
 
-## Status
+## Fire
 Todo later (I swear I'll get to it)
 
-## Fire
-Todo later (Really... I'll get to it)
-
 ## Todo
+Most of this section is derived from https://otterwiki.com/Installation, specifically under the "From source as WSGI application with uwsgi" section.  
+
+First things first, you need to install a few packages 
+```
+sudo apt install git build-essential python3-dev python3-venv
+```
+
+The standard I set was to put all the data for otterwiki inside of the home directory of a dedicated otterwiki user.  Since Korvax is set up have NFS directories in the /home directory, the standard for that user is /home_local/otterwiki.  
+
+To add the new user, 
+```
+sudo useradd -m -d /home_local/otterwiki username
+```
+
+I'd recommend you continue from this point as the otterwiki user, to do this first elevate your session to root, then su to otterwiki, then of course change your directory to the new user's home
+```
+su - 
+su otterwiki
+cd /home_local/otterwiki
+```
+
+Next, you'll have to clone the otterwiki repository and change into the directory of that cloned repo.  
+
+```
+git clone https://github.com/redimp/otterwiki.git
+cd otterwiki
+```
+
+You'll then need to create and initialize the place where our data lives.  
+
+```
+mkdir -p app-data/repository
+git init -b main app-data/repository
+``` 
+
+Then, you'll need to add some stuff to a settings.cfg file. 
+```
+echo "REPOSITORY='${PWD}/app-data/repository'" >> settings.cfg
+echo "SQLALCHEMY_DATABASE_URI='sqlite:///${PWD}/app-data/db.sqlite'" >> settings.cfg
+echo "SECRET_KEY='$(python3 -c 'import secrets; print(secrets.token_hex())')'" >> settings.cfg
+```
+
+Next, we'll have to create a virtual environment in Python.  
+
+```
+python3 -m venv venv
+./venv/bin/pip install -U pip uwsgi
+./venv/bin/pip install .
+```
+
+Next, you'll be able to create a systemd service to start everything up for you! 
+
+Put the following in ```/etc/systemd/system/otterwiki.service``` 
+```
+[Unit]
+Description=uWSGI server for An Otter Wiki
+
+[Service]
+User=otterwiki
+Group=otterwiki
+Environment=OTTERWIKI_SETTINGS=/home_local/otterwiki/otterwiki/settings.cfg
+ExecStart=/home_local/otterwiki/otterwiki/venv/bin/uwsgi --http 127.0.0.1:8080 --enable-threads --die-on-term -w otterwiki.server:app
+SyslogIdentifier=otterwiki
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Then, of course, reload systemd, enable and start it.  
+```
+systemctl daemon-reload
+systemctl start otterwiki.service
+systemctl enable otterwiki.service
+```
+
+Run ```systemctl status otterwiki.service``` and look for errors (Something somewhere probably caused some problem).  
+
+Once here, open up ```http://IP_ADDRESS:8080``` in your web browser, and set up a new account (This account will have admin privileges).  From here, you can also configure other bits of the wiki to make it look nicer.  
+
+Once everything is all set up, you need to set up a new reverse proxy rule with Apache.  
+Put the following in ```/etc/apache2/sites-enabled/todo.conf```
+
+```
+<VirtualHost *:80>
+    ServerName todo.cif.rochester.edu
+    ProxyPreserveHost On
+    ProxyPass / http://localhost:8080/
+    ProxyPassReverse / http://localhost:8080/
+</VirtualHost>
+```
+
+Then, of course, you'll need to populate todo with all of the proper things in which we need to still do!  In an ideal world, there will be a backup of .md files to which you can use to populate everything.  If not, otterwiki allows you edit files directly (And add them, as you would expect from a wiki).  
+
+
+## Status
 Todo later (I'm a trustworthy Fellow)
 
 ## Random Internal Websites
