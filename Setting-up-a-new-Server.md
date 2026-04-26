@@ -105,6 +105,7 @@ import time
 import socket
 import requests
 import psutil
+import subprocess
 
 SERVER = "http://status.cif.rochester.edu:5000/ingest"
 HOSTNAME = socket.gethostname()
@@ -115,6 +116,7 @@ os = "Unknown"
 for line in lines:
     if line.startswith("NAME="):
         os = line[(line.index('\"') + 1):line.rindex('\"')]
+services = []
 while True:
     payload = {
         "name": HOSTNAME,
@@ -122,8 +124,15 @@ while True:
         "mem": psutil.virtual_memory().percent,
         "disk": psutil.disk_usage(__file__).percent,
         "os": os,
-        "status": "Active"
+        "status": "Active",
+        "services": []
     }
+    for service in services:
+        stdout = subprocess.run(f'systemctl status {service}'.split(' '), stdout=subprocess.PIPE, encoding="utf-8").stdout.split('\n')
+        for line in stdout:
+            if 'Active: ' in line:
+                payload['services'].append({'name': service, 'status': line.split(';')[0][13:]})
+    print(payload)
     try:
         requests.post(SERVER, json=payload, timeout=2)
     except Exception:
@@ -131,6 +140,7 @@ while True:
 
     time.sleep(1)
 ```
+If the server is running certain services that should be monitored, add the full service name into the services list.
 
 Configure the virtual environment.  You may need to install the python pip and/or virtual environment packages.
 ```
