@@ -132,7 +132,6 @@ while True:
         for line in stdout:
             if 'Active: ' in line:
                 payload['services'].append({'name': service, 'status': line.split(';')[0][13:]})
-    print(payload)
     try:
         requests.post(SERVER, json=payload, timeout=2)
     except Exception:
