@@ -75,6 +75,14 @@ iface enp5s0f3 inet static
         netmask 255.255.255.0
         dns-nameservers ###.###.220.29 ###.###.220.28
         dns-search cif.rochester.edu
+
+allow-hotplug enp5s0f0
+iface enp5s0f0 inet static
+        address $$$.$$$.6.5/24
+        netmask 255.255.255.0
+        dns-nameservers ###.###.220.29 ###.###.220.28
+        dns-search cif.rochester.edu
+
 ```
 
 
@@ -115,18 +123,18 @@ Jeorg is set up to be a complete backup of [[Korvax]], in a way for high availab
                     "this-server-name": "jeorg",
                     "mode": "hot-standby",
                     "heartbeat-delay": 10000,
-                    "max-response-delay": 60000,
-                    "max-ack-delay": 5000,
-                    "max-unacked-clients": 0,
-                    "max-rejected-lease-updates": 10,
+                    "max-response-delay": 10000,
+#                    "max-ack-delay": 5000,
+                    "max-unacked-clients": 1,
+                    "max-rejected-lease-updates": 1,
                     "peers": [{
                         "name": "korvax",
-                        "url": "http://###.###.220.2:8005/",
+                        "url": "http://$$$.$$$.6.6:8005/",
                         "role": "primary",
                         "auto-failover": true
                     }, {
                         "name": "jeorg",
-                        "url": "http://###.###.220.5:8005/",
+                        "url": "http://$$$.$$$.6.5:8005/",
                         "role": "standby",
                         "auto-failover": true
                     }]
