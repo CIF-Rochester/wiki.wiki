@@ -6,7 +6,6 @@ All reference documentation not specific to one machine can be found here.
 * [[DNS Management]]
 * [[Setting up an IPA Client]]
 * [[Website Management]]
-* [Mailing List Management](Managing-the-Mailing-List)
 * [[Setting up a new Lab Computer]]
 * [[Setting up a new Windows Lab Computer]]
 * [[Setting up a new Server]]
