@@ -8,6 +8,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[ben]] (F 2025)
 * [[Black Mesa]] (S 2026)
 * [[Brother HL-2270]]
+* [[BzeSD]] (S 2026)
 * [[CIFAFS]] (S 2020)
 * [[Citadel]] (S 2026)
 * [[Conspire]] (2016-17)
