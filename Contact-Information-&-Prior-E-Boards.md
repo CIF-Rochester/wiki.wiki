@@ -1,22 +1,36 @@
 Should you need to contact a member of the current Executive Board, you can reach them at cif_board@u.rochester.edu or urcomputerinterestfloor@gmail.com
 
 ## Current Executive Board Members:
-**President**:  Winter Nakhwa ('26) (January-March) & Rory Brennan-Jones ('26) (March-December) & Ehren Collins ('27) (January '26-Present)
+**President**:  Ehren Collins ('27) 
 
-**Logistics**: Eva Frontier ('27) (January-April) & Leo Leider ('27) (April-Present)
+**Logistics**: Leo Leider ('27)
 
 **Sec-Tres**: Matthew Jones ('27)
 
-**Senior Tech Director**: Ehren Collins ('27) (January- January '26) & Jacob Greenberg (January '27 - Present)
+**Senior Tech Director**: Sam White ('28)
 
-**Junior Tech Director**: Leo Leider ('27) (January-April) & Sam White ('28) (April-Present)
+**Junior Tech Director**: Steven DeBenedittis (’29) 
 
-**Marketing Director**: Saul Cardona ('27) (January - December) & Timothy Tidd (`27) (January '27 - Present)
-
-It is worth mentioning that a constitutional amendment was passed during this year, making board terms coincide with the academic calendar.  When this occurred, it made this board term last for 3 semesters instead of the normal 2.  
+**Marketing Director**: Timothy Tidd (`27) 
 
 
 ## Past E-Boards:
+
+### F2025- S2026
+**President**:  Winter Nakhwa ('26) (January '25 - March '25) & Rory Brennan-Jones ('26) (March '25 - December '25) & Ehren Collins ('27) (January '26 - May '26)
+
+**Logistics**: Eva Frontier ('27) (January '25 - April '25) & Leo Leider ('27) (April '25 - May '26)
+
+**Sec-Tres**: Matthew Jones ('27)
+
+**Senior Tech Director**: Ehren Collins ('27) (January '25 - January '26) & Jacob Greenberg ('26) (January '26 - May '26)
+
+**Junior Tech Director**: Leo Leider ('27) (January '25 - April '25) & Sam White ('28) (April '25 - May '26)
+
+**Marketing Director**: Saul Cardona ('27) (January '25 - December '25) & Timothy Tidd (`27) (January '26 - May '26)
+
+It is worth mentioning that a constitutional amendment was passed during this year, making board terms coincide with the academic calendar.  When this occurred, it made this board term last for 3 semesters instead of the normal 2.  
+
 
 ### 2024
 **President**: Winter Nakhwa ('26)
