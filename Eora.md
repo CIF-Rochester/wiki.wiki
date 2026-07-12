@@ -2,7 +2,9 @@ Eora was originally a lab machine.  However it had been reassigned to be CIF's m
 
 Eora was CIF's Primary Public DNS server. It was a very short lived, and was only on for about 2-3 months between the end of 2025 and 2026.  It was fully taken offline on January 25nd, 2026, and replaced by [abbott](https://github.com/CIF-Rochester/wiki/wiki/costello)
 
-After it's duty as a DNS server had been finished, it had been returned to it's rightful place as a lab computer, serving as the computer connected to the main projector in the lab.  
+~~After it's duty as a DNS server had been finished, it had been returned to it's rightful place as a lab computer, serving as the computer connected to the main projector in the lab.~~
+
+As is tradition for Eora (or so it seems at this point), it was taken out of retirement (again), to serve as a standby server on the 167 VLan during summer of 2026.  This is planned to be temporary, and should be transitioned out of this role come fall of 2026.  
 
 ## Hardware
 Component | Specs
@@ -15,6 +17,10 @@ Storage | 500gb HDD
 IPs | ```###.###.220.???```
 GPU | Integrated
 OS | Debian 13 
+
+## Installation for Standby server.  
+
+Install Debian.  Create cifadmin user.  That is all.  Literally nothing was done here except install Debian.  If anything else is needed during the summer, it can be installed as need be.  
 
 ## Installation For Lab Stuff
 
