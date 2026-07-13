@@ -48,6 +48,7 @@ IP | Device | Purpose
 37 | [[trantor]] | printer/print server
 40 | [[statler]] | Learning Server (For Tech Seminars)
 41 | [[waldorf]] | Unallocated.  
+98 | [[Gordon]] | Water Watch & Summer Access management
 99 | [[gandalf]] | card reader
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
@@ -63,7 +64,8 @@ IP | Device | Purpose
 67 | [[costello]] | DNS fallback
 68 | [[omega]] | website
 69 | [[ward]] | DDOS Potection
-70 | [[Debian]] | Debian Mirror
+70 | [[Debian]] | Debian Mirror (Also known as Mirror internally)
+71 | [[Eora]] | Standby DMZ server.  
 
 ### Internal Network 1 (Roundtable)
 10- 75 is DHCP
@@ -134,5 +136,5 @@ IP | Device | Purpose
 101 | [[Scott]] | Worker Node
 102 | [[Virgil]] | Worker Node
 103 | [[Alan]] | Worker Node
-104 | [[Gordon]] | Unallocated
+104 | [[Gordon]] | Unallocated (This was moved to 220.98, but I'm keeping it here for a moment)
 105 | [[John]] | Root Node
