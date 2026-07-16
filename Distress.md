@@ -42,7 +42,7 @@ Distress is hosted on an older HP enterprise server (I say older, but it is actu
 
 When possible, make any changes to the IPA server on [[Citadel]] instead. Adding accounts and other actions can be flaky on Distress directly.
 
-##Installation
+## Installation
 
 Install Rocky Linux 10.  
 
