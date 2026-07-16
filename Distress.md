@@ -26,7 +26,7 @@ You can visit https://distress.cif.rochester.edu to view the FreeIPA WebUI, thou
 
 ## Installation 
 
-Please look at [[Making a FreeIPA replica]] to see how [[Distress]] was made, 
+Please look at [[Making a FreeIPA replica]] to see how [[Distress]] was made, how to make another replica if the need arises, and how to promote that replica to be the master.  Please, always have at least one replica (And a backup) of your IPA server.  I cannot stress the importance of having backups of this enough...
 
 ## Random Quirks.  
 
