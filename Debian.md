@@ -1,10 +1,12 @@
-[[Debian]] is CIF's Debian Mirror, located at http://debian.cif.rochester.edu.  In Spring 2026, it became pertinent to create a Debian mirror for internal use (We had 30 Debian computers, which were using Binghamton's Debian mirror (http://debian.cs.binghamton.edu), which is rather far away from our location, and would frequently go down when we were trying to update things).  
+[[Debian]] is CIF's Debian Mirror, located at http://debian.cif.rochester.edu.  In Spring 2026, it became pertinent to create a Debian mirror for internal use (We had 30 Debian computers, which were using Binghamton's Debian mirror (http://debian.cs.binghamton.edu), which is rather far away from our location, and would frequently go down when we were trying to update things).  As of Summer 2026, Binghamton stopped their mirror service.  
 
 When we were creating the Debian mirror, we figured it would be a rather fun endeavor to make it public, so CIF members (And indeed anyone in Rochester and beyond) could use our mirror for fast (And hopefully reliable) service.  A request was made in Spring 2026 to add it to Debian's official list of mirrors-- a request we are still waiting to hear back from.  See: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1130559
 
 To use the mirror on Debian 13, 12, or 11, simply use http://debian.cif.rochester.edu/debian, as you would for any other mirror in your apt sources.list file.  
 
-The hardware our Debian mirror runs on was previously known as [[Black Mesa]].  It is presently kerberized
+Prior to July 2026, the upstream mirror for CIF's main Debian mirror (/debian) was debian.csail.mit.edu.  However, they impose a limit of 20 rsync connections at any given time (Which people were frequently "hogging", thereby making our mirror throw many errors, and quickly become out of date).  This was rectified by pulling data from mirrors.lug.mtu.edu instead.  
+
+The hardware our Debian mirror runs on was previously known as [[Black Mesa]].  
 
 
 ## Hardware
@@ -21,11 +23,9 @@ OS | Debian 13
 PSU Count | x2
 
 ## What do we mirror?
-Presently, [[Debian]] mirrors 4 major things /debian, /archive, /debian-security, and /ports.  
+Presently, [[Debian]] mirrors 3 major things /debian, /debian-security, and /ports.  
 
 /debian is the standard Debian archive, currently serving; amd64 (x86_64), i386 (x86), arm64, ppc64el, and riscv64.  Currently, this supports Debian 13, 12, 11, sid, unstable, and things of the like. 
-
-/archive is a partial mirror of the debian archive, going all the way back to 0.93R6.  It supports amd64 (x86_64), i386 (x86), arm64, armhf, armel, mips64el, mipsel, mips, powerpc, ppc64el, and riscv64.  We did not intend to have so many, but we made a wee bit of a mistake, and kind of just went with it.  We do not include debian_debug in this mirror.  
 
 /debian-security is a mirror of the Debian security archive currently serving; amd64 (x86_64), i386 (x86), arm64, ppc64el, and riscv64. Currently, this supports Debian 13, 12, 11, sid, unstable, and things of the like. 
 
@@ -75,13 +75,11 @@ nano mirror-update.sh
 ```
 #!/bin/bash
 
-CONF_NAMES=("debian" "debian-security" "archive" "ports")
-
+CONF_NAMES=("debian" "debian-security" "ports")
 for name in "${CONF_NAMES[@]}"; do
     echo "Syncing /mirror/$name . . . "
-    cp /home/archvsync/etc/ftpsync/$name.conf /home/archvsync/etc/ftpsync.conf
-    /home/archvsync/bin/ftpsync sync:all
-    # put commands here
+    cp /home/archvsync/.config/ftpsync/$name.conf /home/archvsync/.config/ftpsync/ftpsync.conf
+    /home/archvsync/bin/ftpsync-cron
 done
 ```
 Then, make it executable
@@ -89,58 +87,51 @@ Then, make it executable
 sudo chmod +x mirror-update.sh
 ```
 
-Then, we have to copy our conf files to the desired location, which is ~/etc/ftpsync/$NAME.conf
+Then, we have to copy our conf files to the desired location, which is ~/.config/ftpsync.  The canonical location used to be ~/etc/ftpsync/, but was switched sometime in summer of 2026, for reasons.  /shrug.  
 
 So, for /debian
 ```
-nano ~/etc/ftpsync/debian.conf
+nano ~/.config/ftpsync/debian.conf
 ```
 ```
 MIRRORNAME=`hostname -f`
 TO="/mirror/debian"
+INFO_MAINTAINER="CIF Senior Tech Director <cif_seniortechdirector@u.rochester.edu>"
 RSYNC_PATH="debian"
-RSYNC_HOST=debian.csail.mit.edu
-LOGDIR="${BASEDIR}/log"
+RSYNC_HOST=mirrors.lug.mtu.edu
+LOGDIR="debian/log"
 ARCH_EXCLUDE="alpha armel armhf hppa hurd-i386 ia64 kfreebsd-amd64 kfreebsd-i386 m68k mipsel mips s390 s390x sh sparc powerpc"
 ```
 
-For /archive
-```
-nano ~/etc/ftpsync/archive.conf
-```
-```
-MIRRORNAME=`hostname -f`
-TO="/mirror/archive"
-RSYNC_PATH="debian-archive"
-RSYNC_HOST=rsync.archive.debian.org
-LOGDIR="${BASEDIR}/log"
-EXCLUDE="--exclude=debian-debug*"
-ARCH_EXCLUDE="alpha arm armel armhf hppa hurd-i386 ia64 kfreebsd-amd64 kfreebsd-i386 m68k mipsel mips powerpc s390 s390x sh sparc"
-```
 For /debian-security
 ```
-nano ~/etc/ftpsync/debian-security.conf
+nano ~/.config/ftpsync/debian-security.conf
 ```
 ```
 MIRRORNAME=`hostname -f`
 TO="/mirror/debian-security"
+INFO_MAINTAINER="CIF Senior Tech Director <cif_seniortechdirector@u.rochester.edu>"
 RSYNC_PATH="debian-security"
 RSYNC_HOST=rsync.security.debian.org
-LOGDIR="${BASEDIR}/log"
+LOGDIR="debian-security/log"
 ARCH_EXCLUDE="alpha armel armhf hppa hurd-i386 ia64 kfreebsd-amd64 kfreebsd-i386 m68k mipsel mips s390 s390x sh sparc powerpc"
 ```
 
 For /ports
 ```
-nano ~/etc/ftpsync/ports.conf
+nano ~/.config/ftpsync/ports.conf
 ```
 ```
 MIRRORNAME=`hostname -f`
 TO="/mirror/ports"
+INFO_MAINTAINER="CIF Senior Tech Director <cif_seniortechdirector@u.rochester.edu>"
 RSYNC_PATH="debian-ports"
-RSYNC_HOST=ftp.de.debian.org
-LOGDIR="${BASEDIR}/log"
+RSYNC_HOST=debian.inf.tu-dresden.de
+LOGDIR="ports/log"
 EXCLUDE="--exclude=debian-debug*"
+ARCH_INCLUDE="amd64 i386 powerpc ppc64 sparc64"
+#ARCH_EXCLUDE="alpha armel armhf hppa hurd-i386 ia64 kfreebsd-amd64 kfreebsd-i386 m68k mipsel mips s390 s390x sh sparc powerpc"
+
 ```
 
 I'd recommend you download everything before going through with the next step.  It will take *ages* to download everything (You are downloading nearly 3.5TB from all over the world, often as far as Denmark!  This process took a few days for us, so take that as you will.  
@@ -150,7 +141,7 @@ Now, you need to set it up as a crontab!  (Namely, so we sync everything up ever
 crontab -e
 ```
 ```
- * */6 * * * /home/archvsync/mirror-update.sh
+38 * * * * /home/archvsync/mirror-update.sh
 ```
 
 Now, you get to have apache forward your files to the internet!  
@@ -318,8 +309,25 @@ Consequently, the A record that exists in [[Distress]] for [[Debian]] must point
 
 
 
+## Old Stuff: 
 
+At one point in time, we experimented with mirroring the Debian Archive (For things prior to Debian 11).  As of Spring 2026, it was decided that we simply did not have the resources to host any part of this archive, so the experiments were ended.  The following paragraph is included FOR HISTORICAL REASONS ONLY.  
 
+/archive is a partial mirror of the debian archive, going all the way back to 0.93R6.  It supports amd64 (x86_64), i386 (x86), arm64, armhf, armel, mips64el, mipsel, mips, powerpc, ppc64el, and riscv64.  We did not intend to have so many, but we made a wee bit of a mistake, and kind of just went with it.  We do not include debian_debug in this mirror.  
+
+A config file For /archive.  Note, as of Summer 2026, this is no longer necessary.  Do not include this file in a production server, unless you have a lot of spare storage to mess around with.  
+```
+nano ~/etc/ftpsync/archive.conf
+```
+```
+MIRRORNAME=`hostname -f`
+TO="/mirror/archive"
+RSYNC_PATH="debian-archive"
+RSYNC_HOST=rsync.archive.debian.org
+LOGDIR="${BASEDIR}/log"
+EXCLUDE="--exclude=debian-debug*"
+ARCH_EXCLUDE="alpha arm armel armhf hppa hurd-i386 ia64 kfreebsd-amd64 kfreebsd-i386 m68k mipsel mips powerpc s390 s390x sh sparc"
+```
 
 
 
