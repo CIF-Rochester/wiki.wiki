@@ -20,6 +20,26 @@ PSU Count | 1
 
 # Usage
 
+[[Distress]] is the our primary IPA server.  Please interact with it to make changes to user accounts, DNS entries, and things of the like.  Most external tools are set up to interact with [[Distress]], since interacting with [[malignity]] (The secondary), can be a bit flaky, due to how FreeIPA is designed.  
+
+You can visit https://distress.cif.rochester.edu to view the FreeIPA WebUI, though you will be presented with a warning about self-signed certificates.  Accept this warning, and you'll be able to see it.  
+
+## Installation 
+
+Please look at [[Making a FreeIPA replica]] to see how [[Distress]] was made, 
+
+## Random Quirks.  
+
+Distress is hosted on an older HP enterprise server (I say older, but it is actually one of the newest things in the lab!).  It has something called ilO installed, which is HPs variant of a management OS for their devices.  On Distress this is disabled, as it is somewhat of a security vulnerability, and IT/Vulnerability Management does not terribly like that fact.  
+
+
+
+
+
+# OLD
+
+##  Usage
+
 When possible, make any changes to the IPA server on [[Citadel]] instead. Adding accounts and other actions can be flaky on Distress directly.
 
 ##Installation
