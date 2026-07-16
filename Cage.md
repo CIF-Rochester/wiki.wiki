@@ -18,6 +18,8 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Gandalf]]
     * Cardreader computer, Optiplex next to entrance of the lab
     * Print Server
+* [[Gordon]]
+    * Lab Monitor.  
 * [[Grej]]
     * Unallocated
 * [[Hosnian]]
