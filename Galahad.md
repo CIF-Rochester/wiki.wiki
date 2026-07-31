@@ -8,7 +8,7 @@ CPU | Intel Core i7-6700 (8) @ 4.00 GHz
 Cores/Threads | 4 Cores, 8 Threads
 RAM | 16 GB DDR4
 Storage | 256GB SATA drive.  
-IP | eno1: `$$$.$$$.1.102`
+IP | eno1: `$$$.$$$.1.103`
 GPU | Intel HD Graphics 530 @ 1.15 GHz
 OS | Debian 13
 
