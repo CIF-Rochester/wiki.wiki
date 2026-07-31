@@ -1,0 +1,384 @@
+So, it's time to set up a SLURM controller!  Much of this guide is derived from https://github.com/SergioMEV/slurm-for-dummies, a good resource for such things, though some things differ to our tastes.  
+
+As of S2026, CIF's SLURM Controller is called [[Arthur]].  I shall try to refrain from referring to this computer by name, though it may come up on occasion.  If you see it, know that one fact.  
+
+# You've been SLURMed
+
+First Things First, this guide is made for Debian 13.  I will presume that you have already installed Debian on the machine you intend to follow this guide with, have kerberized it, and installed the regular suite of tools (Such as SSH, sudo, resolvconf, etc).  
+
+## Networking
+
+In our network, we have a designated NATed Network for [[Roundtable]], ($$$.$$$.1.0/24).  $$$.$$$.1.100 is presently assigned to the SLURM controller, and anything assigned 101-199 is designated to be a SLURM node.  Items designated from 76-99 are designated to be part of the Roundtable Network, but not directly part of SLURM (Such as GPU nodes, etc), and should descend from 99 down.  10-75 are reserved for DHCP, whilst 1-9 are reserved for network infrastructure.  
+
+So, naturally, you will need to set a static IP for Debian, by editing the /etc/network/interfaces file, and adding the following line, modifying it to use your computer's network interface name.  
+
+```
+auto INTERFACE
+iface INTERFACE inet static
+    address $$$.$$$.1.100
+    netmask 255.255.255.0
+    gateway $$$.$$$.1.1
+    dns-nameservers ###.###.167.66 ###.###.167.67 1.1.1.1 1.0.0.1
+
+```
+
+Then, of course restarting Networking,
+```
+sudo systemctl restart networking
+```
+
+Due to how SLURM works, you will need to declare the IP addresses of each node (Including the controller node) inside of the /etc/hosts file.  Arthur's hosts file is as follows: 
+
+```
+127.0.1.1       arthur.cif.rochester.edu        arthur
+127.0.0.1 localhost
+$$$.$$$.1.100 arthur
+$$$.$$$.1.101 lancelot
+$$$.$$$.1.102 pellinore
+$$$.$$$.1.103 galahad
+$$$.$$$.1.104 palamedes
+$$$.$$$.1.105 lamorak
+$$$.$$$.1.106 dagonet
+$$$.$$$.1.107 agravain
+$$$.$$$.1.108 bors
+$$$.$$$.1.109 gawain
+$$$.$$$.1.110 kay
+$$$.$$$.1.111 tristan
+```  
+
+Since the computer is Kerberized, and for what it is doing, you will need to connect it to our NFS server, so users may have access.  
+
+edit `/etc/fstab`, and add the following line
+
+```
+lal.cif.rochester.edu:/mnt/nfs_share    /home   nfs     rw      0       0
+```
+
+
+
+## Munge
+
+Next on the list is to set up Munge, an authentication service for creating and validating credentials.  It basically exists for things like this, so it makes sense to use!  
+
+We'll need to install a few packages: 
+
+```
+sudo apt install munge libmunge2 libmunge-dev
+```
+
+You can test if all this worked by running the following command, 
+
+```
+munge -n | unmunge | grep STATUS
+```
+
+There should be a Munge Key, since everything has properly installed, at `/etc/munge/munge.key`.  If this is not the case, you will have to run the following command to generate one, 
+
+```
+sudo /usr/sbin/mungekey
+```
+
+Now that all that is handled, we need to fix some file permissions and ownership, and make sure they're all set for everything to work.  
+
+```
+sudo chown -R munge: /etc/munge/ /var/log/munge/ /var/lib/munge/ /run/munge/
+sudo chmod 0700 /etc/munge/ /var/log/munge/ /var/lib/munge/
+sudo chmod 0755 /run/munge/
+sudo chmod 0700 /etc/munge/munge.key
+sudo chown -R munge: /etc/munge/munge.key
+```
+
+Once all that is done, we need to restart the munge service, and enable it to start it on startup.  
+
+```
+sudo systemctl enable munge
+sudo systemctl restart munge
+```
+
+Of course, you should make sure it is running, 
+
+```
+systemctl status munge
+```
+
+Once all that is done, I'd recommend you save the munge key at `/etc/munge/munge.key` to a more easily accessible location, as you will need to copy it to other places.  I'd recommend either a floppy disk, porting it to your user's (Or cifadmin's) home directory, or moving it to a directory called `/copy`.  It matters not, so long as it is accessible.  
+
+
+## Setting up SLURM
+
+You will need to install SLURM onto the controller.  Do so with the following command: 
+
+```
+sudo apt install slurm-wlm
+```
+
+Next, is the wonder of configuration of SLURM.  This is done by editing `/etc/slurm/slurm.conf`, or more accurately pasting things into that file.  
+
+If you want to create a slurm.conf file yourself, you can view the html file located at `/usr/share/doc/slurmctld/slurm-wlm-configurator.html`.  This work has already been done when setting up [[Arthur]], so you shouldn't have to go through that whole process.  If you want to learn more about what settings do what, feel free to view the following website https://slurm.schedmd.com/slurm.conf.html
+
+Here is Arthur's slurm.conf.  Of course, you may have to edit the names to fit your configuration.  
+
+```
+# slurm.conf file generated by configurator.html.
+# Put this file on all nodes of your cluster.
+# See the slurm.conf man page for more information.
+#
+ClusterName=Roundtable
+SlurmctldHost=arthur
+#SlurmctldHost=
+#
+#DisableRootJobs=NO
+#EnforcePartLimits=NO
+#Epilog=
+#EpilogSlurmctld=
+#FirstJobId=1
+#MaxJobId=67043328
+#GresTypes=
+#GroupUpdateForce=0
+#GroupUpdateTime=600
+#JobFileAppend=0
+#JobRequeue=1
+#JobSubmitPlugins=lua
+#KillOnBadExit=0
+#LaunchType=launch/slurm
+#Licenses=foo*4,bar
+#MailProg=/bin/mail
+#MaxJobCount=10000
+#MaxStepCount=40000
+#MaxTasksPerNode=512
+MpiDefault=pmix
+#MpiParams=ports=#-#
+#PluginDir=
+#PlugStackConfig=
+#PrivateData=jobs
+ProctrackType=proctrack/linuxproc
+#Prolog=/mount.sh
+#PrologFlags=
+#PrologSlurmctld=
+#PropagatePrioProcess=0
+#PropagateResourceLimits=
+#PropagateResourceLimitsExcept=
+#RebootProgram=
+ReturnToService=1
+SlurmctldPidFile=/var/run/slurmctld.pid
+SlurmctldPort=6817
+SlurmdPidFile=/var/run/slurmd.pid
+SlurmdPort=6818
+SlurmdSpoolDir=/var/spool/slurmd
+SlurmUser=slurm
+#SlurmdUser=root
+#SrunEpilog=
+#SrunProlog=
+StateSaveLocation=/var/spool/slurmctld
+#SwitchType=
+#TaskEpilog=
+TaskPlugin=task/affinity,task/cgroup
+#TaskProlog=
+#TopologyPlugin=topology/tree
+#TmpFS=/tmp
+#TrackWCKey=no
+#TreeWidth=
+#UnkillableStepProgram=
+#UsePAM=0
+#
+#
+# TIMERS
+#BatchStartTimeout=10
+#CompleteWait=0
+#EpilogMsgTime=2000
+#GetEnvTimeout=2
+#HealthCheckInterval=0
+#HealthCheckProgram=
+InactiveLimit=0
+KillWait=30
+#MessageTimeout=10
+#ResvOverRun=0
+MinJobAge=300
+#OverTimeLimit=0
+SlurmctldTimeout=120
+SlurmdTimeout=300
+#UnkillableStepTimeout=60
+#VSizeFactor=0
+Waittime=0
+#
+#
+# SCHEDULING
+#DefMemPerCPU=0
+#MaxMemPerCPU=0
+#SchedulerTimeSlice=30
+SchedulerType=sched/backfill
+SelectType=select/cons_tres
+#
+#
+# JOB PRIORITY
+#PriorityFlags=
+#PriorityType=priority/multifactor
+#PriorityDecayHalfLife=
+#PriorityCalcPeriod=
+#PriorityFavorSmall=
+#PriorityMaxAge=
+#PriorityUsageResetPeriod=
+#PriorityWeightAge=
+#PriorityWeightFairshare=
+#PriorityWeightJobSize=
+#PriorityWeightPartition=
+#PriorityWeightQOS=
+#
+#
+# LOGGING AND ACCOUNTING
+#AccountingStorageEnforce=0
+#AccountingStorageHost=
+#AccountingStoragePort=
+#AccountingStorageType=
+#AccountingStoreFlags=
+#JobCompHost=
+#JobCompLoc=
+#JobCompParams=
+#JobCompPass=
+#JobCompPort=
+JobCompType=jobcomp/none
+#JobCompUser=
+#JobContainerType=
+JobAcctGatherFrequency=30
+#JobAcctGatherType=
+SlurmctldDebug=info
+SlurmctldLogFile=/var/log/slurmctld.log
+SlurmdDebug=info
+SlurmdLogFile=/var/log/slurmd.log
+#SlurmSchedLogFile=
+#SlurmSchedLogLevel=
+#DebugFlags=
+#
+#
+# POWER SAVE SUPPORT FOR IDLE NODES (optional)
+#SuspendProgram=
+#ResumeProgram=
+#SuspendTimeout=
+#ResumeTimeout=
+#ResumeRate=
+#SuspendExcNodes=
+#SuspendExcParts=
+#SuspendRate=
+#SuspendTime=
+#
+#
+# COMPUTE NODES
+NodeName=lancelot,pellinore,galahad,palamedes,lamorak,dagonet,agravain,bors,gawain,kay,tristan CPUs=8 Sockets=1 CoresPerSocket=4 ThreadsPerCore=2 RealMemory=15703 State=Idle
+PartitionName=camelot Nodes=ALL Default=YES MaxTime=INFINITE State=UP
+
+```
+
+You will have to move this slurm file to each of your worker nodes (And the files must be IDENTICAL).  As with the munge key, it matters not how you do this, only that it is done, and relatively easy, for your own sanity and well-being.  
+
+Next things next, you'll have to start and enable the service
+
+```
+sudo systemctl enable slurmctld
+sudo systemctl restart slurmctld
+```
+
+You can make sure it is running by checking the service, 
+
+```
+systemctl status slurmctld
+```
+, and by running `sinfo` to see the cluster information.  
+
+If all of your worker nodes are set up, you can run
+
+```
+srun hostname
+```
+
+to see if SLURM runs a command on all the nodes.  This is only really applicable if you are doing a drop-in replacement though.  
+
+
+## BashRC stuff for all users
+
+There are some fun things that we configure the SLURM to be able to do, for all users in a shell.  Namely, the colors for your username and the computer's name change upon every session, and a package request system.  You should edit `/etc/bash.bashrc` and paste the following in, 
+
+
+```
+# System-wide .bashrc file for interactive bash(1) shells.
+
+# To enable the settings / commands in this file for login shells as well,
+# this file has to be sourced in /etc/profile.
+
+# If not running interactively, don't do anything
+[ -z "${PS1-}" ] && return
+
+# check the window size after each command and, if necessary,
+# update the values of LINES and COLUMNS.
+shopt -s checkwinsize
+
+# set variable identifying the chroot you work in (used in the prompt below)
+if [ -z "${debian_chroot:-}" ] && [ -r /etc/debian_chroot ]; then
+    debian_chroot=$(< /etc/debian_chroot)
+fi
+
+# set a fancy prompt (non-color, overwrite the one in /etc/profile)
+# but only if not SUDOing and have SUDO_PS1 set; then assume smart user.
+if ! [ -n "${SUDO_USER-}" -a -n "${SUDO_PS1-}" ]; then
+  COLORS=(1\;31 1\;32 1\;33 1\;34 1\;35 1\;36)
+  RAND_COLOR=${COLORS[$RANDOM % ${#COLORS[@]}]}
+  PS1='${debian_chroot:+($debian_chroot)}\[\e[${RAND_COLOR}m\]\u@\h\[\e[0m\]:\w\$ '
+fi
+
+# if the command-not-found package is installed, use it
+if [ -x /usr/lib/command-not-found -o -x /usr/share/command-not-found/command-not-found ]; then
+        function command_not_found_handle {
+                # check because c-n-f could've been removed in the meantime
+                if [ -x /usr/lib/command-not-found ]; then
+                   /usr/lib/command-not-found -- "$1"
+                   return $?
+                elif [ -x /usr/share/command-not-found/command-not-found ]; then
+                   /usr/share/command-not-found/command-not-found -- "$1"
+                   return $?
+                else
+                   printf "%s: command not found\n" "$1" >&2
+                   printf "packages can be requested with 'request [pkg_name]'" >&2
+                   return 127
+                fi
+        }
+fi
+```
+
+## Package request system, 
+
+We have a custom system to request additional packages be installed to the Roundtable network.  To add this functionality, paste the following into `/bin/request`
+
+```
+#!/bin/bash
+REQUESTER="$(whoami)"
+USERNAME="ADMIN_USER"
+PASSWORD="REPLACE_PASSWORD"
+REASON=""
+
+# read -s -p "Password: " PASSWORD
+# echo ""
+read -p "Reason for request: " REASON
+
+if [ "$#" -lt 1 ]; then
+    echo "Usage: $0 <arg1> [arg2 ...]"
+    exit 1
+fi
+REASON=${REASON//\"/\\\"}
+for arg in "$@"; do
+    PKG_EXISTS=$(apt-cache search --full --names-only $arg)
+    if [ -z "$PKG_EXISTS" ]; then
+        echo "    $arg is not a valid package"
+        continue
+    fi
+    sshpass -p "$PASSWORD" ssh -o StrictHostKeyChecking=no -o LogLevel=ERROR $USERNAME@status.cif.rochester.edu "echo '$REASON' > /package-requests/$arg-$REQUESTER"
+    echo "    Request for package $arg has been submitted"
+done
+echo "You will be notified of all approved package requests"
+```
+
+The exact semantics of how this works are likely to change, but this page will be updated when this occurs... I hope.  (Please future CIF, do where past you has failed)
+
+# Notes
+
+Of course, setting up a SLURM controller requires some worker nodes!  Please visit [[Setting up SLURM Worker Nodes]] to see how to set those up.  Note that, whenever you change the name of the controller node, some work needs to be done on all the worker nodes (Effectively having to set them up from scratch again.  
+
+
