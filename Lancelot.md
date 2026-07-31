@@ -14,4 +14,4 @@ OS | Debian 13
 
 ## Installation
 
-Arthur is set up as a SLURM worker node.  Please follow [[Setting up SLURM Worker Nodes]] for information on how to set it up.  
+Lancelot is set up as a SLURM worker node.  Please follow [[Setting up SLURM Worker Nodes]] for information on how to set it up.  
