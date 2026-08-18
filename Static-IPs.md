@@ -50,7 +50,7 @@ You will have to start and enable the resolvconf service,
 ```sudo systemctl enable --now resolvconf```
 
 In order to make your IP change actually go into effect, you can either restart your computer, or restart the networking service.  
-``sudo systemctl restart networking```
+```sudo systemctl restart networking```
 
 ## Releases with NetworkManager
 Sometimes, distributions ship with NetworkManager (Or we have it installed).  Fedora, Rocky Linux, and CentOS come with it installed.  Debian and Arch linux, when as client machines for us, use NetworkManager, for the sake of consistency.  The easiest way to edit the static IPs of these machines is either with a GUI (In KDE/Plasma), or with the `nmtui` command.  I would recommend using the latter, as it is the easiest and most consistent way.  
