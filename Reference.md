@@ -11,3 +11,4 @@ All reference documentation not specific to one machine can be found here.
 * [[Setting up a new Server]]
 * [[Setting up a Minecraft server with PufferPanel]]
 * [[Making a FreeIPA replica]]
+* [[Orientation Minecraft Event Setup]]
