@@ -297,6 +297,15 @@ systemctl status slurmd
 
 You can also run `sinfo` on the controller node to see all the nodes.  If they all show up, you can test running things through slurm with `srun hostname`  Remember that you will have to restart the slurmctld service on the controller, as well as the slurmd service on all the nodes, to accommodate for the editing of all the files.  
 
+## OpenMPI
+Chances are, people will want to utilize MPI when on Roundtable to make use of multiple cores.  
+
+To install, 
+```
+sudo apt install openmpi-bin libopenmpi-dev
+```
+
+From here, everything *should* just work.  I hope.  
 
 
 # Notes
