@@ -84,31 +84,28 @@ printf '\nSuccessful!  Have Fun!'
 
 ### Setup for rbash on Guinevere
 
-Since we want specifically users authenticated via FreeIPA to be restricted on Guinevere alone, we need to configure some things on [[Distress]], both in terms of the FreeIPA WebUI, and with some scripts.  
+This was previously done a different way, but that way is no longer needed.  
 
-FreeIPA supports this functionality through something called User ID Overrides.  To interact with this, in the WebUI, traverse over to the "ID Views" sub tab, under the "Identity" Tab.  In the event you need to add a new one, click "add", then fill out the requisite information (Name and Description).  For the sake of ease, we called out User ID Override "ipausers-restricted".  You will need to apply this to the correct host (Guinevere), so click on "Apply to hosts", select what you wish to select, then hit apply.  Once this is all done, we're set with the WebUI!
-
-To actually add our users to the ID Override, we have a script that runs once per day, at midnight, on [[Distress]].  It lives in `/scripts/idoverride-update.sh`.  All it does is takes a list of the users then adds a new entry in the User ID Overide for that user, with the shell set to rbash, instead of the normal bash.  
+To do this the new way, edit `/etc/sssd/sssd.conf` to add a new domain.  
 ```
-VIEW=ipausers-restricted
-GROUP=ipausers
-USERNAME="admin"
-PASSWORD="########"
-
-echo "$PASSWORD" | kinit $USERNAME
-ipa group-show "ipausers" --all --raw | grep 'member:' | cut -d " " -f 4 | cut -d "," -f 1 | cut -d "=" -f 2 | while read u; do
-    echo "Updating $u"
-    ipa idoverrideuser-add "$VIEW" "$u" \
-        --shell=/bin/rbash \
-#        2>/dev/null
-done
+[domain/restricted]
+id_provider = ipa
+ipa_domain = cif.rochester.edu
+ipa_server = distress.cif.rochester.edu
+ldap_user_search_base = cn=users,cn=accounts,dc=cif,dc=rochester,dc=edu?subtree?(memberOf=cn=admins,cn=groups,cn=accounts,dc=cif,dc=rochester,dc=edu)
+override_shell = /bin/bash
 ```
 
-And, of course, make sure to set it up so this runs periodically!  
-Add to the crontab, 
+Also, add the following line under the `[domain/cif.rochester.edu]` section. 
 ```
-00 00 * * * /scripts/idoverride-update.sh
+override_shell = /bin/rbash
 ```
+
+Then, edit the `domain=` line under `[sssd]` to say the following: 
+```
+domains = restricted, cif.rochester.edu
+```
+
 
 ## MOTD
 
