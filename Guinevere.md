@@ -1,4 +1,4 @@
-Guinevere is the login node for the [[Roundtable]] system.  The hardware itself had a brief life as [[Kahn]], being a lab machine for about a month.  
+Guinevere is the login node for the [[Roundtable]] system.  Prior to September 16th, 2026, the hardware was a Dell Precision T1700 (Which, itself, was previously [[Kahn]], a lab machine.  On September 16th, 2026, the hardware changed to a Dell Optiplex 7050, which previously served as [[Galahad]], a node for Roundtable.  
 
 Users are allowed to connect to Guinevere via two protocols, RDP and SSH.  The prior, quite obviously, is a graphical-based connection, primarily to allow for easy file transfers, as well as to allow people to interact with a modern linux environment from any device they may have, albeit with limited command line.  
 
@@ -9,13 +9,13 @@ The system itself is placed upside down, upon the top of the secondary rack, for
 ## Hardware
 Component | Specs
 --- | ---
-System | Precision T1700
-CPU | Intel i7-4700 @ 3.9 GHz
+System | Dell Optiplex 7050
+CPU | Intel i7-6700 @ 4 GHz
 Cores/Threads | 4/8
-RAM | 4x4GiB DDR3 (16 GiB)
+RAM | 2x8GiB DDR4 (16 GiB)
 Storage | 120 GB SSD
-IPs | enp7s1f0: $$$.$$$.1.2
-IPs | eno1: ###.###.220.3
+IPs | enp3s1f0: $$$.$$$.1.2
+IPs | enp0s31f6: ###.###.220.3
 GPU | AMD Radeon R7 200 Series
 OS | Debian.  
 
@@ -228,4 +228,21 @@ The website is hosted by Apache, and the files for this website are stored in `/
 
 
 
+
+
+# OLDOLDOLD
+
+This is not up to date.  It is a different server now.  
+## Hardware
+Component | Specs
+--- | ---
+System | Precision T1700
+CPU | Intel i7-4700 @ 3.9 GHz
+Cores/Threads | 4/8
+RAM | 4x4GiB DDR3 (16 GiB)
+Storage | 120 GB SSD
+IPs | enp7s1f0: $$$.$$$.1.2
+IPs | eno1: ###.###.220.3
+GPU | AMD Radeon R7 200 Series
+OS | Debian.  
 
