@@ -163,6 +163,19 @@ fi
 
 ```
 
+
+Sometimes, it is pertinent to alert users of an outage, or to inform them of updates.  For the sake of consistency, this is called `81-error`, and contains the following:
+
+```
+#!bin/bash
+
+# Prints the Help Message for Roundtable
+PURPLE="\033[32m"
+RESET="\033[0m"
+echo -e "${PURPLE}Arthur and the knights of the Roundtable have returned, and are more in number!  :)${RESET}\nFeel free to use 'cpu' or 'gpu' as you will!\n"
+cifadmin@guinevere:~$ 
+```
+
 ## Disk Storage Alert system.  
 As mentioned before, this system is a tad bit antiquated, but does work.  A more modern system which depends on the data accumulated by the status monitor (Or a quota-based system) may be implemented in the future, but this is what we have now.  It exists in this way for the historical context that user directories used to be encrypted via kerberos in all contexts, something which is no longer the case.  
 
