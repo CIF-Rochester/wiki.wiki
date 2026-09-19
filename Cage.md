@@ -66,27 +66,38 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * Login Node
 * [[Arthur]]
     * CPU node Controller
-* [[Lancelot]]
+* [[Aglovale]]
     * CPU worker node
-* [[Pellinore]]
+* [[Bagdemagus]]
     * CPU worker node
-* [[Galahad]]
+* [[Bedivere]]
     * CPU worker node
-* [[Palamedes]]
+* [[Brunor]]
     * CPU worker node
-* [[Lamorak]]
+* [[Cador]]
     * CPU worker node
-* [[Dagonet]]
+* [[Calogrenant]]
     * CPU worker node
-* [[Agravain]]
+
+* [[Claudin]]
     * CPU worker node
-* [[Bors]]
+* [[Constantine]]
     * CPU worker node
-* [[Gawain]]
+* [[Daniel von Blumenthal]]
     * CPU worker node
-* [[Kay]]
+* [[Dinadan]]
     * CPU worker node
-* [[Tristan]]
+* [[Elyan the White]]
+    * CPU worker node
+* [[Erec]]
+    * CPU worker node
+* [[Esclabor]]
+    * CPU worker node
+* [[Galehault]]
+    * CPU worker node
+* [[Gingalain]]
+    * CPU worker node
+* [[Yvain the Bastard]]
     * CPU worker node
 * [[Merlin]]
     * GPU node
