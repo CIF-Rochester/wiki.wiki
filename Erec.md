@@ -8,7 +8,7 @@ CPU | Intel Core i7-6770HQ (8) @ 3.50 GHz
 Cores/Threads | 4 Cores, 8 Threads
 RAM | 16 GB DDR4
 Storage | 256GB SATA drive.  
-IP | eno1: `$$$.$$$.1.106`
+IP | eno1: `$$$.$$$.1.116`
 GPU | Intel Iris Pro Graphics 580 @ 0.95 GHz
 OS | Debian 13
 
