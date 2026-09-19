@@ -1,13 +1,16 @@
 All of the information here pertains to servers or services that are no longer in use. Some of the pages are sparse as little was recorded about the thing in question. If the time of deprecation is known, the semester will listed after the name.
 
 ## Devices:
+* [[Accolon]] (F 2026)
 * [[Ackerman]] (F 2025)
+* [[Agravain]] (F 2026)
 * [[Atlas]] (S 2020)
 * [[Atlas (Former VM Server)]]
 * [[Bajor]] (F 2025)
 * [[ben]] (F 2025)
 * [[Black Mesa]] (S 2026)
 * [[Brother HL-2270]]
+* [[Bors]] (F2026)
 * [[BzeSD]] (S 2026)
 * [[CIFAFS]] (S 2020)
 * [[Citadel]] (S 2026)
@@ -15,6 +18,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[Crucible]] (F 2025)
 * [[dantooine]] (F 2025)
 * [[Data]]
+* [[Dagonet]] (F 2026)
 * [[desktop1]]
 * [[Dos5]] (S 2026)
 * [[Downpour]]
@@ -24,7 +28,9 @@ All of the information here pertains to servers or services that are no longer i
 * [[Fire]] (S 2026)
 * [[Floppy]] (S 2026)
 * [[Frank]] (S 2020)
+* [[Galahad]] (F2026)
 * [[Gasleak]]
+* [[Gawain]] (F2026)
 * [[Gentoo]]
 * [[Gosha]] (F 2025)
 * [[Grimreaper]] (S 2020)
@@ -37,9 +43,12 @@ All of the information here pertains to servers or services that are no longer i
 * [[HP P4015]] (S 2022)
 * [[Infra3]]
 * [[Immora]] (S 2026)
+* [[Kay]] (F2026)
 * [[Kefka]]
 * [[Labmaster]] (S 2020)
 * [[Labmistress]] (S 2020)
+* [[Lamorak]] (F2026)
+* [[Lancelot]] (F2026)
 * [[Locusts]]
 * [[Lucifer]] (S 2020)
 * [[Magi]] (S 2020)
@@ -48,6 +57,8 @@ All of the information here pertains to servers or services that are no longer i
 * [[Media]] (S 2020)
 * [[Neuromancer]] (S 2020)
 * [[Omega]] (S2026)
+* [[Palamedes]] (F2026)
+* [[Pellinore]] (F2026)
 * [[Planescape]] (F 2025)
 * [[Plunger]] (S 2020)
 * [[Puppet Master]]
@@ -62,6 +73,7 @@ All of the information here pertains to servers or services that are no longer i
 * [[Terminator]] (S 2026)
 * [[Theseus]] (S 2026)
 * [[Trantor]] (S 2026)
+* [[Tristan]] (F2026)
 * [[Unio]]
 * [[Web1]] (S 2020)
 * [[Web2]]
