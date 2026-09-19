@@ -78,17 +78,14 @@ IP | Device | Purpose
 6 | [[korvax]] | Router/Gateway
 99 | [[merlin]] | GPU Node
 100 | [[arthur]] | CPU Node Controller
-101 | [[lancelot]] | CPU Node 
-102 | [[galahad]] | CPU Node 
-103 | [[gawain]] | CPU Node 
-104 | [[tristan]] | CPU Node 
-105 | [[kay]] | CPU Node 
-106 | [[agravain]] | CPU Node 
-107 | [[pellinore]] | CPU Node 
-108 | [[bors]] | CPU Node 
-109 | [[dagonet]] | CPU Node 
-110 | [[lamorak]] | CPU Node 
-111 | [[palamedes]] | CPU Node 
+101 | [[Yvain the Bastard]] | CPU Node 
+101 | [[Yvain the Bastard]] | CPU Node 
+101 | [[Yvain the Bastard]] | CPU Node 
+101 | [[Yvain the Bastard]] | CPU Node 
+101 | [[Yvain the Bastard]] | CPU Node 
+101 | [[Yvain the Bastard]] | CPU Node 
+101 | [[Yvain the Bastard]] | CPU Node 
+
 
 ### Internal Network 2 (Lab Machines)
 10 - 100 is DHCP.  
