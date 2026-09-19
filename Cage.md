@@ -78,7 +78,6 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * CPU worker node
 * [[Calogrenant]]
     * CPU worker node
-
 * [[Claudin]]
     * CPU worker node
 * [[Constantine]]
