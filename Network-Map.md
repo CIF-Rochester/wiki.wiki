@@ -79,13 +79,21 @@ IP | Device | Purpose
 99 | [[merlin]] | GPU Node
 100 | [[arthur]] | CPU Node Controller
 101 | [[Yvain the Bastard]] | CPU Node 
-101 | [[Yvain the Bastard]] | CPU Node 
-101 | [[Yvain the Bastard]] | CPU Node 
-101 | [[Yvain the Bastard]] | CPU Node 
-101 | [[Yvain the Bastard]] | CPU Node 
-101 | [[Yvain the Bastard]] | CPU Node 
-101 | [[Yvain the Bastard]] | CPU Node 
-
+102 | [[Claudin]] | CPU Node 
+103 | [[Dinadan]] | CPU Node 
+104 | [[Bagdemagus]] | CPU Node 
+105 | [[Gingalain]] | CPU Node 
+106 | [[Aglovale]] | CPU Node 
+107 | [[Brunor]] | CPU Node 
+108 | [[Elyan the White]] | CPU Node 
+109 | [[Galehault]] | CPU Node 
+110 | [[Cador]] | CPU Node 
+111 | [[Daniel von Blumenthal]] | CPU Node 
+112 | [[Calogrenant]] | CPU Node 
+113 | [[Bedivere]] | CPU Node 
+114 | [[Constantine]] | CPU Node 
+115 | [[Esclabor]] | CPU Node 
+116 | [[Erec]] | CPU Node 
 
 ### Internal Network 2 (Lab Machines)
 10 - 100 is DHCP.  
