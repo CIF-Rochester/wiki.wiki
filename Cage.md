@@ -39,11 +39,15 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * NFS server
 * [[Labesquire]]
     * Active Directory Server (For Windows Machines)
+* [[Leslie]]
+    * Temporary DMZ VM server.  
 * [[MacStack]]
     * Local LLM Distributed Cluster
 * [[Malignity]]
     * Fallback IPA server
     * Fallback Internal DNS Server
+* [[Milk2]] VM on [[Leslie]]
+    * MIF Web Server.  
 * [[Normandy]]
     * Secondary Minecraft/Game Server service
 * [[Roundtable]]
