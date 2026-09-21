@@ -46,7 +46,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Malignity]]
     * Fallback IPA server
     * Fallback Internal DNS Server
-* [[Milk2]] VM on [[Leslie]]
+* [[Milk2]], VM on [[Leslie]]
     * MIF Web Server.  
 * [[Normandy]]
     * Secondary Minecraft/Game Server service
