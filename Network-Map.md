@@ -41,15 +41,15 @@ IP | Device | Purpose
 3 | [[guinevere]] | Roundtable's Login Node (And Roundtable in general)
 5 | [[jeorg]] | Router, DHCP server!
 13 | [[hosnian]] | Minecraft hosting server
+14 | [[mc-hammer]] | Dedicated Minecraft Server (Orientation, and beyond)
 24 | [[normandy]] | Minecraft Server Node
 28 | [[malignity]] | IPA fallback server
 29 | [[distress]] | IPA primary server
 32 | [[lal]] | NFS storage server
-37 | [[trantor]] | printer/print server
 40 | [[statler]] | Learning Server (For Tech Seminars)
-41 | [[waldorf]] | Unallocated.  
+41 | [[waldorf]] | URSGA Inventory management (ursgdash)
 98 | [[Gordon]] | Water Watch & Summer Access management
-99 | [[gandalf]] | card reader
+99 | [[gandalf]] | Card Reader/Print Server
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
 250 | gateway | -
@@ -63,9 +63,10 @@ IP | Device | Purpose
 66 | [[abbott]] | DNS primary
 67 | [[costello]] | DNS fallback
 68 | [[omega]] | website
-69 | [[ward]] | DDOS Potection
+69 | [[ward]] | DDOS Potection, Proxy
 70 | [[Debian]] | Debian Mirror (Also known as Mirror internally)
-71 | [[Eora]] | Standby DMZ server.  
+71 | [[Leslie]] | DMZ VM Server
+72 | [[Milk2]] | VM, MIF Web Server
 
 ### Internal Network 1 (Roundtable)
 10- 75 is DHCP
