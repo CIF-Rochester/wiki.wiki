@@ -8,6 +8,7 @@ All reference documentation not specific to one machine can be found here.
 * [[Website Management]]
 * [[Setting up a new Lab Computer]]
 * [[Setting up a new Windows Lab Computer]]
+* [[Windows Lab Machine Quirks]]
 * [[Setting up a new Server]]
 * [[Setting up a Minecraft server with PufferPanel]]
 * [[Making a FreeIPA replica]]
