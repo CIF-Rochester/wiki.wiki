@@ -18,16 +18,15 @@ DNS servers for the university can be found at `###.###.7.6`, `###.###.2.1`, `##
 
 ## Network Infrastructure
 
-The main network switch in the server rack is a 1 Gbps switch owned by IT. The main switch is where all of our servers plug into. This is connected to a 1 Gbps link that goes up to an identical switch that serves floor and provides our connection to the greater university and broader internet. Back in the lab, the main switch has a 1 Gbps link to our router ([[korvax]]). [[korvax]] provides DHCP to the 220 VLAN, as well as the four internal networks, one for the [[Roundtable]] (`$$$.$$$.1.0/24`), one for the general lab machines (`$$$.$$$.2.0/24`), one for the older lab computers (`$$$.$$$.3.0/24`), and one for the MacStack (`$$$.$$$.4.0/24`).
+The main network switch in the server rack is a 1 Gbps switch owned by IT. The main switch is where all of our servers plug into. This is connected to a 1 Gbps link that goes up to an identical switch that serves floor and provides our connection to the greater university and broader internet. Back in the lab, the main switch has a 1 Gbps link to our router ([[korvax]]). [[korvax]] provides DHCP to the 220 VLAN, as well as four internal networks, one for the [[Roundtable]] (`$$$.$$$.1.0/24`), one for the general lab machines (`$$$.$$$.2.0/24`), one for the older lab computers (`$$$.$$$.3.0/24`), and one for the MacStack (`$$$.$$$.4.0/24`).  Two other internal networks exist, `$$$.$$$.5.0/24` (For Netbooting the Sun SPARCstations, NAT, DHCP, and Netbooting from [[Valor]]), and `$$$.$$$.6.0/24` (For an internal heartbeat between [[Korvax]] and [[Jeorg]]
 
 [[Korvax]] is connected via a gigabit link to Roundtable, via a switch inside the secondary rack.  
 [[Korvax]] is connected via a gigabit link to the lab machines, via a dummy switch on the bottom of red shelf. 
 [[Korvax]] is also connected via a 100 mbps link to the older lab machines [[Turbo]] [[Sonic]] and the SparcStation 10, via a fast ethernet switch located beneath the Silicon Graphics Indigo, immediately beside the SparcStation.     
-[[Korvax]] is also connected via a 100 mbps link to the Mac Stack, via a fast ethernet switch located behind behind the Power Mac G5 that holds the MacStack.  
-A secondary switch for the 220 VLAN, located atop the secondary rack, is connected via a gigabit link, for all the servers in the secondary rack that need to be connected to the 220 VLAN, to avoid excessive cables.  
+[[Korvax]] --Previously, the MacStack existed in the middle of the cage, and, as such, a switch was connecting it to [[Korvax]] and [[Jeorg]].  Since the MacStack was decommissioned, the switch has been removed, but the cable still remain in that general vicinity, should people so wish to utilize them again.  
 
 Our gateway is `###.###.220.250` for the main VLAN and `###.###.167.65` for the DMZ. 
-The internal networks each have a gateway located at,  `$$$.$$$.1.1`, `$$$.$$$.2.1`, and `$$$.$$$.3.1` respectively
+The internal networks each have a gateway located at,  `$$$.$$$.1.1`, `$$$.$$$.2.1`, `$$$.$$$.3.1`, `$$$.$$$.4.1`, and `$$$.$$$.5.1` respectively
 DNS is provided by [[abbott]] (`###.###.167.66`) and [[costello]] (`###.###.167.67`), with a hidden master hosted by [[distress]] and [[floppy]].  Internal Machines should use the hidden masters as their primary two DNS Servers (`###.###.220.29` & `###.###.220.28`)
 
 ## IP Map
@@ -111,7 +110,6 @@ IP | Device | Purpose
 102 | [[Horta]] | Public Access UNIX Machine
 103 | Unnamed Gentoo Machine | Public Access Linux Machine
 104 | [[Tau]] | Public Access Linux Machine
-105 | [[eora]] | Projector Computer
 177 | [[oscar]] | Public Access MacOS Machine
 251 | [[Sangheili]] | Public Access Windows Machine
 252 | [[Illuminate]] | Public Access Windows Machine
@@ -129,7 +127,6 @@ IP | Device | Purpose
 101 | [[turbo]] | Gateway 2000 486DX-33V (Windows)
 101 | [[Toaster]] | Gateway 2000 486DX-33V (Debian)
 102 | [[sonic]] | Power Macintosh G4
-103 | Unnamed | SUN SparcStation 10
 
 ### Internal Network 4 (MacStack)
 10 - 100 is DHCP
@@ -139,8 +136,21 @@ IP | Device | Purpose
 1 | [[Korvax]]/[[Jeorg]] | Router/Gateway Virtual IP
 5 | [[jeorg]] | Router/Gateway
 6 | [[Korvax]] | Router/Gateway
-101 | [[Scott]] | Worker Node
-102 | [[Virgil]] | Worker Node
-103 | [[Alan]] | Worker Node
-104 | [[Gordon]] | Unallocated (This was moved to 220.98, but I'm keeping it here for a moment)
-105 | [[John]] | Root Node
+
+### Internal Network 5 (Netbooting Subnet)
+10 - 100 is DHCP
+
+IP | Device | Purpose
+--- | --- | ---
+1 | [[Valor]] | Netboot server, dhcp, etc.  
+101 | [[Balrog]] | Sparcstation Netboot!
+102 | [[Boromir]] | Sparcstation Netboot!
+50 | Reserved, 
+
+### Internal Network 6 (Heartbeat)
+No DHCP
+
+IP | Device | Purpose
+--- | --- | ---
+5 | [[Jeorg]] | Heartbeat pulse for DHCP Failover
+6 | [[Korvax]] | Heartbeat pulse for DHCP Failover
