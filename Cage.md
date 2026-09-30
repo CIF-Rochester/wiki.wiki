@@ -54,16 +54,18 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * public university accessible server
 * [[Statler]]
     * Learning Linux Server (For Tech Seminars, Guests)
+* [[Valor]]
+    * NetBooting server, 
+    * DHCP for Internal Network 5.  
+    * NAT for Internal Network 5.  
 * [[Waldorf]]
-    * Unallocated
+    * URSGA Web Inventory
 * [[Websharp]]
     * Local AI
 * [[Ward]]
     * Minecraft Proxy Server
 * [[Zeta]]
     * Web Server
-
-
 
 ### Roundtable
 * [[Guinevere]]
@@ -104,19 +106,6 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * CPU worker node
 * [[Merlin]]
     * GPU node
-
-
-### MacStack
-* [[Scott]]
-    * Worker Node
-* [[Virgil]]
-    * Worker Node
-* [[Alan]]
-    * Worker Node
-* [[Gordon]]
-    * Unallocated
-* [[John]]
-    * Root Node
 
 ### Other
 
