@@ -117,5 +117,10 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 
 
 ### Decommissioned/replaced but not yet merged over to the legacy page.  
+* [[MacStack]]
+* [[Scott]]
+* [[Virgil]]
+* [[Alan]]
+* [[John]]
 
 A network map can be found [here](/CIF-Rochester/wiki/wiki/Network-Map).
