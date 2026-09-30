@@ -41,8 +41,6 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * Active Directory Server (For Windows Machines)
 * [[Leslie]]
     * Temporary DMZ VM server.  
-* [[MacStack]]
-    * Local LLM Distributed Cluster
 * [[Malignity]]
     * Fallback IPA server
     * Fallback Internal DNS Server
