@@ -47,6 +47,7 @@ IP | Device | Purpose
 32 | [[lal]] | NFS storage server
 40 | [[statler]] | Learning Server (For Tech Seminars)
 41 | [[waldorf]] | URSGA Inventory management (ursgdash)
+69 | [[treebeard]] | Scripts : )
 98 | [[Gordon]] | Water Watch & Summer Access management
 99 | [[gandalf]] | Card Reader/Print Server
 248 | main switch?? | IT's switch, top of server rack
