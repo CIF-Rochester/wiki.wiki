@@ -41,6 +41,7 @@ IP | Device | Purpose
 5 | [[jeorg]] | Router, DHCP server!
 13 | [[hosnian]] | Minecraft hosting server
 14 | [[mc-hammer]] | Dedicated Minecraft Server (Orientation, and beyond)
+15 | [[grej]] | Lab Access Portal, Applications Portal, Panel, etc.  
 24 | [[normandy]] | Minecraft Server Node
 28 | [[malignity]] | IPA fallback server
 29 | [[distress]] | IPA primary server
@@ -67,6 +68,7 @@ IP | Device | Purpose
 70 | [[Debian]] | Debian Mirror (Also known as Mirror internally)
 71 | [[Leslie]] | DMZ VM Server
 72 | [[Milk2]] | VM, MIF Web Server
+73 | [[grej]] | Lab Access Portal, membership applications portal, panel, etc.  
 
 ### Internal Network 1 (Roundtable)
 10- 75 is DHCP
