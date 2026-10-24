@@ -23,6 +23,7 @@ If you have any issues or have ideas for improving the lab, please either talk t
 - [[PortablePower]]
 
 ### Vintage/Old Computers
+- [[Apple II]]
 - [[Turbo]]/[[Toaster]]
 - [[Genesis]]
 - [[Sonic]]
