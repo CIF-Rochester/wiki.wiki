@@ -39,7 +39,7 @@ IP | Device | Purpose
 2 | [[korvax]] | Router, DHCP server, status page, and autoupdater!
 3 | [[guinevere]] | Roundtable's Login Node (And Roundtable in general)
 5 | [[jeorg]] | Router, DHCP server!
-13 | [[hosnian]] | Minecraft hosting server
+13 | [[hosnian]] | VM/Container Server
 14 | [[mc-hammer]] | Dedicated Minecraft Server (Orientation, and beyond)
 15 | [[grej]] | Lab Access Portal, Applications Portal, Panel, etc.  
 24 | [[normandy]] | Minecraft Server Node
@@ -64,7 +64,7 @@ IP | Device | Purpose
 66 | [[abbott]] | DNS primary
 67 | [[costello]] | DNS fallback
 68 | [[omega]] | website
-69 | [[ward]] | DDOS Potection, Proxy
+69 | [[hosnian]] | VM/Container Server.  
 70 | [[Debian]] | Debian Mirror (Also known as Mirror internally)
 71 | [[Leslie]] | DMZ VM Server
 72 | [[Milk2]] | VM, MIF Web Server
@@ -139,6 +139,7 @@ IP | Device | Purpose
 1 | [[Korvax]]/[[Jeorg]] | Router/Gateway Virtual IP
 5 | [[jeorg]] | Router/Gateway
 6 | [[Korvax]] | Router/Gateway
+10 | [[Hosnian]] | VM/Container Server
 
 ### Internal Network 5 (Netbooting Subnet)
 10 - 100 is DHCP
@@ -157,3 +158,33 @@ IP | Device | Purpose
 --- | --- | ---
 5 | [[Jeorg]] | Heartbeat pulse for DHCP Failover
 6 | [[Korvax]] | Heartbeat pulse for DHCP Failover
+
+## Internal Network 7 (Printing)
+IP | Device | Purpose
+--- | --- | ---
+1 | [[Gandalf]] | Card Reader/Print Server
+100 | Unnamed HP Printer | HP Printer that need to be networked for reasons.  
+
+## Internal Network 8 (Internal VMs/Containers)
+IP | Device | Purpose
+--- | --- | ---
+1 | [[Hosnian]] | VM/Container Server.  
+100 | [[nauticock-ct]] | Container for the Nauticock Discord Bot.  
+
+## Internal Network 254 (Non-CIF, external VMs/Containers)
+IP | Device | Purpose
+--- | --- | ---
+1 | [[Hosnian]] | VM/Container Server.  
+100 | [[milk-vm]] | VM handling MIF's Website.   
+
+
+## Internal Network 253 (CIF, external VMs/Containers)
+IP | Device | Purpose
+--- | --- | ---
+1 | [[Hosnian]] | VM/Container Server.  
+100 | [[panel-ct]] | Container for the new CIF Panel.  
+101 | [[applications-ct]] | Container for lab access requests.  
+
+
+
+
