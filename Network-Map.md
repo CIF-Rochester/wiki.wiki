@@ -18,16 +18,16 @@ DNS servers for the university can be found at `###.###.7.6`, `###.###.2.1`, `##
 
 ## Network Infrastructure
 
-The main network switch in the server rack is a 1 Gbps switch owned by IT. The main switch is where all of our servers plug into. This is connected to a 1 Gbps link that goes up to an identical switch that serves floor and provides our connection to the greater university and broader internet. Back in the lab, the main switch has a 1 Gbps link to our router ([[korvax]]). [[korvax]] provides DHCP to the 220 VLAN, as well as four internal networks, one for the [[Roundtable]] (`$$$.$$$.1.0/24`), one for the general lab machines (`$$$.$$$.2.0/24`), one for the older lab computers (`$$$.$$$.3.0/24`), and one for the MacStack (`$$$.$$$.4.0/24`).  Two other internal networks exist, `$$$.$$$.5.0/24` (For Netbooting the Sun SPARCstations, NAT, DHCP, and Netbooting from [[Valor]]), and `$$$.$$$.6.0/24` (For an internal heartbeat between [[Korvax]] and [[Jeorg]]
+The main network switch in the server rack is a 1 Gbps switch owned by IT. The main switch is where all of our servers plug into. This is connected to a 1 Gbps link that goes up to an identical switch that serves floor and provides our connection to the greater university and broader internet. Back in the lab, the main switch has a 1 Gbps link to our router ([[korvax]]). [[korvax]] provides DHCP to the 220 VLAN, as well as four internal networks, one for the [[Roundtable]] (`$$$.$$$.1.0/24`), one for the general lab machines (`$$$.$$$.2.0/24`), one for the older lab computers (`$$$.$$$.3.0/24`), and one for the MacStack (`$$$.$$$.4.0/24`).  [[Valor]] serves `$$$.$$$.5.0/24` For Netbooting the Sun SPARCstations, NAT, DHCP, and Netbooting.  [[Hosnian]] serves 3 internal networks, one for internal VMs (`$$$.$$$.8.0/24`), one for External CIF VMs and Containers (`$$$.$$$.253.0/24`), and one for external non-CIF VMs and containers (`$$$.$$$.254.0/24`).  Gandalf serves `$$$.$$$.7.0/24`, for the purpose of printing to a network printer.  `$$$.$$$.6.0/24` also exists, For an internal heartbeat between [[Korvax]] and [[Jeorg]].  
 
 [[Korvax]] is connected via a gigabit link to Roundtable, via a switch inside the secondary rack.  
 [[Korvax]] is connected via a gigabit link to the lab machines, via a dummy switch on the bottom of red shelf. 
 [[Korvax]] is also connected via a 100 mbps link to the older lab machines [[Turbo]] [[Sonic]] and the SparcStation 10, via a fast ethernet switch located beneath the Silicon Graphics Indigo, immediately beside the SparcStation.     
-[[Korvax]] --Previously, the MacStack existed in the middle of the cage, and, as such, a switch was connecting it to [[Korvax]] and [[Jeorg]].  Since the MacStack was decommissioned, the switch has been removed, but the cable still remain in that general vicinity, should people so wish to utilize them again.  
+[[Korvax]] is connected to a gigabit switch, stored in the back of the primary rack, which provides a gigbit link to [[Hosnian]], and some VMs and Containers. This network was previously used for the MacStack.  
 
 Our gateway is `###.###.220.250` for the main VLAN and `###.###.167.65` for the DMZ. 
-The internal networks each have a gateway located at,  `$$$.$$$.1.1`, `$$$.$$$.2.1`, `$$$.$$$.3.1`, `$$$.$$$.4.1`, and `$$$.$$$.5.1` respectively
-DNS is provided by [[abbott]] (`###.###.167.66`) and [[costello]] (`###.###.167.67`), with a hidden master hosted by [[distress]] and [[floppy]].  Internal Machines should use the hidden masters as their primary two DNS Servers (`###.###.220.29` & `###.###.220.28`)
+Some of The internal networks have a gateway located at,  `$$$.$$$.1.1`, `$$$.$$$.2.1`, `$$$.$$$.3.1`, `$$$.$$$.4.1`, `$$$.$$$.5.1`, `$$$.$$$.8.1`, `$$$.$$$.253.1`, and `$$$.$$$.254.1` respectively.  `$$$.$$$.6.1` and `$$$.$$$.7.1` do not have gateways, by design.  
+DNS is provided by [[abbott]] (`###.###.167.66`) and [[costello]] (`###.###.167.67`), with a hidden master hosted by [[distress]] and [[liability]].  Internal Machines should use the hidden masters as their primary two DNS Servers (`###.###.220.29` & `###.###.220.28`)
 
 ## IP Map
 
@@ -43,7 +43,7 @@ IP | Device | Purpose
 14 | [[mc-hammer]] | Dedicated Minecraft Server (Orientation, and beyond)
 15 | [[grej]] | Lab Access Portal, Applications Portal, Panel, etc.  
 24 | [[normandy]] | Minecraft Server Node
-28 | [[malignity]] | IPA fallback server
+28 | [[liability]] | IPA fallback server
 29 | [[distress]] | IPA primary server
 32 | [[lal]] | NFS storage server
 40 | [[statler]] | Learning Server (For Tech Seminars)
