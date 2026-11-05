@@ -2,6 +2,8 @@
 
 It is thus named because it is the second VM called "Milk", after the first one had some *minor* configuration errors.  Milk is *very* important to MIF, hence the relation, and the namesake.  
 
+On November 5th, 2026, at early in the morning, Milk2 was migrated to [[Hosnian]], and thusly renamed [[milk]].  The configuration of the site itself is elsewise *mostly* the same, but just renamed.  (IPs have changed, etc.  I'll write this down in the future, surely).  
+
 ## Hardware
 Component | Specs
 --- | ---
