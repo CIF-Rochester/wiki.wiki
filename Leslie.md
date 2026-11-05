@@ -1,3 +1,5 @@
+Leslie was beamed down to a hostile planet, and promptly killed in the line of duty (It was migrated to [[Hosnian]]) on November 5th, 2026.  The computer is still up, but this is not expected to be the case for long.  
+
 Leslie is a Temporary DMZ VM server, meant to host websites for non-CIF organizations.  It was named after a Redshirt in Star Trek.  Previously, the hard was serving a role as a CPU node in Roundtable (Namely, [[Agravain]], if I do so recall).  
 
 Presently, it holds one VM [[Milk2]], which hosts the website for the Music Interest Floor (MIF)
