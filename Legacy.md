@@ -49,12 +49,15 @@ All of the information here pertains to servers or services that are no longer i
 * [[Labmistress]] (S 2020)
 * [[Lamorak]] (F2026)
 * [[Lancelot]] (F2026)
+* [[Leslie]] (F2026)
 * [[Locusts]]
 * [[Lucifer]] (S 2020)
 * [[Magi]] (S 2020)
 * [[malachorv]]
+* [[malignity]] (S 2026)
 * [[Mantilles]] (F 2025)
 * [[Media]] (S 2020)
+* [[Milk2]] (F2026)
 * [[Neuromancer]] (S 2020)
 * [[Omega]] (S2026)
 * [[Palamedes]] (F2026)
