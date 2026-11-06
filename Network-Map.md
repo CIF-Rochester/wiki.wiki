@@ -39,6 +39,7 @@ IP | Device | Purpose
 2 | [[korvax]] | Router, DHCP server, status page, and autoupdater!
 3 | [[guinevere]] | Roundtable's Login Node (And Roundtable in general)
 5 | [[jeorg]] | Router, DHCP server!
+12 | [[hermes-vm]] | Mail Server
 13 | [[hosnian]] | VM/Container Server
 14 | [[mc-hammer]] | Dedicated Minecraft Server (Orientation, and beyond)
 15 | [[grej]] | Lab Access Portal, Applications Portal, Panel, etc.  
@@ -138,6 +139,7 @@ IP | Device | Purpose
 5 | [[jeorg]] | Router/Gateway
 6 | [[Korvax]] | Router/Gateway
 10 | [[Hosnian]] | VM/Container Server
+100 | [[autoupdater-ct]] | Container for part 1 of the autoupdater (Internal Systems)
 
 ### Internal Network 5 (Netbooting Subnet)
 10 - 100 is DHCP
@@ -173,7 +175,6 @@ IP | Device | Purpose
 IP | Device | Purpose
 --- | --- | ---
 1 | [[Hosnian]] | VM/Container Server.  
-100 | [[milk-vm]] | VM handling MIF's Website.   
 101 | [[milk3-vm]] | VM handling MIF's Website.  
 
 
@@ -182,8 +183,11 @@ IP | Device | Purpose
 --- | --- | ---
 1 | [[Hosnian]] | VM/Container Server.  
 100 | [[panel-ct]] | Container for the new CIF Panel.  
-101 | [[applications-ct]] | Container for lab access requests.  
-
+101 | [[fire-ct]] | Container for the new CIF Panel. 
+102 | [[autoupdater-167-ct]] | Container for part 2 of the Autoupdater (External systems) 
+103 | [[userpages-vm]] | Web server for User Webpages, hosted by CIF.  
+104 | [[applications-ct]] | Container for lab access requests. 
+200 | [[ranked-choice-ct]] | A simple container for Ranked Choice Voting
 
 
 
