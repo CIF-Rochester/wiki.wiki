@@ -176,6 +176,7 @@ IP | Device | Purpose
 --- | --- | ---
 1 | [[Hosnian]] | VM/Container Server.  
 100 | [[milk-vm]] | VM handling MIF's Website.   
+101 | [[milk3-vm]] | VM handling MIF's Website.  
 
 
 ## Internal Network 253 (CIF, external VMs/Containers)
