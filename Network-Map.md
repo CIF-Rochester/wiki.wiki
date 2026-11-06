@@ -66,8 +66,6 @@ IP | Device | Purpose
 68 | [[omega]] | website
 69 | [[hosnian]] | VM/Container Server.  
 70 | [[Debian]] | Debian Mirror (Also known as Mirror internally)
-71 | [[Leslie]] | DMZ VM Server
-72 | [[Milk2]] | VM, MIF Web Server
 73 | [[grej]] | Lab Access Portal, membership applications portal, panel, etc.  
 
 ### Internal Network 1 (Roundtable)
