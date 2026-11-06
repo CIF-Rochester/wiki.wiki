@@ -175,7 +175,8 @@ IP | Device | Purpose
 IP | Device | Purpose
 --- | --- | ---
 1 | [[Hosnian]] | VM/Container Server.  
-101 | [[milk3-vm]] | VM handling MIF's Website.  
+101 | [[milk3-vm]] | VM handling MIF's Website. 
+102 | [[ursgdash-ct]] | Container handling URSGA's Library Management System.  
 
 
 ## Internal Network 253 (CIF, external VMs/Containers)
