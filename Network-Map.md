@@ -140,6 +140,7 @@ IP | Device | Purpose
 6 | [[Korvax]] | Router/Gateway
 10 | [[Hosnian]] | VM/Container Server
 100 | [[autoupdater-ct]] | Container for part 1 of the autoupdater (Internal Systems)
+11 | [[sentinel-ct]] | Checkmk Monitoring container
 
 ### Internal Network 5 (Netbooting Subnet)
 10 - 100 is DHCP
