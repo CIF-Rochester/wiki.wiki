@@ -141,7 +141,7 @@ IP | Device | Purpose
 10 | [[Hosnian]] | VM/Container Server
 100 | [[autoupdater-ct]] | Container for part 1 of the autoupdater (Internal Systems)
 101 | [[useradd-ct]] | Container for part of the Applications system and the Panel System.  
-11 | [[sentinel-ct]] | Checkmk Monitoring container
+102 | [[sentinel-ct]] | Checkmk Monitoring container
 
 ### Internal Network 5 (Netbooting Subnet)
 10 - 100 is DHCP
