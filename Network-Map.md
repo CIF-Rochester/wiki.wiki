@@ -142,6 +142,7 @@ IP | Device | Purpose
 100 | [[autoupdater-ct]] | Container for part 1 of the autoupdater (Internal Systems)
 101 | [[useradd-ct]] | Container for part of the Applications system and the Panel System.  
 102 | [[sentinel-ct]] | Checkmk Monitoring container
+103 | [[useradd_vm]] | VM for part of the Applications system and the Panel System.  
 
 ### Internal Network 5 (Netbooting Subnet)
 10 - 100 is DHCP
