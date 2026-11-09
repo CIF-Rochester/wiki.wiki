@@ -174,7 +174,7 @@ IP | Device | Purpose
 IP | Device | Purpose
 --- | --- | ---
 1 | [[Gandalf]] | Card Reader/Print Server
-100 | Unnamed HP Printer | HP Printer that need to be networked for reasons.  
+100 | [[Clunk]] | HP Printer that need to be networked for reasons.  
 
 ## Internal Network 8 (Internal VMs/Containers)
 IP | Device | Purpose
