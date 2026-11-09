@@ -150,6 +150,7 @@ IP | Device | Purpose
 9 | [[eta-vm]] | Secondary Web Server (External)
 10 | [[Hosnian]] | VM/Container Server
 100 | [[autoupdater-ct]] | Container for part 1 of the autoupdater (Internal Systems)
+101 | [[Primemaster]] | Prime finder and checker.  
 102 | [[sentinel-vm]] | Checkmk Monitoring vm (so it can access other subnets)
 103 | [[useradd_vm]] | VM for part of the Applications system and the Panel System.  
 
