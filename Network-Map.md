@@ -118,7 +118,7 @@ IP | Device | Purpose
 6 | [[korvax]] | Router/Gateway
 101 | [[protoss]] | Public Access Linux Machine
 102 | [[Horta]] | Public Access UNIX Machine
-103 | Unnamed Gentoo Machine | Public Access Linux Machine
+103 | [[Lazar]] | Public Access Linux Machine
 104 | [[Tau]] | Public Access Linux Machine
 177 | [[oscar]] | Public Access MacOS Machine
 251 | [[Sangheili]] | Public Access Windows Machine
