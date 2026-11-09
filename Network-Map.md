@@ -137,6 +137,7 @@ IP | Device | Purpose
 101 | [[turbo]] | Gateway 2000 486DX-33V (Windows)
 101 | [[Toaster]] | Gateway 2000 486DX-33V (Debian)
 102 | [[sonic]] | Power Macintosh G4
+200 | [[valor]] | SPARCstation Netboot Server
 
 ### Internal Network 4 (MacStack)
 10 - 100 is DHCP
