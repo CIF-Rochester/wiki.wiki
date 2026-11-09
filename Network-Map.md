@@ -43,6 +43,7 @@ IP | Device | Purpose
 13 | [[hosnian]] | VM/Container Server
 14 | [[mc-hammer]] | Dedicated Minecraft Server (Orientation, and beyond)
 15 | [[grej]] | Lab Access Portal, Applications Portal, Panel, etc.  
+20 | [[sentinel-vm]] | Checkmk monitoring vm
 24 | [[normandy]] | Minecraft Server Node
 28 | [[liability]] | IPA fallback server
 29 | [[distress]] | IPA primary server
@@ -141,7 +142,7 @@ IP | Device | Purpose
 10 | [[Hosnian]] | VM/Container Server
 100 | [[autoupdater-ct]] | Container for part 1 of the autoupdater (Internal Systems)
 101 | [[useradd-ct]] | Container for part of the Applications system and the Panel System.  
-102 | [[sentinel-ct]] | Checkmk Monitoring container
+102 | [[sentinel-vm]] | Checkmk Monitoring vm (so it can access other subnets)
 103 | [[useradd_vm]] | VM for part of the Applications system and the Panel System.  
 
 ### Internal Network 5 (Netbooting Subnet)
