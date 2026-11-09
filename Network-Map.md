@@ -66,8 +66,9 @@ IP | Device | Purpose
 66 | [[abbott]] | DNS primary
 67 | [[costello]] | DNS fallback
 68 | [[omega]] | website
-69 | [[hosnian]] | VM/Container Server.  
+69 | [[eta-vm]] | Secondary Web Server
 70 | [[Debian]] | Debian Mirror (Also known as Mirror internally)
+71 | [[hosnian]] | VM/Container Server.  
 73 | [[grej]] | Lab Access Portal, membership applications portal, panel, etc.  
 
 ### Internal Network 1 (Roundtable)
@@ -139,9 +140,9 @@ IP | Device | Purpose
 1 | [[Korvax]]/[[Jeorg]] | Router/Gateway Virtual IP
 5 | [[jeorg]] | Router/Gateway
 6 | [[Korvax]] | Router/Gateway
+9 | [[eta-vm]] | Secondary Web Server
 10 | [[Hosnian]] | VM/Container Server
 100 | [[autoupdater-ct]] | Container for part 1 of the autoupdater (Internal Systems)
-101 | [[useradd-ct]] | Container for part of the Applications system and the Panel System.  
 102 | [[sentinel-vm]] | Checkmk Monitoring vm (so it can access other subnets)
 103 | [[useradd_vm]] | VM for part of the Applications system and the Panel System.  
 
@@ -173,12 +174,15 @@ IP | Device | Purpose
 IP | Device | Purpose
 --- | --- | ---
 1 | [[Hosnian]] | VM/Container Server.  
+9 | [[eta-vm]] | Secondary Web Server
 100 | [[nauticock-ct]] | Container for the Nauticock Discord Bot.  
+101 | [[autoupdater-ct]] | Container for part 1 of the autoupdater (Internal)   
 
 ## Internal Network 254 (Non-CIF, external VMs/Containers)
 IP | Device | Purpose
 --- | --- | ---
 1 | [[Hosnian]] | VM/Container Server.  
+9 | [[eta-vm]] | Secondary Web Server
 101 | [[milk3-vm]] | VM handling MIF's Website. 
 102 | [[ursgdash-ct]] | Container handling URSGA's Library Management System.  
 
@@ -187,11 +191,13 @@ IP | Device | Purpose
 IP | Device | Purpose
 --- | --- | ---
 1 | [[Hosnian]] | VM/Container Server.  
+9 | [[eta-vm]] | Secondary Web Server
 100 | [[panel-ct]] | Container for the new CIF Panel.  
 101 | [[fire-ct]] | Container for the new CIF Panel. 
 102 | [[autoupdater-167-ct]] | Container for part 2 of the Autoupdater (External systems) 
 103 | [[userpages-vm]] | Web server for User Webpages, hosted by CIF.  
 104 | [[applications-ct]] | Container for lab access requests. 
+105 | [[webring-ct]] | Container for lab access requests. 
 200 | [[ranked-choice-ct]] | A simple container for Ranked Choice Voting
 
 
