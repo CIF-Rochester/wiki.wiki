@@ -98,6 +98,12 @@ IP | Device | Purpose
 114 | [[Constantine]] | CPU Node 
 115 | [[Esclabor]] | CPU Node 
 116 | [[Erec]] | CPU Node 
+117 | [[Ector]] | CPU Node 
+118 | [[Gareth]] | CPU Node 
+119 | [[Feirefiz]] | CPU Node 
+120 | [[Gaheris]] | CPU Node 
+121 | [[Caradoc]] | CPU Node 
+
 
 ### Internal Network 2 (Lab Machines)
 10 - 100 is DHCP.  
