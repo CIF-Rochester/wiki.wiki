@@ -146,7 +146,8 @@ IP | Device | Purpose
 1 | [[Korvax]]/[[Jeorg]] | Router/Gateway Virtual IP
 5 | [[jeorg]] | Router/Gateway
 6 | [[Korvax]] | Router/Gateway
-9 | [[eta-vm]] | Secondary Web Server
+8 | [[theta-vm]] | Tertiary Web Server (Internal)
+9 | [[eta-vm]] | Secondary Web Server (External)
 10 | [[Hosnian]] | VM/Container Server
 100 | [[autoupdater-ct]] | Container for part 1 of the autoupdater (Internal Systems)
 102 | [[sentinel-vm]] | Checkmk Monitoring vm (so it can access other subnets)
@@ -179,8 +180,9 @@ IP | Device | Purpose
 ## Internal Network 8 (Internal VMs/Containers)
 IP | Device | Purpose
 --- | --- | ---
-1 | [[Hosnian]] | VM/Container Server.  
-9 | [[eta-vm]] | Secondary Web Server
+1 | [[Hosnian]] | VM/Container Server. 
+8 | [[theta-vm]] | Tertiary Web Server (Internal)
+9 | [[eta-vm]] | Secondary Web Server (External)
 100 | [[nauticock-ct]] | Container for the Nauticock Discord Bot.  
 101 | [[autoupdater-ct]] | Container for part 1 of the autoupdater (Internal)   
 
