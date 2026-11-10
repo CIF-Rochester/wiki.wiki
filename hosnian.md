@@ -1,4 +1,4 @@
-To see Hosnian's previous wiki entry, go to [Hosnian (OLD)](https://github.com/CIF-Rochester/wiki/wiki/Hosnian-(OLD)
+To see Hosnian's previous wiki entry, go to [hosnian-old]
 
 
 # Hardware
