@@ -1,4 +1,4 @@
-To see Hosnian's previous wiki entry, go to [[hosnian-old]]
+To see Hosnian's previous wiki entry, go to [[hosnian-old|hosnian-old]]
 
 
 # Hardware
