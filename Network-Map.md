@@ -206,7 +206,7 @@ IP | Device | Purpose
 102 | [[autoupdater-167-ct]] | Container for part 2 of the Autoupdater (External systems) 
 103 | [[userpages-vm]] | Web server for User Webpages, hosted by CIF.  
 104 | [[applications-ct]] | Container for lab access requests. 
-105 | [[webring-ct]] | Container for lab access requests. 
+105 | [[webring-ct]] | Container for the Student Tech Fan Club Webring
 200 | [[ranked-choice-ct]] | A simple container for Ranked Choice Voting
 
 
