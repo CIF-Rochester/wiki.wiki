@@ -207,6 +207,7 @@ IP | Device | Purpose
 103 | [[userpages-vm]] | Web server for User Webpages, hosted by CIF.  
 104 | [[applications-ct]] | Container for lab access requests. 
 105 | [[webring-ct]] | Container for the Student Tech Fan Club Webring
+106 | [[useradd-vm]] | Helper VM for applications and panel.  This IP is probably temporary.  
 200 | [[ranked-choice-ct]] | A simple container for Ranked Choice Voting
 
 
