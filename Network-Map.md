@@ -202,7 +202,7 @@ IP | Device | Purpose
 1 | [[Hosnian]] | VM/Container Server.  
 9 | [[eta-vm]] | Secondary Web Server
 100 | [[panel-ct]] | Container for the new CIF Panel.  
-101 | [[fire-ct]] | Container for the new CIF Panel. 
+101 | [[fire-ct]] | Container for the Fire Website. 
 102 | [[autoupdater-167-ct]] | Container for part 2 of the Autoupdater (External systems) 
 103 | [[userpages-vm]] | Web server for User Webpages, hosted by CIF.  
 104 | [[applications-ct]] | Container for lab access requests. 
