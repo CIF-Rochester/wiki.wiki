@@ -52,7 +52,7 @@ IP | Device | Purpose
 41 | [[waldorf]] | URSGA Inventory management (ursgdash)
 69 | [[treebeard]] | Scripts : )
 98 | [[Gordon]] | Water Watch & Summer Access management
-99 | [[gandalf]] | Card Reader/Print Server
+99 | [[gandalf II]] | Card Reader/Print Server
 248 | main switch?? | IT's switch, top of server rack
 249 | floor switch?? | IT's switch, 2nd floor networking closet
 250 | gateway | -
