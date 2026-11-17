@@ -66,7 +66,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * Web Server
 
 ### Roundtable
-* [[Guinevere]]
+* [[Guinevere II]]
     * Login Node
 * [[Arthur]]
     * CPU node Controller
@@ -80,6 +80,8 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * CPU worker node
 * [[Cador]]
     * CPU worker node
+* [[Caradoc]]
+    * CPU worker node
 * [[Calogrenant]]
     * CPU worker node
 * [[Claudin]]
@@ -90,11 +92,19 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * CPU worker node
 * [[Dinadan]]
     * CPU worker node
+* [[Ector]]
+    * CPU worker node
 * [[Elyan the White]]
     * CPU worker node
 * [[Erec]]
     * CPU worker node
 * [[Esclabor]]
+    * CPU worker node
+* [[Feirefiz]]
+    * CPU worker node
+* [[Gaheris]]
+    * CPU worker node
+* [[Gareth]]
     * CPU worker node
 * [[Galehault]]
     * CPU worker node
@@ -102,7 +112,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * CPU worker node
 * [[Yvain the Bastard]]
     * CPU worker node
-* [[Merlin]]
+* [[Merlin II]]
     * GPU node
 
 ### Other
@@ -122,5 +132,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Virgil]]
 * [[Alan]]
 * [[John]]
+* [[Merlin]]
+* [[Guinevere]]
 
 A network map can be found [here](/CIF-Rochester/wiki/wiki/Network-Map).
