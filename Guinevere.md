@@ -1,3 +1,5 @@
+THIS PAGE IS OUT OF DATE.  We changed around the naming schemes a little bit.  When we change server hardware, but retain the hard drive to which the previous server had, numbers, in roman numerals, are appended to the name, such as has been here.  Internally, these machines still refer to themselves without these numerals, but our documentation, and labels, refer to them with these numerals, and differentiates them as such!  
+
 Guinevere is the login node for the [[Roundtable]] system.  Prior to September 16th, 2026, the hardware was a Dell Precision T1700 (Which, itself, was previously [[Kahn]], a lab machine.  On September 16th, 2026, the hardware changed to a Dell Optiplex 7050, which previously served as [[Galahad]], a node for Roundtable.  
 
 Users are allowed to connect to Guinevere via two protocols, RDP and SSH.  The prior, quite obviously, is a graphical-based connection, primarily to allow for easy file transfers, as well as to allow people to interact with a modern linux environment from any device they may have, albeit with limited command line.  
@@ -16,6 +18,20 @@ RAM | 2x8GiB DDR4 (16 GiB)
 Storage | 120 GB SSD
 IPs | enp3s1f0: $$$.$$$.1.2
 IPs | enp0s31f6: ###.###.220.3
+GPU | AMD Radeon R7 200 Series
+OS | Debian.  
+
+Old Hardware
+## Hardware
+Component | Specs
+--- | ---
+System | Precision T1700
+CPU | Intel i7-4700 @ 3.9 GHz
+Cores/Threads | 4/8
+RAM | 4x4GiB DDR3 (16 GiB)
+Storage | 120 GB SSD
+IPs | enp7s1f0: $$$.$$$.1.2
+IPs | eno1: ###.###.220.3
 GPU | AMD Radeon R7 200 Series
 OS | Debian.  
 
@@ -239,23 +255,4 @@ A website exists to describe what roundtable is, and how to use it.  The website
 
 The website is hosted by Apache, and the files for this website are stored in `/var/www/html`.  A repository will be posted with these files in it, for redundancy's sake.  
 
-
-
-
-
-# OLDOLDOLD
-
-This is not up to date.  It is a different server now.  
-## Hardware
-Component | Specs
---- | ---
-System | Precision T1700
-CPU | Intel i7-4700 @ 3.9 GHz
-Cores/Threads | 4/8
-RAM | 4x4GiB DDR3 (16 GiB)
-Storage | 120 GB SSD
-IPs | enp7s1f0: $$$.$$$.1.2
-IPs | eno1: ###.###.220.3
-GPU | AMD Radeon R7 200 Series
-OS | Debian.  
 
