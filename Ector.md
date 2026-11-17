@@ -1,4 +1,4 @@
-Erec is a Worker node for Roundtable's CPU SLURM cluster.  In accordance with Roundtable's naming scheme, it was dubbed "Ector", after King Arthur's Foster Father, who was a Knight of the Roundtable.  
+Ector is a Worker node for Roundtable's CPU SLURM cluster.  In accordance with Roundtable's naming scheme, it was dubbed "Ector", after King Arthur's Foster Father, who was a Knight of the Roundtable.  
 
 ## Hardware
 Component | Specs
@@ -14,4 +14,4 @@ OS | Debian 13
 
 ## Installation
 
-Erec is set up as a SLURM worker node.  Please follow [[Setting up SLURM Worker Nodes]] for information on how to set it up.  
+Ector is set up as a SLURM worker node.  Please follow [[Setting up SLURM Worker Nodes]] for information on how to set it up.  
