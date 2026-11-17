@@ -33,8 +33,8 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * NFS server
 * [[Labesquire]]
     * Active Directory Server (For Windows Machines) 
-* [[Malignity]]
-    * Fallback IPA server
+* [[Liability]]
+    * Fallback IPA server.  
     * Fallback Internal DNS Server
 * [[Normandy]]
     * Secondary Minecraft/Game Server service
@@ -168,5 +168,6 @@ Unless specified otherwise, these are all hosted on [[Hosnian]]
 * [[Gandalf]]
 * [[Leslie]]
 * [[Milk2]]
+* [[Malignity]]
 
 A network map can be found [here](/CIF-Rochester/wiki/wiki/Network-Map).
