@@ -37,7 +37,7 @@ DNS is provided by [[abbott]] (`###.###.167.66`) and [[costello]] (`###.###.167.
 IP | Device | Purpose
 --- | --- | ---
 2 | [[korvax]] | Router, DHCP server, status page, and autoupdater!
-3 | [[guinevere]] | Roundtable's Login Node (And Roundtable in general)
+3 | [[guinevere II]] | Roundtable's Login Node
 5 | [[jeorg]] | Router, DHCP server!
 12 | [[hermes-vm]] | Mail Server
 13 | [[hosnian]] | VM/Container Server
@@ -77,10 +77,10 @@ IP | Device | Purpose
 IP | Device | Purpose
 --- | --- | ---
 1 | [[korvax]]/[[jeorg]] | Router/Gateway Virtual IP
-2 | [[guinevere]] | Login Node
+2 | [[guinevere II]] | Login Node
 5 | [[jeorg]] | Router/Gateway
 6 | [[korvax]] | Router/Gateway
-99 | [[merlin]] | GPU Node
+99 | [[merlin II]] | GPU Node
 100 | [[arthur]] | CPU Node Controller
 101 | [[Yvain the Bastard]] | CPU Node 
 102 | [[Claudin]] | CPU Node 
@@ -175,7 +175,7 @@ IP | Device | Purpose
 ## Internal Network 7 (Printing)
 IP | Device | Purpose
 --- | --- | ---
-1 | [[Gandalf]] | Card Reader/Print Server
+1 | [[Gandalf II]] | Card Reader/Print Server
 100 | [[Clunk]] | HP Printer that need to be networked for reasons.  
 
 ## Internal Network 8 (Internal VMs/Containers)
