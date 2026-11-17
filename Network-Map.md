@@ -149,6 +149,7 @@ IP | Device | Purpose
 8 | [[theta-vm]] | Tertiary Web Server (Internal)
 9 | [[eta-vm]] | Secondary Web Server (External)
 10 | [[Hosnian]] | VM/Container Server
+50 | [[requests-vm]] | VM for the Roundtable Requests system (Temp IP)
 100 | [[autoupdater-ct]] | Container for part 1 of the autoupdater (Internal Systems)
 101 | [[Primemaster]] | Prime finder and checker.  
 102 | [[sentinel-vm]] | Checkmk Monitoring vm (so it can access other subnets)
@@ -186,6 +187,7 @@ IP | Device | Purpose
 9 | [[eta-vm]] | Secondary Web Server (External)
 100 | [[nauticock-ct]] | Container for the Nauticock Discord Bot.  
 101 | [[autoupdater-ct]] | Container for part 1 of the autoupdater (Internal)   
+102 | [[soap-ct]] | Container for the Student Organization Account for Printing application and management system.  
 
 ## Internal Network 254 (Non-CIF, external VMs/Containers)
 IP | Device | Purpose
