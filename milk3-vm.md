@@ -1,6 +1,6 @@
 [[milk3-vm]] is a VM, running on [[Hosnian]].  It is presently serving as the web server for the Music Interest Floor, serving the domain https://mif.cif.rochester.edu . 
 
-It is thus named because it is the fourth VM called "Milk", and the second to exist on [[Hosnian]].  After the previous VM [[milk_vm]] and what it was copied from [[Milk2]] got hacked.  While we could have recovered the website, it was deemed easier and less time consuming to remake everything from scratch. 
+It is thus named because it is the fourth VM called "Milk", and the second to exist on [[Hosnian]].  After the previous VM [[milk-vm]] and what it was copied from [[Milk2]] got hacked.  While we could have recovered the website, it was deemed easier and less time consuming to remake everything from scratch. 
 
 
 ## Hardware
