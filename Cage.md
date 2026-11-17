@@ -32,9 +32,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Lal]]
     * NFS server
 * [[Labesquire]]
-    * Active Directory Server (For Windows Machines)
-* [[Leslie]]
-    * Temporary DMZ VM server.  
+    * Active Directory Server (For Windows Machines) 
 * [[Malignity]]
     * Fallback IPA server
     * Fallback Internal DNS Server
@@ -51,7 +49,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * DHCP for Internal Network 5.  
     * NAT for Internal Network 5.  
 * [[Waldorf]]
-    * URSGA Web Inventory
+    * Unallocated
 * [[Websharp]]
     * Local AI
 * [[Ward]]
