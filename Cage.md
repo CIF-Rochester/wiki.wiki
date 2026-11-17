@@ -15,7 +15,7 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[Distress]]
     * Primary IPA server
     * Primary Internal DNS Server.  
-* [[Gandalf]]
+* [[Gandalf II]]
     * Cardreader computer, Optiplex next to entrance of the lab
     * Print Server
 * [[Gordon]]
@@ -134,5 +134,6 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
 * [[John]]
 * [[Merlin]]
 * [[Guinevere]]
+* [[Gandalf]]
 
 A network map can be found [here](/CIF-Rochester/wiki/wiki/Network-Map).
