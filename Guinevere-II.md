@@ -1,5 +1,7 @@
 Much of this was taken from the [[guinevere]] page, since the hard drives were copied over.  
 
+We changed around the naming schemes a little bit.  When we change server hardware, but retain the hard drive to which the previous server had, numbers, in roman numerals, are appended to the name, such as has been here.  Internally, these machines still refer to themselves without these numerals, but our documentation, and labels, refer to them with these numerals, and differentiates them as such!  
+
 Guinevere is the login node for the [[Roundtable]] system.  Prior to September 16th, 2026, the hardware was a Dell Precision T1700 (Which, itself, was previously [[Kahn]], a lab machine.  On September 16th, 2026, the hardware changed to a Dell Optiplex 7050, its present iteration, which previously served as [[Galahad]], a node for Roundtable.  
 
 Users are allowed to connect to Guinevere via two protocols, RDP and SSH.  The prior, quite obviously, is a graphical-based connection, primarily to allow for easy file transfers, as well as to allow people to interact with a modern linux environment from any device they may have, albeit with limited command line.  
