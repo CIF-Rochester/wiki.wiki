@@ -10,6 +10,8 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * Primary External DNS
 * [[Costello]] 
     * Fallback External DNS
+* [[Curly]]
+    * Monitor 3 of the CIF Monitor System
 * [[Debian]]
     * Debian Mirror
 * [[Distress]]
@@ -33,9 +35,13 @@ For instructions on connecting to CIF servers, see [Accessing CIF Servers (Cage 
     * NFS server
 * [[Labesquire]]
     * Active Directory Server (For Windows Machines) 
+* [[Larry]]
+    * Monitor 2 of the CIF Monitor System
 * [[Liability]]
     * Fallback IPA server.  
     * Fallback Internal DNS Server
+* [[Moe]]
+    * Monitor 1 of the CIF Monitor System
 * [[Normandy]]
     * Secondary Minecraft/Game Server service
 * [[Primemaster]]
