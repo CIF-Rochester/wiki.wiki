@@ -30,8 +30,12 @@ pkgin update
 pkgin install firefox openbox unclutter
 ```
 
-You should probably update the variables in `/etc/rc.conf` to look like this: 
+You should probably update the variables in `/etc/rc.conf`, and add the network configuration stuff, to look like this: 
 ```
+hostname=moe.cif.rochester.edu
+ifconfig_wm0="inet ###.###.220.39 netmask 255.255.255.0"
+defaultroute="###.###.220.250"
+
 sshd=YES
 ntpd=YES
 ntpdate=YES
@@ -39,7 +43,6 @@ cgd=NO
 wscons=YES
 dhcpcd=NO
 ```
-
 
 We want to have a generic user, which is unprivileged, since we're having that user auto-login on a terminal and start X.  
 ```
