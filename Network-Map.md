@@ -48,7 +48,9 @@ IP | Device | Purpose
 28 | [[liability]] | IPA fallback server
 29 | [[distress]] | IPA primary server
 32 | [[lal]] | NFS storage server
-39 | [[moe]] | Display computer
+37 | [[curly]] | Display computer (FreeBSD)
+38 | [[larry]] | Display computer (OpenBSD)
+39 | [[moe]] | Display computer (NetBSD)
 40 | [[statler]] | Learning Server (For Tech Seminars)
 41 | [[waldorf]] | URSGA Inventory management (ursgdash)
 69 | [[treebeard]] | Scripts : )
