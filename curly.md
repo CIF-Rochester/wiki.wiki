@@ -2,6 +2,8 @@ Curly, one of the three stooges, and monitor 3 of the new CIF display system.  I
 
 All three of those machines run some form of BSD, though each one is different.  [[Curly]] runs FreeBSD (Certainly an BSD of all time)  
 
+Fun fact about FreeBSD.  Sometimes, when you shut it off, the filesystem just... dies.  There is a fix to this, when it happens, down at the bottom of the document.  
+
 ## Hardware
 Component | Specs
 --- | ---
@@ -155,5 +157,39 @@ As you might have seen, the way this works is by running firefox in fullscreen m
 
 As of 11/18/2026, This was showing a static page for people to display relevant information upon.  Again, it's just a static page, set to update every 60 seconds, so it's relatively easy to edit if you know HTML.  
 
+## FreeBSD is stupid and I hate it.  
+
+Word to the wise, use NetBSD.  Don't use FreeBSD.  It's stupid and bad.  Heck, OpenBSD is even better than FreeBSD (But still worse than NetBSD).  : )
+
+Anyways, the second time [[Curly]] was ever shut off (and consequently turned back on), it would not start properly (in that it would not mount the / directory as an rw drive, which consequently forces the computer into single-user mode.  You can, from here, try remounting it, but that won't do you too much good.  You'll probably get the same error I got here.  
+
+I presume you're doing this on Curly, and have the same partitions as mentioned here.  You can always run `gpart show` to show the partitions.  
 
 
+```
+mount -o ro /dev/ada0p2 /
+```
+
+```
+inode 4: check-hash failed 
+Failed to find journal.  Use tunefs to create one
+Failed to start journal:22
+mount /dev/ada0p2: invalid argument.
+```
+
+There is, however a fix, should you so desire to fix it.  
+
+The first step to this fix is walking over to a lab machine, and making a new FreeBSD install disk, with dd.  Instructions on how to do so are on this wiki, as well as on the internet.  You can download images from the FreeBSD website, if you so desire.  The Tiny Mem Stick image is enough for what we are doing.  
+
+Second things second, boot into the USB installer disk, then press the button for booting into single user mode.  Eventually you will have to press enter, and you'll be shown a shell.  
+
+From here, run the following command: 
+```
+fsck -y /dev/ada0p2
+```
+
+It should succeed, and say "The File System Has Been Modified", to which you know you've done good.  
+
+In theory, you should now be able to reboot the machine, and it should start back up, as it used to before FreeBSD decided it no longer needed a root partition...
+
+If this happens again, I swear FreeBSD will taken out back.  
