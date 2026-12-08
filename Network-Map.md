@@ -218,7 +218,8 @@ IP | Device | Purpose
 200 | [[ranked-choice-ct]] | A simple container for Ranked Choice Voting
 
 ## Internal Network 252 (uofr.club purposes)
+IP | Device | Purpose
 --- | --- | ---
 1 | [[VGer]] | VM server, router, http proxy
 10 | [[Guinan]] | Authentication VM for uofr.club, also known as auth
-20 | [[Keiko]] | Web Server for uofr.club, replacing [uofr2-vm]
+20 | [[Keiko]] | Web Server for uofr.club, replacing [[uofr2-vm]]
