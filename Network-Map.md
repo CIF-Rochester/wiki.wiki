@@ -73,6 +73,7 @@ IP | Device | Purpose
 70 | [[Debian]] | Debian Mirror (Also known as Mirror internally)
 71 | [[hosnian]] | VM/Container Server.  
 73 | [[grej]] | Lab Access Portal, membership applications portal, panel, etc.  
+74 | [[VGer]] | VM server, router, http proxy for uofr.club
 
 ### Internal Network 1 (Roundtable)
 10- 75 is DHCP
@@ -216,5 +217,8 @@ IP | Device | Purpose
 108 | [[uofr2-vm]] | uofr.club
 200 | [[ranked-choice-ct]] | A simple container for Ranked Choice Voting
 
-
-
+## Internal Network 252 (uofr.club purposes)
+--- | --- | ---
+1 | [[VGer]] | VM server, router, http proxy
+10 | [[Guinan]] | Authentication VM for uofr.club, also known as auth
+20 | [[Keiko]] | Web Server for uofr.club, replacing [uofr2-vm]
