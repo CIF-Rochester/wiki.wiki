@@ -221,5 +221,7 @@ IP | Device | Purpose
 IP | Device | Purpose
 --- | --- | ---
 1 | [[VGer]] | VM server, router, http proxy
-10 | [[Guinan]] | Authentication VM for uofr.club, also known as auth
+10 | [[Guinan]] | Primary Authentication VM for uofr.club, also known as auth
+11 | [[Riker]] | Secondary Authentication VM for uofr.club, also knwon as auth2
 20 | [[Keiko]] | Web Server for uofr.club, replacing [[uofr2-vm]]
+21 | [[Miles]] | Secondary Web Server for uofr.club.  
