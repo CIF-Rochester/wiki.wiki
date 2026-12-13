@@ -74,6 +74,8 @@ IP | Device | Purpose
 71 | [[hosnian]] | VM/Container Server.  
 73 | [[grej]] | Lab Access Portal, membership applications portal, panel, etc.  
 74 | [[VGer]] | VM server, router, http proxy for uofr.club
+75 | [[Pigeon]] | Mail Server
+76 | [[Craftymccraftface]] | Minecraft Server System
 
 ### Internal Network 1 (Roundtable)
 10- 75 is DHCP
