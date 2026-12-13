@@ -227,3 +227,14 @@ IP | Device | Purpose
 11 | [[Riker]] | Secondary Authentication VM for uofr.club, also knwon as auth2
 20 | [[Keiko]] | Web Server for uofr.club, replacing [[uofr2-vm]]
 21 | [[Miles]] | Secondary Web Server for uofr.club.  
+
+## Internal Network 251 (Minecraft)
+IP | Device | Purpose
+--- | --- | ---
+1 | [[Craftymccraftface]] | Router, pufferpanel host.  
+101 | [[multicrafthd]] | Minecraft Server Node
+102 | [[bloxdio]] | Minecraft Server Node
+103 | [[blockcrazycraftworld]] | Minecraft Server Node
+104 | [[craftfunpartyschoolgame]] | Minecraft Server Node
+
+ 
